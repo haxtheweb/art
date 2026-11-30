@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "echo no dependencies to install",
+  "installCommand": "npm install --no-save --no-package-lock --no-audit --no-fund --ignore-scripts @haxtheweb/glossy-portfolio-theme @lit-labs/ssr@4.1.0",
   "buildCommand": "npx --yes @haxtheweb/create site site:build-static --root . --out-dir _static --domain https://art.hax.cloud/ --y --no-i",
   "outputDirectory": "_static",
   "headers": [
