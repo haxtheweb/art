@@ -82,6 +82,8 @@ s.metadata.site.sameAs = ['https://github.com/haxtheweb', 'https://github.com/ha
 s.metadata.site.logo = pick('funny-traveler-15-160w.webp', 'funny-traveler-15.png');
 s.metadata.theme.variables.image = pick('funny-traveler-08-1600w.jpg', 'funny-traveler-08.png');
 s.metadata.theme.variables.hexCode = '#c8102e';
+// in the HAX network: the platform puts the network bar above the theme
+s.metadata.theme.variables.network = 'hax';
 if (fs.existsSync(process.env.PREVIOUS_SITE || '')) {
   const prev = JSON.parse(fs.readFileSync(process.env.PREVIOUS_SITE, 'utf8'));
   s.id = prev.id;
