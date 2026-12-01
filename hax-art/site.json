@@ -49,6 +49,7 @@
       "inspiredByTheme": null,
       "acceptsDesignSystems": false,
       "variables": {
+        "network": "hax",
         "icon": "icons:record-voice-over",
         "hexCode": "#c8102e",
         "cssVariable": "--simple-colors-default-theme-light-blue-7",
