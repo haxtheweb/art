@@ -52,7 +52,8 @@
         "icon": "icons:record-voice-over",
         "hexCode": "#c8102e",
         "cssVariable": "--simple-colors-default-theme-light-blue-7",
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-08-1600w.jpg"
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-08-1600w.jpg",
+        "network": "hax"
       }
     },
     "node": {
