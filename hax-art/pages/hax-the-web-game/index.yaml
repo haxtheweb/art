@@ -2,7 +2,7 @@ id: hax-the-web-game
 indent: 1
 location: pages/hax-the-web-game/index.yaml
 slug: hax-the-web-game
-order: 51
+order: 52
 parent: rpg-character
 title: HAX the Web
 description: ""

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Future Traveler View: see what the Future Traveler sees</title>
+    <meta
+      name="description"
+      content="Put on the Future Traveler's hat and goggles in front of your camera and HAX sees it: the goggles go on, you become the traveler, and you can stand in a scene from any era. Everything stays in your browser."
+    />
+    <meta property="og:title" content="Future Traveler View" />
+    <meta
+      property="og:description"
+      content="Put on the hat and goggles and see what the Future Traveler sees."
+    />
+    <meta property="og:image" content="media/future-traveler-view-still.png" />
+    <link rel="icon" href="../../future-traveler-logo/svg/logo.svg" />
+    <script>
+      // HAX elements come from the HAX CDN; the real goggles bring mobx,
+      // which reads process.env when unbundled
+      globalThis.process = globalThis.process || {
+        env: { NODE_ENV: "production" },
+      };
+      globalThis.WCGlobalBasePath =
+        "https://cdn.hax.cloud/cdn/build/es6/node_modules/";
+    </script>
+    <script type="module">
+      const cdn = globalThis.WCGlobalBasePath + "@haxtheweb/";
+      await import(cdn + "d-d-d/d-d-d.js");
+      await import(cdn + "future-traveler-ar/future-traveler-ar.js");
+      // a shared link can pick the opt-in looks: ?look=pixel&scene=era
+      const params = new URLSearchParams(globalThis.location.search);
+      const cam = globalThis.document.querySelector("future-traveler-ar");
+      if (params.get("look") === "pixel") cam.look = "pixel";
+      if (params.get("scene") === "era") cam.scene = "era";
+      // things to look at through the goggles
+      [
+        "rpg-character/rpg-character.js",
+        "a11y-collapse/a11y-collapse.js",
+        "simple-cta/simple-cta.js",
+      ].forEach((m) => import(cdn + m));
+    </script>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        color-scheme: dark;
+        margin: 0;
+        padding: 24px;
+        background: #0b0b1a;
+        color: #f4f4f4;
+        font-family: var(--ddd-font-primary, system-ui, sans-serif);
+        line-height: 1.5;
+      }
+      main {
+        max-width: 1080px;
+        margin-inline: auto;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(28px, 5vw, 44px);
+      }
+      /* the page is dark: DDD's light-page link color and list layout
+         are set here for it */
+      body main a:any-link,
+      body footer a:any-link {
+        color: #7fd8ff;
+      }
+      .split {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+        gap: 32px;
+        align-items: start;
+      }
+      .split > *,
+      .pieces > * {
+        min-width: 0;
+      }
+      future-traveler-ar {
+        --future-traveler-ar-width: 100%;
+      }
+      .pieces {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 24px;
+        align-items: start;
+        margin-top: 16px;
+      }
+      .eras {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      body main .eras a {
+        display: inline-block;
+        padding: 4px 12px;
+        border: 1px solid #7fd8ff;
+        border-radius: 16px;
+        text-decoration: none;
+      }
+      footer {
+        margin-top: 48px;
+        font-size: 14px;
+        color: #c8c8d8;
+      }
+      @media (max-width: 760px) {
+        .split {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>See what the Future Traveler sees</h1>
+      <div class="split">
+        <div>
+          <p>
+            The Future Traveler's goggles are how you see into HAX. Put on
+            his red hat in front of your camera and the goggles go on: every
+            piece of this page shows how it is made and who made it. Take the
+            hat off and they come off. No hat? Pull goggles down over your
+            eyes, or show it any glasses with <b>Teach it my glasses</b>.
+          </p>
+          <p>
+            Two more are up to you. <b>Look: Pixel Future Traveler</b> turns
+            your face into pixel art under his helmet, and it talks and blinks
+            when you do. <b>Scene: The era</b> stands you in an animated scene
+            from the era you pick, from the 1880s steam age to the World of
+            Tomorrow.
+          </p>
+          <p>
+            The camera stays in your browser: frames are read and dropped,
+            never saved or sent. Press <b>Take off goggles</b> to stop.
+          </p>
+          <nav class="eras" aria-label="Jump straight in">
+            <a href="?look=pixel">Pixel traveler</a>
+            <a href="?scene=era">Era scene</a>
+            <a href="?look=pixel&amp;scene=era">Both</a>
+          </nav>
+        </div>
+        <future-traveler-ar inline></future-traveler-ar>
+      </div>
+      <h2>Things to look at through the goggles</h2>
+      <div class="pieces">
+        <rpg-character seed="future-traveler" walking width="160" height="200"></rpg-character>
+        <a11y-collapse heading-button>
+          <p slot="heading">What are the goggles?</p>
+          <div slot="content">
+            <p>
+              The goggles are how you see into HAX: point at any piece of a
+              HAX page to see the code behind it and who made it, or flag
+              something to fix.
+            </p>
+          </div>
+        </a11y-collapse>
+        <div>
+          <p>We will build a better tomorrow.</p>
+          <simple-cta
+            link="https://haxtheweb.org"
+            label="Start your journey"
+          ></simple-cta>
+        </div>
+      </div>
+      <footer>
+        Part of the <a href="https://art.hax.cloud/">HAX art</a> collection.
+        Built on the
+        <a
+          href="https://github.com/haxtheweb/webcomponents/tree/master/elements/future-traveler-ar"
+          ><code>future-traveler-ar</code></a
+        >
+        element. Face tracking by MediaPipe (Apache-2.0), loaded when you
+        press start.
+      </footer>
+    </main>
+  </body>
+</html>

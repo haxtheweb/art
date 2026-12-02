@@ -181,12 +181,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://art.hax.cloud/hax-morph</loc>
-    <lastmod>2026-11-25T15:56:34.000Z</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://art.hax.cloud/hax-wordmark</loc>
     <lastmod>2026-11-26T16:40:46.000Z</lastmod>
     <changefreq>daily</changefreq>
@@ -307,8 +301,8 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://art.hax.cloud/hax-the-web-game</loc>
-    <lastmod>2026-11-26T16:40:46.000Z</lastmod>
+    <loc>https://art.hax.cloud/hax-morph</loc>
+    <lastmod>2026-11-25T15:56:34.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -323,6 +317,12 @@
     <lastmod>2026-11-25T15:56:34.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://art.hax.cloud/hax-the-web-game</loc>
+    <lastmod>2026-11-26T16:40:46.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://art.hax.cloud/wanted-poster</loc>
@@ -617,5 +617,11 @@
     <lastmod>2026-11-25T14:55:15.000Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://art.hax.cloud/future-traveler-view</loc>
+    <lastmod>2026-12-02T21:09:08.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
