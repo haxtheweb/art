@@ -18,7 +18,7 @@
         "pathauto": true
       },
       "created": 1795458307,
-      "updated": 1795711246,
+      "updated": 1796245748,
       "git": {
         "vendor": "github",
         "branch": "gh-pages"
@@ -723,22 +723,22 @@
       }
     },
     {
-      "id": "hax-morph",
+      "id": "future-traveler-view",
       "indent": 1,
-      "location": "pages/hax-morph/index.html",
-      "slug": "hax-morph",
+      "location": "pages/future-traveler-view/index.html",
+      "slug": "future-traveler-view",
       "order": 1,
       "parent": "rpg-character",
-      "title": "HAX Morph",
-      "description": "HAX decays into Headless Authoring Experience, back to HAX, then into Human, Agent, Experience. Every transition breaks down into pixel blocks and bit noise, with rpg-characters thrown into the static.",
+      "title": "Future Traveler View",
+      "description": "Put on the Future Traveler's hat in front of your camera and the goggles go on, showing how every piece of the page is made. Opt in to become a pixel Future Traveler that talks when you do, or stand in an animated scene from any era. The camera never leaves your browser.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/hax-morph/media/hax-morph.gif",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-traveler-view/media/future-traveler-view-still-800w.webp",
         "tags": [
-          "gif"
+          "interactive"
         ],
-        "created": 1795458309,
-        "updated": 1795622194
+        "created": 1796245748,
+        "updated": 1796245748
       }
     },
     {
@@ -1175,22 +1175,22 @@
       }
     },
     {
-      "id": "hax-the-web-game",
+      "id": "hax-morph",
       "indent": 1,
-      "location": "pages/hax-the-web-game/index.html",
-      "slug": "hax-the-web-game",
+      "location": "pages/hax-morph/index.html",
+      "slug": "hax-morph",
       "order": 2,
       "parent": "rpg-character",
-      "title": "HAX the Web",
-      "description": "A 16-bit title screen and speed run. Race an rpg-character through the web, jumping into glowing badges that each teach one piece of HAX, then read the run report.",
+      "title": "HAX Morph",
+      "description": "HAX decays into Headless Authoring Experience, back to HAX, then into Human, Agent, Experience. Every transition breaks down into pixel blocks and bit noise, with rpg-characters thrown into the static.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/hax-morph/media/hax-morph.gif",
         "tags": [
-          "game"
+          "gif"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1795622194
       }
     },
     {
@@ -1267,11 +1267,30 @@
       }
     },
     {
+      "id": "hax-the-web-game",
+      "indent": 1,
+      "location": "pages/hax-the-web-game/index.html",
+      "slug": "hax-the-web-game",
+      "order": 3,
+      "parent": "rpg-character",
+      "title": "HAX the Web",
+      "description": "A 16-bit title screen and speed run. Race an rpg-character through the web, jumping into glowing badges that each teach one piece of HAX, then read the run report.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp",
+        "tags": [
+          "game"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
       "id": "wanted-poster",
       "indent": 1,
       "location": "pages/wanted-poster/index.html",
       "slug": "wanted-poster",
-      "order": 3,
+      "order": 4,
       "parent": "rpg-character",
       "title": "WANTED: HAX",
       "description": "An old-west wanted poster for the Open Web Outlaw, starring the rpg-character in its cowboy hat. The reward is $0, because the source is already free for anyone who forks it.",
@@ -1290,7 +1309,7 @@
       "indent": 1,
       "location": "pages/hax-of-the-web/index.html",
       "slug": "hax-of-the-web",
-      "order": 4,
+      "order": 5,
       "parent": "rpg-character",
       "title": "HAX of the Web",
       "description": "A Halloween arcade title screen starring the rpg-character's zombie pirate girl (the element's zpg seed). Type cheat codes, ask Merlin, or press start to drop into a real HAXcms site and edit it.",

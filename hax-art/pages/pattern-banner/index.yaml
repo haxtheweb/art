@@ -2,7 +2,7 @@ id: pattern-banner
 indent: 1
 location: pages/pattern-banner/index.yaml
 slug: pattern-banner
-order: 60
+order: 61
 parent: brand
 title: Pattern banner
 description: ""

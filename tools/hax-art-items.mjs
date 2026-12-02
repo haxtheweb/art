@@ -257,6 +257,16 @@ const pieces = [
     tags: ["interactive"],
   },
   {
+    id: "future-traveler-view",
+    title: "Future Traveler View",
+    still: "haxtheweb/future-traveler-view/media/future-traveler-view-still.png",
+    alt: "Six era scenes in a grid, each with the Future Traveler's helmet and goggles in that era's style: a steam-age bill with brass gears, a deco sunburst, the World of Tomorrow with a rainbow and a rocket, a synthwave grid in neon rain, a green handheld screen, and terminal code rain.",
+    text: "Put on the Future Traveler's hat in front of your camera and the goggles go on, showing how every piece of the page is made. Opt in to become a pixel Future Traveler that talks when you do, or stand in an animated scene from any era. The camera never leaves your browser.",
+    play: PAGES + "haxtheweb/future-traveler-view/",
+    source: TREE + "haxtheweb/future-traveler-view",
+    tags: ["interactive"],
+  },
+  {
     id: "hax-morph",
     title: "HAX Morph",
     still: "haxtheweb/hax-morph/media/hax-morph.gif",

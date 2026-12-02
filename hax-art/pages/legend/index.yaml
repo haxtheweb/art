@@ -2,7 +2,7 @@ id: legend
 indent: 1
 location: pages/legend/index.yaml
 slug: legend
-order: 97
+order: 98
 parent: talks
 title: Legend
 description: ""
