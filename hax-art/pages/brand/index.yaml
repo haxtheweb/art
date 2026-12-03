@@ -2,7 +2,7 @@ id: brand
 indent: 1
 location: pages/brand/index.yaml
 slug: brand
-order: 109
+order: 120
 parent: media
 title: Brand assets
 description: ""

@@ -1,0 +1,20 @@
+{
+    "id": "poster-flash",
+    "indent": 2,
+    "location": "pages/poster-flash/index.json",
+    "slug": "poster-flash",
+    "order": 94,
+    "parent": "posters",
+    "title": "2000s web cartoon",
+    "description": "",
+    "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_flash_poster-800w.webp",
+        "tags": [
+            "across-time"
+        ],
+        "created": 1796333867,
+        "updated": 1796333867
+    },
+    "content": "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_flash_poster-1600w.webp\" alt=\"Bright sky-blue cartoon poster with a white starburst: chunky red HAX with a thick black outline, &quot;New episode in the lab!&quot;, a pixel human with a phone + the cartoon Future Traveler = a lightbulb in white rounded tiles, rounded pillars on a red Ubiquity bar with Efficient lit, and &quot;One person, one cartoon, the whole internet.&quot;\"></media-image>\n<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>\n<ul><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_flash_poster.png\">Full-size still</a></li><li><a href=\"https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_flash_poster.png\">View on GitHub</a></li></ul>"
+}

@@ -1,0 +1,16 @@
+id: poster-wartime
+indent: 2
+location: pages/poster-wartime/index.yaml
+slug: poster-wartime
+order: 88
+parent: posters
+title: "1940s home front"
+description: ""
+metadata:
+  published: true
+  image: "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_wartime_poster-800w.webp"
+  tags:
+    - across-time
+  created: 1796333867
+  updated: 1796333867
+content: "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_wartime_poster-1600w.webp\" alt=\"Cream home front poster with sunburst rays and an olive border: red stencil HAX, &quot;Together we rebuild&quot;, a pixel helper in an olive helmet with a wrench + the steel-helmet Future Traveler with a star = a yellow lightbulb, olive pillars on a navy Ubiquity band with Sustainable lit in red, and &quot;We saw the worst of us and chose to rebuild together.&quot;\"></media-image>\n<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>\n<ul><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_wartime_poster.png\">Full-size still</a></li><li><a href=\"https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_wartime_poster.png\">View on GitHub</a></li></ul>"

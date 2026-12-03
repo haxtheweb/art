@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>poster-genx</id>
+<indent>2</indent>
+<location>pages/poster-genx/index.xml</location>
+<slug>poster-genx</slug>
+<order>92</order>
+<parent>posters</parent>
+<title>1990s Gen X</title>
+<description></description>
+<metadata>
+<published>true</published>
+<image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_genx_poster-800w.webp</image>
+<tags>
+<item>across-time</item>
+</tags>
+<created>1796333867</created>
+<updated>1796333867</updated>
+</metadata>
+<content><![CDATA[<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_genx_poster-1600w.webp" alt="Photocopied show flyer on charcoal, taped at the corners: tall red HAX by a cracked-glass mark, a pixel guitarist in a ball cap + the Gen X Future Traveler in shades = a yellow lightbulb, tilted outlined pillars on Ubiquity with Remixable lit in red, and &quot;Some things are worth saving.&quot;"></media-image>
+<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>
+<ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_genx_poster.png">Full-size still</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_genx_poster.png">View on GitHub</a></li></ul>]]></content>
+</item>

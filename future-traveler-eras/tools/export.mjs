@@ -219,6 +219,7 @@ await sheet.setContent(
 await sheet.screenshot({ path: join(out, "contact-sheet.jpg"), type: "jpeg", quality: 88, fullPage: true });
 
 // ---------- the catalog ----------
+// an era's poster: the one it grew from (its `from`), or one named for it
 const poster = (name) => {
   const f = `haxtheweb/posters/social/${name}.png`;
   return name && existsSync(join(repo, f)) ? f : undefined;
@@ -246,7 +247,7 @@ const eras = list.map((x) => {
   const after =
     x.era === "tomorrow"
       ? prev.after_poster
-      : poster(x.from);
+      : poster(x.from) || poster(`hax_${x.era}_poster`);
   if (after) entry.after_poster = after;
   if (prev.third_party_reference) entry.third_party_reference = prev.third_party_reference;
   return entry;

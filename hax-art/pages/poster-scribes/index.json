@@ -1,0 +1,20 @@
+{
+    "id": "poster-scribes",
+    "indent": 2,
+    "location": "pages/poster-scribes/index.json",
+    "slug": "poster-scribes",
+    "order": 82,
+    "parent": "posters",
+    "title": "Scholars and scribes",
+    "description": "",
+    "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_scribes_poster-800w.webp",
+        "tags": [
+            "across-time"
+        ],
+        "created": 1796333867,
+        "updated": 1796333867
+    },
+    "content": "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_scribes_poster-1600w.webp\" alt=\"Illuminated manuscript page in a dark wooden frame: a blue and gold capital H with blackletter ax, a pixel scholar with a book + the vellum Future Traveler with a quill = a gold lightbulb, arched pillars on a blue Ubiquity band with Free and open lit in gold, and &quot;Save it, translate it, pass it on.&quot;\"></media-image>\n<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>\n<ul><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_scribes_poster.png\">Full-size still</a></li><li><a href=\"https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_scribes_poster.png\">View on GitHub</a></li></ul>"
+}
