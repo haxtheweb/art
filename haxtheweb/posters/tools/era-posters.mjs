@@ -313,7 +313,7 @@ function poster(id) {
   const h = look.human;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>HAX across time: ${esc(rec.label)}</title>
-${look.fonts.map((f) => `<link rel="stylesheet" href="/fonts/${f.replace("/", "/")}.css">`).join("")}
+${look.fonts.map((f) => `<link rel="stylesheet" href="/fonts/${f}.css">`).join("")}
 ${rpgImport()}
 <style>
   * { box-sizing: border-box; margin: 0; }
@@ -416,8 +416,14 @@ const srv = http
   .createServer((q, s) => {
     const url = decodeURIComponent(q.url.split("?")[0]);
     if (url.startsWith("/poster/")) {
+      // only an era this tool knows; the id used is ours, never the URL's
+      const id = Object.keys(ERAS).find((k) => k === url.slice(8));
+      if (!id) {
+        s.writeHead(404);
+        return s.end();
+      }
       s.writeHead(200, { "content-type": "text/html" });
-      return s.end(poster(url.slice(8)));
+      return s.end(poster(id));
     }
     if (url === "/sheet") {
       s.writeHead(200, { "content-type": "text/html" });
