@@ -111,7 +111,16 @@ const E = await import(net + "hax-future-traveler.js");
 const R = await import(net + "hax-future-traveler-registry.js");
 const S = await import("${base}haxcms-elements/lib/core/ui/haxcms-goggles-eras.js");
 const box = document.getElementById("box");
-globalThis.draw = (era, tint) => { render(E.futureTraveler(era, tint), box); return box.innerHTML; };
+globalThis.draw = (era, tint) => {
+  render(E.futureTraveler(era, tint), box);
+  // a copy without Lit's comment markers
+  const copy = box.cloneNode(true);
+  const walk = document.createTreeWalker(copy, NodeFilter.SHOW_COMMENT);
+  const marks = [];
+  while (walk.nextNode()) marks.push(walk.currentNode);
+  marks.forEach((m) => m.remove());
+  return copy.innerHTML;
+};
 globalThis.data = {
   eras: E.HAX_TRAVELER_ERAS,
   tints: Object.keys(E.HAX_TRAVELER_PILLAR_TINTS),
@@ -160,7 +169,6 @@ const data = await pg.evaluate(() => globalThis.data);
 // ---------- the drawings ----------
 const tidy = (html) =>
   html
-    .replace(/<!--[\s\S]*?-->/g, "")
     .replace(/>\s+</g, "><")
     .replace(/\s{2,}/g, " ")
     .trim();
