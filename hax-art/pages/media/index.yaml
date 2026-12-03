@@ -1,0 +1,14 @@
+id: media
+indent: 0
+location: pages/media/index.yaml
+slug: media
+order: 63
+parent: null
+title: Media and making
+description: ""
+metadata:
+  published: true
+  image: "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/contact-sheet-800w.webp"
+  created: 1796316733
+  updated: 1796316733
+content: "<p>The rest of the collection, and the how-to: the poster campaign, diagrams and explainers for talks, HAX's brand assets, how you may use any of it, and how to add something new.</p>\n<ul><li><a href=\"posters\">Posters: the HAX campus and social campaign</a></li><li><a href=\"talks\">Talks and explainers: diagrams and videos for presentations</a></li><li><a href=\"brand\">Brand assets: wordmarks, stickers, banners and flyers</a></li><li><a href=\"use-the-art\">Use the art: attribution, licensing and hotlinking</a></li><li><a href=\"make-more\">Make more: add a variant, an era, a poster or an interactive</a></li></ul>"

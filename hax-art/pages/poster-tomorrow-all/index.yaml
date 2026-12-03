@@ -1,8 +1,8 @@
 id: poster-tomorrow-all
-indent: 1
+indent: 2
 location: pages/poster-tomorrow-all/index.yaml
 slug: poster-tomorrow-all
-order: 82
+order: 79
 parent: posters
 title: "World of Tomorrow: UBIQUITY"
 description: ""

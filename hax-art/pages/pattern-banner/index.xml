@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>pattern-banner</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/pattern-banner/index.xml</location>
 <slug>pattern-banner</slug>
-<order>62</order>
+<order>100</order>
 <parent>brand</parent>
 <title>Pattern banner</title>
 <description></description>

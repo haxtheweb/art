@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>brand</id>
-<indent>0</indent>
+<indent>1</indent>
 <location>pages/brand/index.xml</location>
 <slug>brand</slug>
-<order>56</order>
-<parent></parent>
-<title>Brand</title>
+<order>96</order>
+<parent>media</parent>
+<title>Brand assets</title>
 <description></description>
 <metadata>
 <published>true</published>
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX.psu%20Future%20traveler-circle-800w.webp</image>
 <created>1795458309</created>
-<updated>1795622194</updated>
+<updated>1796316729</updated>
 </metadata>
-<content><![CDATA[<p>HAX logos, stickers, banners and posters. The vector logo is <a href="https://github.com/haxtheweb/art/blob/main/HAXLogo.svg">HAXLogo.svg</a>; layered source files (.psd, .ai) live in the <a href="https://github.com/haxtheweb/art/tree/main/haxtheweb">haxtheweb</a> folder on GitHub.</p>]]></content>
+<content><![CDATA[<p>HAX wordmarks, stickers, banners and flyers. The Future Traveler's own logo, badge and helmet mark are with <a href="future-traveler-logo">him</a>. The vector logo is <a href="https://github.com/haxtheweb/art/blob/main/HAXLogo.svg">HAXLogo.svg</a>; layered source files (.psd, .ai) live in the <a href="https://github.com/haxtheweb/art/tree/main/haxtheweb">haxtheweb</a> folder on GitHub.</p>]]></content>
 </item>

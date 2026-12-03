@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/hax-of-the-web/index.json",
     "slug": "hax-of-the-web",
-    "order": 55,
-    "parent": "rpg-character",
+    "order": 7,
+    "parent": "interactives",
     "title": "HAX of the Web",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-of-the-web/poster-800w.webp",
         "tags": [
-            "game"
+            "game",
+            "rpg-character"
         ],
         "created": 1795458309,
         "updated": 1795711246

@@ -1,9 +1,9 @@
 {
     "id": "poster-gameboy",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/poster-gameboy/index.json",
     "slug": "poster-gameboy",
-    "order": 75,
+    "order": 72,
     "parent": "posters",
     "title": "Game Boy",
     "description": "",

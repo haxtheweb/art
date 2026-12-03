@@ -6,13 +6,13 @@
     <description>Art and media from the HAX project, browsed with HAX.</description>
     <copyright>Copyright (C) 2026 https://art.hax.cloud</copyright>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:03:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:31:29 GMT</lastBuildDate>
     <generator>HAXcms</generator>
     <atom:link href="https://art.hax.cloud/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>HAX art</title>
       <link>https://art.hax.cloud/home</link>
-      <description>Art and media from HAX : open-source tools that let anyone create, remix and publish on the web without needing to understand the web. This portfolio is itself a HAXsite, built with the HAX CLI, and every image on it is pulled straight from the haxtheweb/art repository. Browse Future Traveler: the HAX mascot in every style Future Traveler across time: the icon in every era rpg-character: games and toys starring HAX&apos;s pixel character RPG me: make the character that is you across HAX Brand: log...</description>
+      <description>Art and media from HAX : open-source tools that let anyone create, remix and publish on the web without needing to understand the web. This portfolio is itself a HAXsite, built with the HAX CLI, and every image on it is pulled straight from the haxtheweb/art repository. Browse Interactives: every game, toy and playable piece in one place Future Traveler: HAX&apos;s mascot, his story, his eras and his logo rpg-character: HAX&apos;s remixable pixel character and everything made with it Media and making: ...</description>
       <guid>https://art.hax.cloud/home</guid>
       <pubDate>Mon, 23 Nov 2026 18:25:08 GMT</pubDate>
     </item>
@@ -24,13 +24,6 @@
       <category>flat-vector</category>
       <category>robot</category>
       <guid>https://art.hax.cloud/future-traveler-01</guid>
-      <pubDate>Mon, 23 Nov 2026 18:25:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Future Traveler</title>
-      <link>https://art.hax.cloud/future-traveler</link>
-      <description>The Future Traveler, HAX&apos;s official mascot, traveled to the future to bring our ideas to life. He moves through time, taking the best ideas of every era and carrying them into the future, where data flows like water. He is a variant of the rpg-character , itself a caricature of HAX&apos;s creator. He is on-model when he has a red helmet with a HAX visor band, steampunk goggles, a lightbulb on a stalk and a green backpack. The variants change the style and the setting, never those features. Filter ...</description>
-      <guid>https://art.hax.cloud/future-traveler</guid>
       <pubDate>Mon, 23 Nov 2026 18:25:08 GMT</pubDate>
     </item>
     <item>
@@ -254,6 +247,13 @@
       <category>crayon</category>
       <category>child-drawing</category>
       <guid>https://art.hax.cloud/future-traveler-34</guid>
+      <pubDate>Mon, 23 Nov 2026 18:25:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Future Traveler</title>
+      <link>https://art.hax.cloud/future-traveler</link>
+      <description>His story The Future Traveler is HAX&apos;s official mascot and its logo. He traveled to the future to bring our ideas to life. He moves through time, from exploring Egypt to 8-bit worlds, taking the best ideas of each era and carrying them forward so they can improve every space we work in. He has seen a future where data flows like water, and he is trying to bring it back so everyone can see what he sees as possible. He is a variant of the rpg-character , itself a caricature of HAX&apos;s creator, wh...</description>
+      <guid>https://art.hax.cloud/future-traveler</guid>
       <pubDate>Mon, 23 Nov 2026 18:25:08 GMT</pubDate>
     </item>
   </channel>

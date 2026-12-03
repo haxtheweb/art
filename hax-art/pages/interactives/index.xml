@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>interactives</id>
+<indent>0</indent>
+<location>pages/interactives/index.xml</location>
+<slug>interactives</slug>
+<order>1</order>
+<parent></parent>
+<title>Interactives</title>
+<description></description>
+<metadata>
+<published>true</published>
+<image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp</image>
+<created>1796316732</created>
+<updated>1796319089</updated>
+</metadata>
+<content><![CDATA[<p>Everything here plays in your browser: remix the Future Traveler's name, put on his goggles, glitch an rpg-character, race through the web, or watch HAX's story told as opening titles. Each page has a still, the story behind the piece and a button to play it. Filter by kind: interactive, tool, game or film.</p>]]></content>
+</item>

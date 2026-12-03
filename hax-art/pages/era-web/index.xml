@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-web</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-web/index.xml</location>
 <slug>era-web</slug>
-<order>35</order>
+<order>20</order>
 <parent>future-traveler-eras</parent>
 <title>1990s early web</title>
 <description></description>

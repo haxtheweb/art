@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-1980s</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-1980s/index.xml</location>
 <slug>poster-1980s</slug>
-<order>72</order>
+<order>69</order>
 <parent>posters</parent>
 <title>1980s corporate (Paul Rand homage)</title>
 <description></description>

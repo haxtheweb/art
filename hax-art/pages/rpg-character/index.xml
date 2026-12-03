@@ -4,7 +4,7 @@
 <indent>0</indent>
 <location>pages/rpg-character/index.xml</location>
 <slug>rpg-character</slug>
-<order>47</order>
+<order>60</order>
 <parent></parent>
 <title>rpg-character</title>
 <description></description>
@@ -12,9 +12,13 @@
 <published>true</published>
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp</image>
 <created>1795458309</created>
-<updated>1795622194</updated>
+<updated>1796316729</updated>
 </metadata>
-<content><![CDATA[<p>The <code>rpg-character</code> is a HAX web component: a little pixel character built from a seed, with hats, costumes, pets and more. Every piece here uses the element's own art. Here is one, live on this page:</p>
+<content><![CDATA[<p>The <code>rpg-character</code> is a HAX web component: a little pixel character built from a seed, with hats, costumes, pets and more. The same seed always makes the same character, so a name or a code is all it takes to bring yours anywhere HAX runs. The Future Traveler is one of its variants. Here is one, live on this page:</p>
 <rpg-character seed="btopro" hat="knight" walking=""></rpg-character>
-<ul><li><a href="https://github.com/haxtheweb/webcomponents/tree/main/elements/rpg-character">rpg-character on GitHub</a></li><li><a href="rpg-me">RPG me: make your own</a></li></ul>]]></content>
+<h2>Play with it</h2>
+<collection-list><collection-item line1="RPG me" line2="Make the character that is you across HAX." url="rpg-me" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp" alt="A pixel rpg-character on an 80s CRT over a synthwave grid." tags="rpg-character"></collection-item><collection-item line1="RPG Glitch" line2="Click for a new character, glitching on an 80s CRT." url="rpg-glitch" image="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif" alt="A pixel rpg-character on an 80s CRT over a synthwave grid, tearing into cyan and magenta slices and reassembling in a new costume, captioned hax_the_web, the future is remixable." tags="rpg-character"></collection-item><collection-item line1="HAX the Web" line2="A 16-bit speed run through 12 pieces of HAX." url="hax-the-web-game" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp" alt="Title screen: the rpg-character inside a ring of hex links above a HAX THE WEB banner and a blinking PRESS START." tags="rpg-character"></collection-item><collection-item line1="HAX of the Web" line2="A Halloween arcade title screen; press start into a real HAXcms site." url="hax-of-the-web" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-of-the-web/poster-800w.webp" alt="Arcade title screen: a pixel-art zombie pirate girl in front of a haunted house under a full moon, beside dripping horror letters reading HAX of the Web, with PRESS START below." tags="rpg-character"></collection-item></collection-list>
+<h2>Made with it</h2>
+<p>Media that stars the character, below. Every piece uses the element's own art.</p>
+<ul><li><a href="https://github.com/haxtheweb/webcomponents/tree/main/elements/rpg-character">rpg-character on GitHub</a></li></ul>]]></content>
 </item>

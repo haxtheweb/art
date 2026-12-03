@@ -1,10 +1,10 @@
 {
     "id": "future-traveler-02",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/future-traveler-02/index.json",
     "slug": "future-traveler-02",
-    "order": 3,
-    "parent": "future-traveler",
+    "order": 34,
+    "parent": "future-traveler-variants",
     "title": "Glitch double-exposure badge",
     "description": "",
     "metadata": {

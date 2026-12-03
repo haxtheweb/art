@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-tomorrow-accessible</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-tomorrow-accessible/index.xml</location>
 <slug>poster-tomorrow-accessible</slug>
-<order>83</order>
+<order>80</order>
 <parent>posters</parent>
 <title>World of Tomorrow: ACCESSIBLE</title>
 <description></description>

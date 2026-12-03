@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>hax-in-a-minute</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/hax-in-a-minute/index.xml</location>
 <slug>hax-in-a-minute</slug>
-<order>94</order>
+<order>91</order>
 <parent>talks</parent>
 <title>HAX in under a minute</title>
 <description></description>

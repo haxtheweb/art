@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-tomorrow-efficient</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-tomorrow-efficient/index.xml</location>
 <slug>era-tomorrow-efficient</slug>
-<order>41</order>
+<order>26</order>
 <parent>future-traveler-eras</parent>
 <title>1960s world of tomorrow: Efficient</title>
 <description></description>

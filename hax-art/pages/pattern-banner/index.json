@@ -1,9 +1,9 @@
 {
     "id": "pattern-banner",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/pattern-banner/index.json",
     "slug": "pattern-banner",
-    "order": 62,
+    "order": 100,
     "parent": "brand",
     "title": "Pattern banner",
     "description": "",

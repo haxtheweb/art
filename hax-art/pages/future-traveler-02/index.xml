@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-02</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-02/index.xml</location>
 <slug>future-traveler-02</slug>
-<order>3</order>
-<parent>future-traveler</parent>
+<order>34</order>
+<parent>future-traveler-variants</parent>
 <title>Glitch double-exposure badge</title>
 <description></description>
 <metadata>

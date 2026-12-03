@@ -16,9 +16,6 @@ Every image on this site is a raw GitHub URL, such as `https://raw.githubusercon
 How this was made
 -----------------
 
-Most Future Traveler variants are AI-generated remixes of the original human-made character. The interactive pieces (RPG Glitch, the HAX the Web game, HAX of the Web, the wanted poster, HAX in under a minute, the opening titles and Episode XXVI) and the poster campaign were made with an AI assistant (Claude) under HAX team direction. HAX's own writing and brand marks are not AI-generated.
+Most Future Traveler variants are AI-generated remixes of the original human-made character. The interactive pieces (F.U.T.U.R.E. Remix, Future Traveler View, RPG Glitch, the HAX the Web game, HAX of the Web, the opening titles and Episode XXVI), HAX Morph, the wanted poster, HAX in under a minute, the era icons and the poster campaign were made with an AI assistant (Claude) under HAX team direction. HAX's own writing and brand marks are not AI-generated.
 
-Add to the collection
----------------------
-
-Open a pull request on [haxtheweb/art](https://github.com/haxtheweb/art); [AGENTS.md](https://github.com/haxtheweb/art/blob/main/AGENTS.md) has the rules. To refresh this site after adding Future Traveler variants, run `node tools/hax-art-items.mjs` and import the result with the HAX CLI.
+Want to add something? See [Make more](make-more).

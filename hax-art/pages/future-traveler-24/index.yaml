@@ -1,9 +1,9 @@
 id: future-traveler-24
-indent: 1
+indent: 2
 location: pages/future-traveler-24/index.yaml
 slug: future-traveler-24
-order: 17
-parent: future-traveler
+order: 48
+parent: future-traveler-variants
 title: "Classic burst, face hidden"
 description: ""
 metadata:

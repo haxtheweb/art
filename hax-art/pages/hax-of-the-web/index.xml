@@ -4,8 +4,8 @@
 <indent>1</indent>
 <location>pages/hax-of-the-web/index.xml</location>
 <slug>hax-of-the-web</slug>
-<order>55</order>
-<parent>rpg-character</parent>
+<order>7</order>
+<parent>interactives</parent>
 <title>HAX of the Web</title>
 <description></description>
 <metadata>
@@ -13,6 +13,7 @@
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-of-the-web/poster-800w.webp</image>
 <tags>
 <item>game</item>
+<item>rpg-character</item>
 </tags>
 <created>1795458309</created>
 <updated>1795711246</updated>

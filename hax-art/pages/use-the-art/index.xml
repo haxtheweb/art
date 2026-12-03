@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>use-the-art</id>
-<indent>0</indent>
+<indent>1</indent>
 <location>pages/use-the-art/index.xml</location>
 <slug>use-the-art</slug>
-<order>101</order>
-<parent></parent>
+<order>105</order>
+<parent>media</parent>
 <title>Use the art</title>
 <description></description>
 <metadata>
 <published>true</published>
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-30-800w.webp</image>
 <created>1795458311</created>
-<updated>1795622194</updated>
+<updated>1796316729</updated>
 </metadata>
 <content><![CDATA[<h2>Attribution</h2>
 <p>HAX (haxtheweb), <a href="https://github.com/haxtheweb/art">https://github.com/haxtheweb/art</a></p>
@@ -21,7 +21,6 @@
 <h2>Hotlinking</h2>
 <p>Every image on this site is a raw GitHub URL, such as <code>https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-15.png</code>. File names in the repo are kept stable, so these links rarely change.</p>
 <h2>How this was made</h2>
-<p>Most Future Traveler variants are AI-generated remixes of the original human-made character. The interactive pieces (RPG Glitch, the HAX the Web game, HAX of the Web, the wanted poster, HAX in under a minute, the opening titles and Episode XXVI) and the poster campaign were made with an AI assistant (Claude) under HAX team direction. HAX's own writing and brand marks are not AI-generated.</p>
-<h2>Add to the collection</h2>
-<p>Open a pull request on <a href="https://github.com/haxtheweb/art">haxtheweb/art</a>; <a href="https://github.com/haxtheweb/art/blob/main/AGENTS.md">AGENTS.md</a> has the rules. To refresh this site after adding Future Traveler variants, run <code>node tools/hax-art-items.mjs</code> and import the result with the HAX CLI.</p>]]></content>
+<p>Most Future Traveler variants are AI-generated remixes of the original human-made character. The interactive pieces (F.U.T.U.R.E. Remix, Future Traveler View, RPG Glitch, the HAX the Web game, HAX of the Web, the opening titles and Episode XXVI), HAX Morph, the wanted poster, HAX in under a minute, the era icons and the poster campaign were made with an AI assistant (Claude) under HAX team direction. HAX's own writing and brand marks are not AI-generated.</p>
+<p>Want to add something? See <a href="make-more">Make more</a>.</p>]]></content>
 </item>

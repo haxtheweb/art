@@ -1,10 +1,10 @@
 {
     "id": "rpg-me",
-    "indent": 0,
+    "indent": 1,
     "location": "pages/rpg-me/index.json",
     "slug": "rpg-me",
-    "order": 48,
-    "parent": null,
+    "order": 4,
+    "parent": "interactives",
     "title": "RPG me",
     "description": "",
     "metadata": {
@@ -12,7 +12,7 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp",
         "tags": [
             "tool",
-            "interactive"
+            "rpg-character"
         ],
         "created": 1795458309,
         "updated": 1795622194

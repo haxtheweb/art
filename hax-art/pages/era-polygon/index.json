@@ -1,9 +1,9 @@
 {
     "id": "era-polygon",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/era-polygon/index.json",
     "slug": "era-polygon",
-    "order": 37,
+    "order": 22,
     "parent": "future-traveler-eras",
     "title": "32-bit polygons",
     "description": "",

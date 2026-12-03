@@ -1,9 +1,9 @@
 id: posters
-indent: 0
+indent: 1
 location: pages/posters/index.yaml
 slug: posters
-order: 67
-parent: null
+order: 64
+parent: media
 title: Posters
 description: ""
 metadata:

@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/future-traveler-view/index.json",
     "slug": "future-traveler-view",
-    "order": 50,
-    "parent": "rpg-character",
+    "order": 3,
+    "parent": "interactives",
     "title": "Future Traveler View",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-traveler-view/media/future-traveler-view-still-800w.webp",
         "tags": [
-            "interactive"
+            "interactive",
+            "Future Traveler"
         ],
         "created": 1796245748,
         "updated": 1796245748

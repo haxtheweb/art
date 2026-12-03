@@ -3,7 +3,7 @@
   <title>HAX art</title>
   <link href="https://art.hax.cloud/" rel="self" />
   <subtitle>Art and media from the HAX project, browsed with HAX.</subtitle>
-  <updated>2026-12-03T16:03:13.000Z</updated>
+  <updated>2026-12-03T17:31:29.000Z</updated>
   <author>
       <name>HAX (haxtheweb)</name>
   </author>
@@ -11,7 +11,7 @@
   <entry>
     <title>HAX art</title>
     <id>home</id>
-    <updated>2026-11-26T16:40:46.000Z</updated>
+    <updated>2026-12-03T16:52:09.000Z</updated>
     <published>2026-11-23T18:25:08.000Z</published>
     <summary>Art and media from the HAX project, browsed with HAX.</summary>
     <link href="https://art.hax.cloud/home"/>
@@ -20,7 +20,9 @@
       <![CDATA[ <p>Art and media from <a href="https://haxtheweb.org">HAX</a>: open-source tools that let anyone create, remix and publish on the web without needing to understand the web. This portfolio is itself a HAXsite, built with the HAX CLI, and every image on it is pulled straight from the <a href="https://github.com/haxtheweb/art">haxtheweb/art</a> repository.</p>
 <media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-1600w.webp" alt="The Future Traveler: red helmet with a HAX band, cyan goggles and a green backpack with a lightbulb, chin on his arms, in front of a white starburst in a red circle." caption="The Future Traveler, HAX's official mascot, in his classic pose."></media-image>
 <h2>Browse</h2>
-<ul><li><a href="future-traveler">Future Traveler: the HAX mascot in every style</a></li><li><a href="future-traveler-eras">Future Traveler across time: the icon in every era</a></li><li><a href="rpg-character">rpg-character: games and toys starring HAX's pixel character</a></li><li><a href="rpg-me">RPG me: make the character that is you across HAX</a></li><li><a href="brand">Brand: logos, stickers, banners and posters</a></li><li><a href="posters">Posters: the HAX campus and social campaign</a></li><li><a href="talks">Talks: diagrams and explainers for presentations</a></li><li><a href="use-the-art">Use the art: attribution, licensing and hotlinking</a></li></ul>
+<ul><li><a href="interactives">Interactives: every game, toy and playable piece in one place</a></li><li><a href="future-traveler">Future Traveler: HAX's mascot, his story, his eras and his logo</a></li><li><a href="rpg-character">rpg-character: HAX's remixable pixel character and everything made with it</a></li><li><a href="media">Media and making: posters, talks, brand assets, how to use the art and how to make more</a></li></ul>
+<h2>Play something</h2>
+<collection-list><collection-item line1="F.U.T.U.R.E. Remix" line2="Swap any word of his name; every mix is a sentence." url="future-remix" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp" alt="The Future Traveler in his 1920s roaring twenties look beside F.U.T.U.R.E. in gold, on black and gold deco, spelling out Fearlessly Unpacking Tomorrow's Ultra Rad Eurekas. A chip reads Top 3: The Original." tags="Future Traveler"></collection-item><collection-item line1="RPG Glitch" line2="Click for a new character, glitching on an 80s CRT." url="rpg-glitch" image="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif" alt="A pixel rpg-character on an 80s CRT over a synthwave grid, tearing into cyan and magenta slices and reassembling in a new costume, captioned hax_the_web, the future is remixable." tags="rpg-character"></collection-item><collection-item line1="HAX the Web" line2="A 16-bit speed run through 12 pieces of HAX." url="hax-the-web-game" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp" alt="Title screen: the rpg-character inside a ring of hex links above a HAX THE WEB banner and a blinking PRESS START." tags="rpg-character"></collection-item></collection-list>
 <p><strong>Dream it, remix it, have it, share it.</strong></p> ]]>
     </content>
   </entry>
@@ -36,20 +38,6 @@
       <![CDATA[ <media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-01-1600w.webp" alt="Red android-style face with glowing cyan goggles, a HAX band across the brow and a gold lightbulb on the forehead."></media-image>
 <ul><li><strong>Variant:</strong> #01</li><li><strong>Best for:</strong> Portrait</li><li><strong>Style:</strong> Flat vector, Portrait, Robot</li><li><strong>Setting:</strong> Future</li><li><strong>Size:</strong> 1024 × 1029 px</li></ul>
 <ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-01.jpeg">Full-size file</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/future-traveler/funny-traveler-01.jpeg">View on GitHub</a></li></ul> ]]>
-    </content>
-  </entry>
-  <entry>
-    <title>Future Traveler</title>
-    <id>future-traveler</id>
-    <updated>2026-11-25T15:56:34.000Z</updated>
-    <published>2026-11-23T18:25:08.000Z</published>
-    <summary>HAX&apos;s mascot, a red-helmeted time traveler, in every style.</summary>
-    <link href="https://art.hax.cloud/future-traveler"/>
-    
-    <content type="html">
-      <![CDATA[ <p>The Future Traveler, HAX's official mascot, traveled to the future to bring our ideas to life. He moves through time, taking the best ideas of every era and carrying them into the future, where data flows like water. He is a variant of the <code>rpg-character</code>, itself a caricature of HAX's creator.</p>
-<p>He is on-model when he has a red helmet with a HAX visor band, steampunk goggles, a lightbulb on a stalk and a green backpack. The variants change the style and the setting, never those features. Filter the grid below by role.</p>
-<ul><li><a href="https://github.com/haxtheweb/art/tree/main/future-traveler">Character sheet and story on GitHub</a></li></ul> ]]>
     </content>
   </entry>
   <entry>
@@ -358,6 +346,27 @@
       <![CDATA[ <media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-34-1600w.webp" alt="Crayon-style drawing of the traveler looking distressed with the caption 'I MY TUMMY HURTS'."></media-image>
 <ul><li><strong>Variant:</strong> #34</li><li><strong>Best for:</strong> Humor</li><li><strong>Style:</strong> Crayon, Child drawing, Humor</li><li><strong>Setting:</strong> Present</li><li><strong>Size:</strong> 1024 × 1024 px</li><li><strong>Notes:</strong> Intentionally naive style.</li></ul>
 <ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-34.png">Full-size file</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/future-traveler/funny-traveler-34.png">View on GitHub</a></li></ul> ]]>
+    </content>
+  </entry>
+  <entry>
+    <title>Future Traveler</title>
+    <id>future-traveler</id>
+    <updated>2026-12-03T17:25:56.000Z</updated>
+    <published>2026-11-23T18:25:08.000Z</published>
+    <summary>HAX&apos;s mascot and logo: his story, what makes him him, his eras, his variants and his logo.</summary>
+    <link href="https://art.hax.cloud/future-traveler"/>
+    
+    <content type="html">
+      <![CDATA[ <h2>His story</h2>
+<p>The Future Traveler is HAX's official mascot and its logo. He traveled to the future to bring our ideas to life. He moves through time, from exploring Egypt to 8-bit worlds, taking the best ideas of each era and carrying them forward so they can improve every space we work in. He has seen a future where data flows like water, and he is trying to bring it back so everyone can see what he sees as possible.</p>
+<p>He is a variant of the <a href="rpg-character">rpg-character</a>, itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His message: <strong>Dream it, remix it, have it, share it.</strong></p>
+<h2>What makes him him</h2>
+<ul><li><strong>Red helmet with HAX across it:</strong> He wears the project's name.</li><li><strong>Steampunk goggles:</strong> Seeing. He lends you the view; the lenses light when you look.</li><li><strong>The lightbulb, Eureka!:</strong> The idea, at the moment it arrives.</li><li><strong>Green backpack:</strong> Every idea he has collected, from every era, which he draws on to build the future.</li></ul>
+<p>Any era, any medium, but always the helmet with HAX on it, the goggles and the lightbulb. Always call him the Future Traveler; older names like World Traveler are retired. Colors: red, deep green, cyan and warm yellow. Tone: playful, never snarky.</p>
+<h2>He stars in</h2>
+<collection-list><collection-item line1="F.U.T.U.R.E. Remix" line2="Swap any word of his name; every mix is a sentence." url="future-remix" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp" alt="The Future Traveler in his 1920s roaring twenties look beside F.U.T.U.R.E. in gold, on black and gold deco, spelling out Fearlessly Unpacking Tomorrow's Ultra Rad Eurekas. A chip reads Top 3: The Original." tags="Future Traveler"></collection-item><collection-item line1="Future Traveler View" line2="Put on his hat in front of your camera and the goggles go on." url="future-traveler-view" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-traveler-view/media/future-traveler-view-still-800w.webp" alt="Six era scenes in a grid, each with the Future Traveler's helmet and goggles in that era's style: a steam-age bill with brass gears, a deco sunburst, the World of Tomorrow with a rainbow and a rocket, a synthwave grid in neon rain, a green handheld screen, and terminal code rain." tags="Future Traveler"></collection-item><collection-item line1="HAX across time posters" line2="The pillars told once per era, 1880s to the 1990s." url="poster-1880s" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_1880s_poster-800w.webp" alt="The HAX across time poster for the 1880s steam age." tags="Posters"></collection-item><collection-item line1="World of Tomorrow posters" line2="One poster for each HAX pillar." url="poster-tomorrow-all" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_tomorrow_all_poster-800w.webp" alt="The World of Tomorrow poster for ubiquity, with all seven pillars." tags="Posters"></collection-item></collection-list>
+<h2>More about him</h2>
+<ul><li><a href="https://github.com/haxtheweb/praw/blob/main/FUTURE-TRAVELER.md">His full story and what each part of him means (PRAW)</a></li><li><a href="https://github.com/haxtheweb/issues/issues/3462">The era contract: what every era of him carries, and the eras still to come</a></li><li><a href="https://github.com/haxtheweb/art/tree/main/future-traveler">Character sheet, story and how to make new on-model variants on GitHub</a></li><li><a href="https://github.com/haxtheweb/webcomponents/blob/master/elements/hax-network-bar/lib/hax-future-traveler.js">The code that draws his eras in the HAX network bar</a></li></ul> ]]>
     </content>
   </entry>
 </feed>

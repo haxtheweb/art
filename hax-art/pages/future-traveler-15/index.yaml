@@ -1,9 +1,9 @@
 id: future-traveler-15
-indent: 1
+indent: 2
 location: pages/future-traveler-15/index.yaml
 slug: future-traveler-15
-order: 11
-parent: future-traveler
+order: 42
+parent: future-traveler-variants
 title: Classic burst
 description: ""
 metadata:

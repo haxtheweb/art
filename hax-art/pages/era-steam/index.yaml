@@ -1,8 +1,8 @@
 id: era-steam
-indent: 1
+indent: 2
 location: pages/era-steam/index.yaml
 slug: era-steam
-order: 28
+order: 13
 parent: future-traveler-eras
 title: "1880s steam age"
 description: ""

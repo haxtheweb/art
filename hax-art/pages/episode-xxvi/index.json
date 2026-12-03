@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/episode-xxvi/index.json",
     "slug": "episode-xxvi",
-    "order": 96,
-    "parent": "talks",
+    "order": 9,
+    "parent": "interactives",
     "title": "Episode XXVI: Return of the Open Web",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/episode-xxvi/episode-xxvi-crawl-800w.webp",
         "tags": [
-            "interactive"
+            "film",
+            "HAX"
         ],
         "created": 1795458310,
         "updated": 1795711246

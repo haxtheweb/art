@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-ps</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-ps/index.xml</location>
 <slug>poster-ps</slug>
-<order>77</order>
+<order>74</order>
 <parent>posters</parent>
 <title>PlayStation</title>
 <description></description>

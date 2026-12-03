@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-19</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-19/index.xml</location>
 <slug>future-traveler-19</slug>
-<order>14</order>
-<parent>future-traveler</parent>
+<order>45</order>
+<parent>future-traveler-variants</parent>
 <title>8-bit RPG dungeon</title>
 <description></description>
 <metadata>

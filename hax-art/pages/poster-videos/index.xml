@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-videos</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-videos/index.xml</location>
 <slug>poster-videos</slug>
-<order>92</order>
+<order>89</order>
 <parent>posters</parent>
 <title>Campaign videos</title>
 <description></description>

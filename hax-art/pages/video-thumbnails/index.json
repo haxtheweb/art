@@ -1,9 +1,9 @@
 {
     "id": "video-thumbnails",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/video-thumbnails/index.json",
     "slug": "video-thumbnails",
-    "order": 66,
+    "order": 104,
     "parent": "brand",
     "title": "Video thumbnails",
     "description": "",

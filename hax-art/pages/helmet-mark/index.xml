@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>helmet-mark</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/helmet-mark/index.xml</location>
 <slug>helmet-mark</slug>
-<order>61</order>
-<parent>brand</parent>
+<order>59</order>
+<parent>future-traveler-logo</parent>
 <title>Helmet mark</title>
 <description></description>
 <metadata>

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>privacy</id>
-<indent>0</indent>
+<indent>1</indent>
 <location>pages/privacy/index.xml</location>
 <slug>privacy</slug>
-<order>104</order>
-<parent></parent>
+<order>109</order>
+<parent>about</parent>
 <title>Privacy</title>
 <description></description>
 <metadata>

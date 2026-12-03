@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-now</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-now/index.xml</location>
 <slug>era-now</slug>
-<order>27</order>
+<order>12</order>
 <parent>future-traveler-eras</parent>
 <title>Today</title>
 <description></description>

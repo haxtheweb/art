@@ -1,9 +1,9 @@
 {
     "id": "poster-tomorrow-accessible",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/poster-tomorrow-accessible/index.json",
     "slug": "poster-tomorrow-accessible",
-    "order": 83,
+    "order": 80,
     "parent": "posters",
     "title": "World of Tomorrow: ACCESSIBLE",
     "description": "",

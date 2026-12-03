@@ -1,17 +1,17 @@
 {
     "id": "talks",
-    "indent": 0,
+    "indent": 1,
     "location": "pages/talks/index.json",
     "slug": "talks",
-    "order": 93,
-    "parent": null,
-    "title": "Talks",
+    "order": 90,
+    "parent": "media",
+    "title": "Talks and explainers",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-in-a-minute/media/stills/05-lift-off-800w.webp",
         "created": 1795458310,
-        "updated": 1795622194
+        "updated": 1796316729
     },
-    "content": "<p>Diagrams and explainers for talks about HAX. The PNGs are ready for slides; the explainer comes as a page, a video, GIFs and a deck.</p>"
+    "content": "<p>Diagrams and explainers for talks about HAX. The PNGs are ready for slides; the explainer comes as a page, a video, GIFs and a deck. The opening titles and Episode XXVI are with the <a href=\"interactives\">interactives</a>.</p>"
 }

@@ -1,9 +1,9 @@
 {
     "id": "legend",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/legend/index.json",
     "slug": "legend",
-    "order": 99,
+    "order": 94,
     "parent": "talks",
     "title": "Legend",
     "description": "",

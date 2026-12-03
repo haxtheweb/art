@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-tomorrow-agnostic</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-tomorrow-agnostic/index.xml</location>
 <slug>poster-tomorrow-agnostic</slug>
-<order>87</order>
+<order>84</order>
 <parent>posters</parent>
 <title>World of Tomorrow: PLATFORM AGNOSTIC</title>
 <description></description>

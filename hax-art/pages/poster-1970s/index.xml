@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-1970s</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-1970s/index.xml</location>
 <slug>poster-1970s</slug>
-<order>71</order>
+<order>68</order>
 <parent>posters</parent>
 <title>1970s rainbow</title>
 <description></description>

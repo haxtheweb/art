@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-tomorrow-agnostic</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-tomorrow-agnostic/index.xml</location>
 <slug>era-tomorrow-agnostic</slug>
-<order>44</order>
+<order>29</order>
 <parent>future-traveler-eras</parent>
 <title>1960s world of tomorrow: Platform agnostic</title>
 <description></description>

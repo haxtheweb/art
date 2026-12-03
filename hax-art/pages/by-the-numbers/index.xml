@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>by-the-numbers</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/by-the-numbers/index.xml</location>
 <slug>by-the-numbers</slug>
-<order>97</order>
+<order>92</order>
 <parent>talks</parent>
 <title>HAX by the numbers</title>
 <description></description>

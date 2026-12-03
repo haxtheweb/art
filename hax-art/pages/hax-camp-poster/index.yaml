@@ -1,8 +1,8 @@
 id: hax-camp-poster
-indent: 1
+indent: 2
 location: pages/hax-camp-poster/index.yaml
 slug: hax-camp-poster
-order: 64
+order: 102
 parent: brand
 title: HAX Camp poster
 description: ""

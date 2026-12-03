@@ -1,9 +1,9 @@
 {
     "id": "poster-ps",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/poster-ps/index.json",
     "slug": "poster-ps",
-    "order": 77,
+    "order": 74,
     "parent": "posters",
     "title": "PlayStation",
     "description": "",
