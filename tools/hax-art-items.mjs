@@ -313,55 +313,165 @@ add({
 });
 
 // ---------- Future Traveler: across time ----------
-// One page per era icon in future-traveler-eras/eras.json. The icons are
-// exported from the network bar's code in haxtheweb/webcomponents.
+// The era contract (haxtheweb/issues#3462): the write-up and gallery on
+// Across time, then one page per era to play, hear and read. Everything
+// comes from future-traveler-eras/eras.json, which
+// future-traveler-eras/tools/export.mjs exports from the HAX code. The
+// playable parts are the site's own <future-traveler-era> and
+// <future-traveler-eras-gallery> (hax-art/custom/src), which load the
+// released eras; each page keeps a still of him for when they can't.
 const ERAS = "future-traveler-eras/";
 const eraCat = JSON.parse(await readFile(path.join(root, ERAS, "eras.json"), "utf8"));
+const SOUNDBOARD = "https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html";
+const CONTRACT = eraCat.contract;
+const recs = eraCat.records;
+// oldest first: the future comes after today
+const eraIds = Object.keys(recs).filter((id) => id !== "now");
+const timeline = [...eraIds.slice(0, eraIds.indexOf("future")), "now", ...eraIds.slice(eraIds.indexOf("future"))];
+const eraName = (id) => (id === "now" ? "Today" : recs[id].label);
+const pillarName = (r) => (r.pillar === "all" ? "All pillars" : eraCat.pillars[r.pillar].label);
+const leapName = (id) => (eraCat.leaps.find((l) => l[0] === id) || [id, id])[1];
+const entryFor = (id) => eraCat.eras.find((x) => x.id === `future-traveler-${id === "tomorrow" ? "tomorrow-ubiquity" : id}`);
+const RULES = [
+  ["Pillar", "No era, callback or feature ships without naming the HAX pillar it serves. Everything traces back to purpose."],
+  ["Leap", "Each era names its leap in how people share ideas, from a fixed list that ends at co-construct."],
+  ["Gathering", "Every cultural callback (music, screens, games) is something people gathered around."],
+  ["Five parts", "The helmet with HAX on it, the goggle band, the lenses and the lightbulb are always there, with the lens centers fixed, so the goggles line up in every era."],
+  ["The tear belongs to the time machine", "One shared tear between eras, which never inverts or flashes. Today is the one era that remixes the others, a block at a time."],
+  ["Sound is opt in", "Nothing plays until you press it, every sound has a caption, and every sound is made in the browser, so there is nothing to license."],
+  ["Motion", "Every era stills for visitors who ask for less motion, and nothing changes more than three times a second."],
+  ["Cheat code", "One uppercase word in the developer commands that travels to the era and plays one short effect that ends by itself."],
+  ["Goggles", "The era tints the goggles and voices the system's sounds, and has names you can say: \"Future, travel to...\"."],
+];
 add({
   id: "future-traveler-eras",
   parent: "future-traveler",
   title: "Across time",
   slug: "future-traveler-eras",
-  description: "The Future Traveler icon drawn the way each era would have drawn it.",
+  description: "The Future Traveler across human history: every era he carries an idea forward from, its HAX pillar, its leap and where people gathered.",
   image: raw(ERAS + "contact-sheet.jpg"),
   content: [
-    p("The Future Traveler has collected the best ideas of every era in his backpack, so his icon can be drawn the way each era would have drawn it: an 1880s engraving, a 1920s gold line drawing, a neon sign, four greens on a handheld screen. He is still him in all of them: the helmet with HAX on it, the goggles, the lightbulb."),
-    image(ERAS + "contact-sheet.jpg", "The Future Traveler icon in 20 era versions on dark gray, from the icon as it ships through engraving, art nouveau, art deco, rainbow, stripes, neon, handheld pixels, early web, a snapback cap, polygons and terminal, to the 1960s world of tomorrow in eight pillar colors.", "Every era at a glance."),
-    p("These are the eras the Future Traveler remixes through at the right end of the HAX network bar: hover him and he tears through every one, click and he stays in the next. Each follows one of the styles the <a href=\"posters\">posters</a> tell the story of the pillars in, and the world of tomorrow comes once per pillar, in that pillar's color."),
-    p("The icons are drawn in code (SVG) by Claude, an AI, under HAX team direction."),
+    p("The Future Traveler reaches back across human history and carries the best ideas forward, as the pillars of a bright, vibrant, accessible, open, fun and remixable future where we build knowledge and tools together. Each era names the leap it made in how people share ideas, the HAX pillar it stands on, and where people gathered. Open any era to play with him there and hear what HAX sounds like in that time."),
+    `<future-traveler-eras-gallery></future-traveler-eras-gallery>`,
+    cta(raw(ERAS + "future-traveler-eras.pdf"), "Download the full write-up (PDF)"),
+    `<h2>The contract every era keeps</h2>`,
+    `<ol>${RULES.map(([k, v]) => `<li><strong>${esc(k)}.</strong> ${esc(v)}</li>`).join("")}</ol>`,
+    image(ERAS + "contact-sheet.jpg", `The Future Traveler icon in all ${eraCat.eras.length} versions on dark gray, from the icon as it ships through cave walls, Egypt, Phoenicia, Rome, scribes, the press and the Renaissance, the steam age to the web, to the future we build, with the 1960s world of tomorrow in each pillar color.`, "Every era at a glance."),
+    p("He is drawn in code (SVG) by Claude, an AI, under HAX team direction, in the HAX network bar, where hovering today remixes him through every era and a click keeps the next one."),
     links([
+      [CONTRACT, "The era contract on GitHub"],
+      [SOUNDBOARD, "The soundboard: every era's sounds in one place"],
       [TREE + "future-traveler-eras", "SVG and PNG files, alt text and the catalog on GitHub"],
-      ["https://github.com/haxtheweb/webcomponents/blob/master/elements/hax-network-bar/lib/hax-future-traveler.js", "The code that draws them"],
+      [eraCat.source, "The code that draws them"],
+      [eraCat.registry, "Every era's record in code"],
     ]),
   ].join("\n"),
 });
-eraCat.eras.forEach((x) => {
+timeline.forEach((id) => {
+  const r = recs[id];
+  const x = entryFor(id);
   const png = ERAS + "png/" + x.id + ".png";
+  const name = eraName(id);
   add({
-    id: x.id.replace("future-traveler-", "era-"),
+    id: `era-${id}`,
     parent: "future-traveler-eras",
-    title: x.title,
-    slug: x.id.replace("future-traveler-", "era-"),
-    description: x.alt,
+    title: name,
+    slug: `era-${id}`,
+    description: `${r.phrase} ${r.innovation.then}`,
     image: raw(png),
-    tags: [x.pillar ? "pillar" : "era", x.era],
+    tags: [r.kind === "medium" ? "medium" : "era", r.pillar === "all" ? "all pillars" : r.pillar],
     content: [
-      image(png, x.alt),
+      `<future-traveler-era era="${esc(id)}"></future-traveler-era>`,
+      p(`<strong>${esc(r.phrase)}</strong>`),
+      `<h2>Then</h2>`,
+      p(esc(r.innovation.then)),
+      `<h2>Carried forward</h2>`,
+      p(esc(r.innovation.now)),
+      `<h2>The record</h2>`,
       facts([
-        ["Era", x.title],
-        ["Pillar", x.pillar ? label(x.pillar) : ""],
-        ["Size", "24 by 24 grid SVG, 512 × 512 px PNG"],
+        ["When", r.when],
+        ["Kind", r.kind === "medium" ? "A dated technology style" : "A period of history"],
+        ["Pillar", pillarName(r)],
+        ["Leap", `${leapName(r.leap)}: ${(eraCat.leaps.find((l) => l[0] === r.leap) || [])[2] || ""}`],
+        ["Technology", r.threads.tech],
+        ["Gathering", r.threads.gathering],
+        ["Music", r.threads.music],
+        ["Entertainment", r.threads.play],
+        ["Eureka! light", r.traveler.bulb],
+        ["Medium", r.medium],
+        ["Motion", r.traveler.motion],
+        ["Cheat code", `${r.cheat.code}: ${r.cheat.effect}`],
+        ["Say", (r.goggles.spoken || []).map((w) => `"Future, travel to ${w}"`).join(", ")],
       ]),
+      image(png, x.alt, `${name}, as a still.`),
       x.third_party_reference
         ? p(`<strong>Review before promoting.</strong> Follows ${esc(x.third_party_reference)}. See <a href="${REPO}LICENSING.md">LICENSING.md</a>.`)
         : "",
       links([
+        [`${SOUNDBOARD}?era=${id}`, `Hear ${name} on the soundboard`],
+        ["future-traveler-eras", "Every era, and the contract"],
         [x.url, "SVG file"],
         [x.png, "PNG file"],
         ...(x.after_poster ? [[REPO + x.after_poster, "The poster it follows"]] : []),
-        [REPO + x.file, "View on GitHub"],
+        [CONTRACT, "The era contract"],
       ]),
     ].filter(Boolean).join("\n"),
+  });
+  // the world of tomorrow comes once per pillar, under its own page
+  if (id === "tomorrow") {
+    eraCat.eras
+      .filter((t) => t.era === "tomorrow")
+      .forEach((t) => {
+        const tp = ERAS + "png/" + t.id + ".png";
+        add({
+          id: t.id.replace("future-traveler-", "era-"),
+          parent: "era-tomorrow",
+          title: t.title,
+          slug: t.id.replace("future-traveler-", "era-"),
+          description: t.alt,
+          image: raw(tp),
+          tags: ["pillar", t.pillar],
+          content: [
+            image(tp, t.alt),
+            facts([
+              ["Era", "1960s world of tomorrow"],
+              ["Pillar", eraCat.pillars[t.pillar].label],
+              ["Size", "24 by 24 grid SVG, 512 × 512 px PNG"],
+            ]),
+            t.third_party_reference
+              ? p(`<strong>Review before promoting.</strong> Follows ${esc(t.third_party_reference)}. See <a href="${REPO}LICENSING.md">LICENSING.md</a>.`)
+              : "",
+            links([
+              ["era-tomorrow", "The world of tomorrow: play it and hear it"],
+              [t.url, "SVG file"],
+              [t.png, "PNG file"],
+              ...(t.after_poster ? [[REPO + t.after_poster, "The poster it follows"]] : []),
+            ]),
+          ].filter(Boolean).join("\n"),
+        });
+      });
+  }
+});
+// a look the contract replaced keeps its page, pointing to what it became
+(eraCat.deprecated || []).forEach((x) => {
+  const png = ERAS + "png/" + x.id + ".png";
+  const now = x.superseded_by ? x.superseded_by.replace("future-traveler-", "era-") : "future-traveler-eras";
+  add({
+    id: x.id.replace("future-traveler-", "era-"),
+    parent: "future-traveler-eras",
+    title: `${x.title} (earlier look)`,
+    slug: x.id.replace("future-traveler-", "era-"),
+    description: x.alt,
+    image: raw(png),
+    tags: ["era"],
+    content: [
+      image(png, x.alt),
+      p(`An earlier look of his. It became <a href="${now}">${esc(x.superseded_by ? eraName(x.superseded_by.replace("future-traveler-", "")) : "a new era")}</a>; the files stay where they are.`),
+      links([
+        [x.url, "SVG file"],
+        [x.png, "PNG file"],
+      ]),
+    ].join("\n"),
   });
 });
 

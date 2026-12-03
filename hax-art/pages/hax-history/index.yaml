@@ -2,7 +2,7 @@ id: hax-history
 indent: 2
 location: pages/hax-history/index.yaml
 slug: hax-history
-order: 94
+order: 106
 parent: talks
 title: HAX history
 description: ""

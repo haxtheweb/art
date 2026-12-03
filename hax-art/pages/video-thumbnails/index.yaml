@@ -2,7 +2,7 @@ id: video-thumbnails
 indent: 2
 location: pages/video-thumbnails/index.yaml
 slug: video-thumbnails
-order: 105
+order: 117
 parent: brand
 title: Video thumbnails
 description: ""

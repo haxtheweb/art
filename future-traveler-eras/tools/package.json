@@ -1,0 +1,12 @@
+{
+  "name": "future-traveler-eras-tools",
+  "private": true,
+  "type": "module",
+  "description": "Exports the Future Traveler's eras (../svg, ../png, ../contact-sheet.jpg, ../eras.json, ../future-traveler-eras.pdf) from the HAX network bar's code and the era contract's registry.",
+  "scripts": {
+    "export": "node export.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.48.0"
+  }
+}

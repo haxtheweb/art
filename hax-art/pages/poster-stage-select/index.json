@@ -3,7 +3,7 @@
     "indent": 2,
     "location": "pages/poster-stage-select/index.json",
     "slug": "poster-stage-select",
-    "order": 88,
+    "order": 100,
     "parent": "posters",
     "title": "Select a Pillar",
     "description": "",

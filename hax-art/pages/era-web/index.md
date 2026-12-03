@@ -1,7 +1,35 @@
-*   **Era:** 1990s early web
-*   **Size:** 24 by 24 grid SVG, 512 × 512 px PNG
+**Everyone gets a page.**
 
+Then
+----
+
+The web gave anyone with a modem a page of their own and a way to link it to everyone else's.
+
+Carried forward
+---------------
+
+Your site is HTML you own, on standards nobody can take away.
+
+The record
+----------
+
+*   **When:** 1990s
+*   **Kind:** A period of history
+*   **Pillar:** Free and open
+*   **Leap:** Network: Everyone can publish to everyone.
+*   **Technology:** HTML, the hyperlink, the dial-up modem.
+*   **Gathering:** Web rings and guestbooks.
+*   **Music:** MIDI files on home pages.
+*   **Entertainment:** Home pages with hit counters.
+*   **Eureka! light:** Ribbed starburst
+*   **Medium:** Home page
+*   **Motion:** The starburst pulses.
+*   **Cheat code:** GEOCITIES: Already ships. The early-web page treatment.
+*   **Say:** "Future, travel to early web", "Future, travel to GeoCities"
+
+*   [Hear 1990s early web on the soundboard](https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=web)
+*   [Every era, and the contract](future-traveler-eras)
 *   [SVG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-web.svg)
 *   [PNG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-web.png)
 *   [The poster it follows](https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_1990s_poster.png)
-*   [View on GitHub](https://github.com/haxtheweb/art/blob/main/future-traveler-eras/svg/future-traveler-web.svg)
+*   [The era contract](https://github.com/haxtheweb/issues/issues/3462)

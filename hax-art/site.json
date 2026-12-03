@@ -18,7 +18,7 @@
         "pathauto": true
       },
       "created": 1795458307,
-      "updated": 1796319145,
+      "updated": 1796332206,
       "git": {
         "vendor": "github",
         "branch": "gh-pages"
@@ -110,32 +110,152 @@
       "order": 0,
       "parent": "future-traveler",
       "title": "Across time",
-      "description": "The Future Traveler icon drawn the way each era would have drawn it.",
+      "description": "The Future Traveler across human history: every era he carries an idea forward from, its HAX pillar, its leap and where people gathered.",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/contact-sheet-800w.webp",
         "created": 1795458309,
-        "updated": 1796319141
+        "updated": 1796332203
       }
     },
     {
-      "id": "era-now",
+      "id": "era-cave",
       "indent": 2,
-      "location": "pages/era-now/index.html",
-      "slug": "era-now",
+      "location": "pages/era-cave/index.html",
+      "slug": "era-cave",
       "order": 0,
       "parent": "future-traveler-eras",
-      "title": "Today",
-      "description": "The Future Traveler icon as it ships: a red dome helmet with HAX in white, a green goggle band with two cyan lenses, and a pale lightbulb on a short stalk above.",
+      "title": "Cave walls",
+      "description": "The first idea that outlived its maker. People painted what they knew on stone. For the first time, knowledge survived the person who held it.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-now-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-cave-800w.webp",
         "tags": [
           "era",
-          "now"
+          "sustainable"
         ],
-        "created": 1795458309,
-        "updated": 1795711246
+        "created": 1796331640,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-egypt",
+      "indent": 2,
+      "location": "pages/era-egypt/index.html",
+      "slug": "era-egypt",
+      "order": 1,
+      "parent": "future-traveler-eras",
+      "title": "Egypt",
+      "description": "Ideas that travel. Papyrus made writing light enough to roll up and carry. Ideas could leave the wall and cross a kingdom.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-egypt-800w.webp",
+        "tags": [
+          "era",
+          "agnostic"
+        ],
+        "created": 1796331640,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-phoenicia",
+      "indent": 2,
+      "location": "pages/era-phoenicia/index.html",
+      "slug": "era-phoenicia",
+      "order": 2,
+      "parent": "future-traveler-eras",
+      "title": "Phoenicia",
+      "description": "Letters anyone can learn. Traders spread an alphabet of 22 signs, simple enough that reading was no longer only for scribes.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-phoenicia-800w.webp",
+        "tags": [
+          "era",
+          "accessible"
+        ],
+        "created": 1796331640,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-rome",
+      "indent": 2,
+      "location": "pages/era-rome/index.html",
+      "slug": "era-rome",
+      "order": 3,
+      "parent": "future-traveler-eras",
+      "title": "Rome",
+      "description": "All roads carry ideas. Paved roads tied far places together, so messages, laws and people moved faster than ever before.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-rome-800w.webp",
+        "tags": [
+          "era",
+          "ubiquity"
+        ],
+        "created": 1796331640,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-scribes",
+      "indent": 2,
+      "location": "pages/era-scribes/index.html",
+      "slug": "era-scribes",
+      "order": 4,
+      "parent": "future-traveler-eras",
+      "title": "Scholars and scribes",
+      "description": "Save it, translate it, pass it on. Scholars translated the world's knowledge, monks copied books by hand, and choirs learned to write sound down as notes.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-scribes-800w.webp",
+        "tags": [
+          "era",
+          "open"
+        ],
+        "created": 1796331640,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-press",
+      "indent": 2,
+      "location": "pages/era-press/index.html",
+      "slug": "era-press",
+      "order": 5,
+      "parent": "future-traveler-eras",
+      "title": "Printing press",
+      "description": "Set it once, share it with everyone. Movable type, first in China and Korea and then in Europe, turned one page into thousands of identical copies.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-press-800w.webp",
+        "tags": [
+          "era",
+          "efficient"
+        ],
+        "created": 1796331640,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-renaissance",
+      "indent": 2,
+      "location": "pages/era-renaissance/index.html",
+      "slug": "era-renaissance",
+      "order": 6,
+      "parent": "future-traveler-eras",
+      "title": "Renaissance",
+      "description": "Sketch it before it's possible. Painters, philosophers and dreamers filled notebooks with machines that could not be built yet, and mixed art with science.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-renaissance-800w.webp",
+        "tags": [
+          "era",
+          "remixable"
+        ],
+        "created": 1796331640,
+        "updated": 1796332203
       }
     },
     {
@@ -143,19 +263,19 @@
       "indent": 2,
       "location": "pages/era-steam/index.html",
       "slug": "era-steam",
-      "order": 1,
+      "order": 7,
       "parent": "future-traveler-eras",
       "title": "1880s steam age",
-      "description": "The Future Traveler as an 1880s engraving: sepia helmet with ink contour lines and a serif HAX, brass goggles ringed with gear teeth, an outlined bulb.",
+      "description": "Build it from parts. Factories learned to build from standard, interchangeable parts, and steam presses put a newspaper in every hand.",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-steam-800w.webp",
         "tags": [
           "era",
-          "steam"
+          "extensible"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796332203
       }
     },
     {
@@ -163,19 +283,19 @@
       "indent": 2,
       "location": "pages/era-nouveau/index.html",
       "slug": "era-nouveau",
-      "order": 2,
+      "order": 8,
       "parent": "future-traveler-eras",
       "title": "1900s modern marvel",
-      "description": "The Future Traveler in art nouveau style: a teal helmet outlined in cream with a serif HAX, gold lenses, and gold whiplash curves rising at both sides.",
+      "description": "Ideas at the speed of a wire. The telegraph and telephone carried a message, then a voice, across a continent in an instant.",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-nouveau-800w.webp",
         "tags": [
           "era",
-          "nouveau"
+          "ubiquity"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796332203
       }
     },
     {
@@ -183,188 +303,68 @@
       "indent": 2,
       "location": "pages/era-deco/index.html",
       "slug": "era-deco",
-      "order": 3,
+      "order": 9,
       "parent": "future-traveler-eras",
       "title": "1920s roaring twenties",
-      "description": "The Future Traveler in art deco style: a black helmet lined in gold with a gold HAX, gold lenses and a gold sunburst fanning out behind him.",
+      "description": "One voice, every living room. Radio and cinema brought the same music, news and stories to people who could never have traveled to hear them.",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-deco-800w.webp",
         "tags": [
           "era",
-          "deco"
+          "accessible"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796332203
       }
     },
     {
-      "id": "era-rainbow",
+      "id": "era-wartime",
       "indent": 2,
-      "location": "pages/era-rainbow/index.html",
-      "slug": "era-rainbow",
-      "order": 4,
-      "parent": "future-traveler-eras",
-      "title": "1970s rainbow",
-      "description": "The Future Traveler in 1970s style: his helmet is one warm arch inside another, brown, red, orange, yellow and cream, with amber lenses.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-rainbow-800w.webp",
-        "tags": [
-          "era",
-          "rainbow"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "era-stripes",
-      "indent": 2,
-      "location": "pages/era-stripes/index.html",
-      "slug": "era-stripes",
-      "order": 5,
-      "parent": "future-traveler-eras",
-      "title": "1980s corporate",
-      "description": "The Future Traveler in 1980s corporate style: his helmet is built from white horizontal stripes, with white goggles, on no background.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-stripes-800w.webp",
-        "tags": [
-          "era",
-          "stripes"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "era-neon",
-      "indent": 2,
-      "location": "pages/era-neon/index.html",
-      "slug": "era-neon",
-      "order": 6,
-      "parent": "future-traveler-eras",
-      "title": "1980s cyberpunk",
-      "description": "The Future Traveler as a neon sign: a pink tube outline of the helmet and HAX, cyan goggle rings and a yellow bulb ring, each with a soft glow.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-neon-800w.webp",
-        "tags": [
-          "era",
-          "neon"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "era-handheld",
-      "indent": 2,
-      "location": "pages/era-handheld/index.html",
-      "slug": "era-handheld",
-      "order": 7,
-      "parent": "future-traveler-eras",
-      "title": "Handheld, four greens",
-      "description": "The Future Traveler as chunky pixels in four shades of green on a light green handheld screen.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-handheld-800w.webp",
-        "tags": [
-          "era",
-          "handheld"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "era-web",
-      "indent": 2,
-      "location": "pages/era-web/index.html",
-      "slug": "era-web",
-      "order": 8,
-      "parent": "future-traveler-eras",
-      "title": "1990s early web",
-      "description": "The Future Traveler in 1990s early web style: a rainbow gradient helmet with a hard navy drop shadow, a playful HAX and bright blue lenses.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-web-800w.webp",
-        "tags": [
-          "era",
-          "web"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "era-snapback",
-      "indent": 2,
-      "location": "pages/era-snapback/index.html",
-      "slug": "era-snapback",
-      "order": 9,
-      "parent": "future-traveler-eras",
-      "title": "1990s snapback",
-      "description": "The Future Traveler in a 1990s snapback: the helmet as a red ball cap with panel seams and a top button the stalk grows from, HAX in white above the snapback opening and its strap of three white snaps, the green goggle band with cyan lenses, and a lit yellow bulb.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-snapback-800w.webp",
-        "tags": [
-          "era",
-          "snapback"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "era-polygon",
-      "indent": 2,
-      "location": "pages/era-polygon/index.html",
-      "slug": "era-polygon",
+      "location": "pages/era-wartime/index.html",
+      "slug": "era-wartime",
       "order": 10,
       "parent": "future-traveler-eras",
-      "title": "32-bit polygons",
-      "description": "The Future Traveler in 32-bit style: a helmet of flat-shaded red polygons, teal faceted goggles and a faceted yellow bulb.",
+      "title": "1940s home front",
+      "description": "We saw the worst of us and chose to rebuild together. A global threat demanded cooperation on a scale never tried. Codebreakers built the first computers, and afterward nations chose rebuilding and reconciliation.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-polygon-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-wartime-800w.webp",
         "tags": [
           "era",
-          "polygon"
+          "sustainable"
         ],
-        "created": 1795458309,
-        "updated": 1795711246
+        "created": 1796331640,
+        "updated": 1796332203
       }
     },
     {
-      "id": "era-terminal",
+      "id": "era-tomorrow",
       "indent": 2,
-      "location": "pages/era-terminal/index.html",
-      "slug": "era-terminal",
+      "location": "pages/era-tomorrow/index.html",
+      "slug": "era-tomorrow",
       "order": 11,
       "parent": "future-traveler-eras",
-      "title": "Terminal",
-      "description": "The Future Traveler on a terminal: green phosphor outlines, a dashed inner arc, HAX in monospace and a block cursor at the lower right.",
+      "title": "1960s world of tomorrow",
+      "description": "The whole world watched at once. Television and satellites let hundreds of millions watch one event live, and room-sized computers helped take people to the moon.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-terminal-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-ubiquity-800w.webp",
         "tags": [
           "era",
-          "terminal"
+          "all pillars"
         ],
-        "created": 1795458309,
-        "updated": 1795711246
+        "created": 1796331640,
+        "updated": 1796332203
       }
     },
     {
       "id": "era-tomorrow-ubiquity",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-ubiquity/index.html",
       "slug": "era-tomorrow-ubiquity",
-      "order": 12,
-      "parent": "future-traveler-eras",
+      "order": 0,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Ubiquity",
       "description": "The Future Traveler as a 1960s travel poster badge: a teal helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted teal orbit ring and an orange star.",
       "metadata": {
@@ -372,19 +372,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-ubiquity-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "ubiquity"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-accessible",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-accessible/index.html",
       "slug": "era-tomorrow-accessible",
-      "order": 13,
-      "parent": "future-traveler-eras",
+      "order": 1,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Accessible",
       "description": "The Future Traveler as a 1960s travel poster badge: a Beaver Blue helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Beaver Blue orbit ring and an orange star.",
       "metadata": {
@@ -392,19 +392,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-accessible-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "accessible"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-efficient",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-efficient/index.html",
       "slug": "era-tomorrow-efficient",
-      "order": 14,
-      "parent": "future-traveler-eras",
+      "order": 2,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Efficient",
       "description": "The Future Traveler as a 1960s travel poster badge: a Invent Orange helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Invent Orange orbit ring and an orange star.",
       "metadata": {
@@ -412,19 +412,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-efficient-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "efficient"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-extensible",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-extensible/index.html",
       "slug": "era-tomorrow-extensible",
-      "order": 15,
-      "parent": "future-traveler-eras",
+      "order": 3,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Extensible",
       "description": "The Future Traveler as a 1960s travel poster badge: a Creek Teal helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Creek Teal orbit ring and an orange star.",
       "metadata": {
@@ -432,19 +432,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-extensible-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "extensible"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-open",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-open/index.html",
       "slug": "era-tomorrow-open",
-      "order": 16,
-      "parent": "future-traveler-eras",
+      "order": 4,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Free and open",
       "description": "The Future Traveler as a 1960s travel poster badge: a Keystone Yellow helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Keystone Yellow orbit ring and an orange star.",
       "metadata": {
@@ -452,19 +452,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-open-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "open"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-agnostic",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-agnostic/index.html",
       "slug": "era-tomorrow-agnostic",
-      "order": 17,
-      "parent": "future-traveler-eras",
+      "order": 5,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Platform agnostic",
       "description": "The Future Traveler as a 1960s travel poster badge: a Sky Blue helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Sky Blue orbit ring and an orange star.",
       "metadata": {
@@ -472,19 +472,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-agnostic-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "agnostic"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-remixable",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-remixable/index.html",
       "slug": "era-tomorrow-remixable",
-      "order": 18,
-      "parent": "future-traveler-eras",
+      "order": 6,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Remixable",
       "description": "The Future Traveler as a 1960s travel poster badge: a Original 87 Pink helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Original 87 Pink orbit ring and an orange star.",
       "metadata": {
@@ -492,19 +492,19 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-remixable-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "remixable"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
       }
     },
     {
       "id": "era-tomorrow-sustainable",
-      "indent": 2,
+      "indent": 3,
       "location": "pages/era-tomorrow-sustainable/index.html",
       "slug": "era-tomorrow-sustainable",
-      "order": 19,
-      "parent": "future-traveler-eras",
+      "order": 7,
+      "parent": "era-tomorrow",
       "title": "1960s world of tomorrow: Sustainable",
       "description": "The Future Traveler as a 1960s travel poster badge: a Future Lime helmet with HAX, navy goggles with cream lenses, on a cream disc with a tilted Future Lime orbit ring and an orange star.",
       "metadata": {
@@ -512,10 +512,249 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-sustainable-800w.webp",
         "tags": [
           "pillar",
-          "tomorrow"
+          "sustainable"
         ],
         "created": 1795458309,
-        "updated": 1795711246
+        "updated": 1796331637
+      }
+    },
+    {
+      "id": "era-rainbow",
+      "indent": 2,
+      "location": "pages/era-rainbow/index.html",
+      "slug": "era-rainbow",
+      "order": 12,
+      "parent": "future-traveler-eras",
+      "title": "1970s rainbow",
+      "description": "Everybody on the floor. Funk and disco were built by layering and reworking each other's grooves, and the first home video games moved play into the living room.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-rainbow-800w.webp",
+        "tags": [
+          "era",
+          "remixable"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-stripes",
+      "indent": 2,
+      "location": "pages/era-stripes/index.html",
+      "slug": "era-stripes",
+      "order": 13,
+      "parent": "future-traveler-eras",
+      "title": "1980s home computer",
+      "description": "Built in a garage. Hobbyists built computers on workbenches and in garages, swapped designs at club meetings, and put a machine in the home.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-stripes-800w.webp",
+        "tags": [
+          "era",
+          "open"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-neon",
+      "indent": 2,
+      "location": "pages/era-neon/index.html",
+      "slug": "era-neon",
+      "order": 14,
+      "parent": "future-traveler-eras",
+      "title": "1980s cyberpunk",
+      "description": "We imagined the network before we built it. Writers and filmmakers pictured a world of connected screens years before most people were online, and arcades glowed on every main street.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-neon-800w.webp",
+        "tags": [
+          "era",
+          "ubiquity"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-handheld",
+      "indent": 2,
+      "location": "pages/era-handheld/index.html",
+      "slug": "era-handheld",
+      "order": 15,
+      "parent": "future-traveler-eras",
+      "title": "Handheld, four greens",
+      "description": "Take it with you. Link up with a friend. Games left the living room and fit in a pocket, and a cable between two handhelds let friends trade and play face to face.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-handheld-800w.webp",
+        "tags": [
+          "medium",
+          "agnostic"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-genx",
+      "indent": 2,
+      "location": "pages/era-genx/index.html",
+      "slug": "era-genx",
+      "order": 16,
+      "parent": "future-traveler-eras",
+      "title": "1990s Gen X",
+      "description": "Some things are worth saving. A generation asked what the point of it all was, loudly. Old certainties were smashed, and the release showed what still mattered: things worth saving, defending, building and growing.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-genx-800w.webp",
+        "tags": [
+          "era",
+          "remixable"
+        ],
+        "created": 1796331641,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-web",
+      "indent": 2,
+      "location": "pages/era-web/index.html",
+      "slug": "era-web",
+      "order": 17,
+      "parent": "future-traveler-eras",
+      "title": "1990s early web",
+      "description": "Everyone gets a page. The web gave anyone with a modem a page of their own and a way to link it to everyone else's.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-web-800w.webp",
+        "tags": [
+          "era",
+          "open"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-polygon",
+      "indent": 2,
+      "location": "pages/era-polygon/index.html",
+      "slug": "era-polygon",
+      "order": 18,
+      "parent": "future-traveler-eras",
+      "title": "32-bit polygons",
+      "description": "Four controllers, one couch. Consoles shipped with four controller ports so a whole room could play together on one screen.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-polygon-800w.webp",
+        "tags": [
+          "medium",
+          "extensible"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-terminal",
+      "indent": 2,
+      "location": "pages/era-terminal/index.html",
+      "slug": "era-terminal",
+      "order": 19,
+      "parent": "future-traveler-eras",
+      "title": "1999 terminal",
+      "description": "See the code behind the world. As the decade closed, films and philosophy asked what was real, and a generation learned the world they used was made of code they could read.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-terminal-800w.webp",
+        "tags": [
+          "medium",
+          "open"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-flash",
+      "indent": 2,
+      "location": "pages/era-flash/index.html",
+      "slug": "era-flash",
+      "order": 20,
+      "parent": "future-traveler-eras",
+      "title": "2000s web cartoon",
+      "description": "One person, one cartoon, the whole internet. One person with one tool could draw, animate and publish a cartoon that millions watched and quoted to each other.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-flash-800w.webp",
+        "tags": [
+          "era",
+          "efficient"
+        ],
+        "created": 1796331641,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-now",
+      "indent": 2,
+      "location": "pages/era-now/index.html",
+      "slug": "era-now",
+      "order": 21,
+      "parent": "future-traveler-eras",
+      "title": "Today",
+      "description": "Dream it, remix it, have it, share it. Everything the Traveler carried forward is in one pack.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-now-800w.webp",
+        "tags": [
+          "era",
+          "all pillars"
+        ],
+        "created": 1795458309,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-future",
+      "indent": 2,
+      "location": "pages/era-future/index.html",
+      "slug": "era-future",
+      "order": 22,
+      "parent": "future-traveler-eras",
+      "title": "The future we build",
+      "description": "We will build a better tomorrow. Not written yet.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-future-800w.webp",
+        "tags": [
+          "era",
+          "all pillars"
+        ],
+        "created": 1796331641,
+        "updated": 1796332203
+      }
+    },
+    {
+      "id": "era-snapback",
+      "indent": 2,
+      "location": "pages/era-snapback/index.html",
+      "slug": "era-snapback",
+      "order": 23,
+      "parent": "future-traveler-eras",
+      "title": "1990s snapback (earlier look)",
+      "description": "The Future Traveler in a 1990s snapback: the helmet as a red ball cap with panel seams and a top button the stalk grows from, HAX in white above the snapback opening and its strap of three white snaps, the green goggle band with cyan lenses, and a lit yellow bulb.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-snapback-800w.webp",
+        "tags": [
+          "era"
+        ],
+        "created": 1796332206,
+        "updated": 1796332206
       }
     },
     {
