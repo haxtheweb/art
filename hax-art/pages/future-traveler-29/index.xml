@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-29</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-29/index.xml</location>
 <slug>future-traveler-29</slug>
-<order>21</order>
-<parent>future-traveler</parent>
+<order>52</order>
+<parent>future-traveler-variants</parent>
 <title>The ocean is rising</title>
 <description></description>
 <metadata>

@@ -4,8 +4,8 @@
 <indent>1</indent>
 <location>pages/rpg-glitch/index.xml</location>
 <slug>rpg-glitch</slug>
-<order>49</order>
-<parent>rpg-character</parent>
+<order>5</order>
+<parent>interactives</parent>
 <title>RPG Glitch</title>
 <description></description>
 <metadata>
@@ -13,6 +13,7 @@
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif</image>
 <tags>
 <item>interactive</item>
+<item>rpg-character</item>
 </tags>
 <created>1795458309</created>
 <updated>1795622194</updated>

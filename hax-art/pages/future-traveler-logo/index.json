@@ -1,0 +1,17 @@
+{
+    "id": "future-traveler-logo",
+    "indent": 1,
+    "location": "pages/future-traveler-logo/index.json",
+    "slug": "future-traveler-logo",
+    "order": 58,
+    "parent": "future-traveler",
+    "title": "Logo and icons",
+    "description": "",
+    "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-logo/png/logo-512-800w.webp",
+        "created": 1796319144,
+        "updated": 1796319144
+    },
+    "content": "<p>The Future Traveler is the logo that represents the HAX platform. The <code>hax:future-traveler</code> icon comes in every size favicons, web app manifests and app installers need, with ready-to-copy sets for the HAXcms site boilerplate, the HAXcms platform pages and the desktop app. Start with the SVG.</p>\n<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-logo/png/logo-512-1600w.webp\" alt=\"The Future Traveler logo: his red helmet with HAX across it, goggles with cyan lenses and a lightbulb on a stalk.\" caption=\"The platform logo, as it ships.\"></media-image>\n<p>When there is no room for all of him, the short form is the goggles: the two lenses. A lightbulb on its own is not HAX, since a bulb by itself means a tip everywhere else.</p>\n<ul><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-logo/svg/logo.svg\">Logo SVG</a></li><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-logo/svg/logo-on-white.svg\">Logo SVG on white</a></li><li><a href=\"https://github.com/haxtheweb/art/tree/main/future-traveler-logo\">Every size, and the sets for HAXcms and the desktop app, on GitHub</a></li></ul>"
+}

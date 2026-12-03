@@ -1,8 +1,8 @@
 id: poster-ps
-indent: 1
+indent: 2
 location: pages/poster-ps/index.yaml
 slug: poster-ps
-order: 77
+order: 75
 parent: posters
 title: PlayStation
 description: ""

@@ -1,10 +1,10 @@
 {
     "id": "contact",
-    "indent": 0,
+    "indent": 1,
     "location": "pages/contact/index.json",
     "slug": "contact",
-    "order": 103,
-    "parent": null,
+    "order": 109,
+    "parent": "about",
     "title": "Contact",
     "description": "",
     "metadata": {

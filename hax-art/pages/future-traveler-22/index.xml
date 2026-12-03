@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-22</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-22/index.xml</location>
 <slug>future-traveler-22</slug>
-<order>16</order>
-<parent>future-traveler</parent>
+<order>47</order>
+<parent>future-traveler-variants</parent>
 <title>Pixel helmet face</title>
 <description></description>
 <metadata>

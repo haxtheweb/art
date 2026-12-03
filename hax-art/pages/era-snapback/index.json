@@ -1,9 +1,9 @@
 {
     "id": "era-snapback",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/era-snapback/index.json",
     "slug": "era-snapback",
-    "order": 36,
+    "order": 21,
     "parent": "future-traveler-eras",
     "title": "1990s snapback",
     "description": "",

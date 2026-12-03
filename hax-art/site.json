@@ -18,7 +18,7 @@
         "pathauto": true
       },
       "created": 1795458307,
-      "updated": 1796313793,
+      "updated": 1796319145,
       "git": {
         "vendor": "github",
         "branch": "gh-pages"
@@ -79,33 +79,48 @@
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-800w.webp",
         "created": 1795458308,
-        "updated": 1795711246
+        "updated": 1796319141
       }
     },
     {
-      "id": "future-traveler-01",
+      "id": "future-remix",
       "indent": 1,
-      "location": "pages/future-traveler-01/index.html",
-      "slug": "future-traveler-01",
+      "location": "pages/future-remix/index.html",
+      "slug": "future-remix",
       "order": 0,
-      "parent": "future-traveler",
-      "title": "Android portrait",
-      "description": "Red android-style face with glowing cyan goggles, a HAX band across the brow and a gold lightbulb on the forehead.",
+      "parent": "interactives",
+      "title": "F.U.T.U.R.E. Remix",
+      "description": "Why is he the Future Traveler? Swap any word of F.U.T.U.R.E. and it is still a sentence, travel through his eras and the page changes with him, or pick one of the golden ten: the top 3 and one for each pillar. Built from real HAX elements, with posters and a GIF ready for social media.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-01-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp",
         "tags": [
-          "portrait",
-          "flat-vector",
-          "robot"
+          "interactive",
+          "Future Traveler"
         ],
-        "created": 1795458308,
-        "updated": 1795711246
+        "created": 1796313793,
+        "updated": 1796313793
+      }
+    },
+    {
+      "id": "future-traveler-eras",
+      "indent": 1,
+      "location": "pages/future-traveler-eras/index.html",
+      "slug": "future-traveler-eras",
+      "order": 0,
+      "parent": "future-traveler",
+      "title": "Across time",
+      "description": "The Future Traveler icon drawn the way each era would have drawn it.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/contact-sheet-800w.webp",
+        "created": 1795458309,
+        "updated": 1796319141
       }
     },
     {
       "id": "era-now",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-now/index.html",
       "slug": "era-now",
       "order": 0,
@@ -124,587 +139,8 @@
       }
     },
     {
-      "id": "rpg-glitch",
-      "indent": 1,
-      "location": "pages/rpg-glitch/index.html",
-      "slug": "rpg-glitch",
-      "order": 0,
-      "parent": "rpg-character",
-      "title": "RPG Glitch",
-      "description": "The rpg-character on an 80s CRT, glitching between versions of itself. Click for a new character with a costume, pet, mood and pose from the element's wardrobe. Every character gets a link and a HAX embed code.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif",
-        "tags": [
-          "interactive"
-        ],
-        "created": 1795458309,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "hax-the-web-sticker",
-      "indent": 1,
-      "location": "pages/hax-the-web-sticker/index.html",
-      "slug": "hax-the-web-sticker",
-      "order": 0,
-      "parent": "brand",
-      "title": "HAX the Web sticker",
-      "description": "Die-cut sticker: the h-a-x THE WEB wordmark in chunky black pixel letters between pixel curly braces, with a white border.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-sticker_v1-2-800w.webp",
-        "tags": [
-          "sticker"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "poster-1880s",
-      "indent": 1,
-      "location": "pages/poster-1880s/index.html",
-      "slug": "poster-1880s",
-      "order": 0,
-      "parent": "posters",
-      "title": "1880s steam age",
-      "description": "Sepia Victorian engraving-style poster: \"The Grand & Marvellous HAX, Open Source Authoring Engine\" with brass gears, a human, the Future Traveler and a lightbulb forming Humans + Agents = Experience, above seven stone pillars labeled with the HAX pillars on a Ubiquity base.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_1880s_poster-800w.webp",
-        "tags": [
-          "across-time"
-        ],
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "hax-in-a-minute",
-      "indent": 1,
-      "location": "pages/hax-in-a-minute/index.html",
-      "slug": "hax-in-a-minute",
-      "order": 0,
-      "parent": "talks",
-      "title": "HAX in under a minute",
-      "description": "A one-minute doodle explainer of HAX.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-in-a-minute/media/stills/05-lift-off-800w.webp",
-        "tags": [
-          "explainer"
-        ],
-        "created": 1795458310,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "future-traveler",
-      "indent": 0,
-      "location": "pages/future-traveler/index.html",
-      "slug": "future-traveler",
-      "order": 1,
-      "parent": null,
-      "title": "Future Traveler",
-      "description": "HAX's mascot, a red-helmeted time traveler, in every style.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-800w.webp",
-        "created": 1795458308,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "future-traveler-02",
-      "indent": 1,
-      "location": "pages/future-traveler-02/index.html",
-      "slug": "future-traveler-02",
-      "order": 1,
-      "parent": "future-traveler",
-      "title": "Glitch double-exposure badge",
-      "description": "Starburst badge with the traveler duplicated and glitching, several HAX visors overlapping.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-02-800w.webp",
-        "tags": [
-          "badge",
-          "starburst-badge",
-          "glitch",
-          "cartoon"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-03",
-      "indent": 1,
-      "location": "pages/future-traveler-03/index.html",
-      "slug": "future-traveler-03",
-      "order": 2,
-      "parent": "future-traveler",
-      "title": "Egyptian wall",
-      "description": "The traveler drawn on a torch-lit hieroglyph wall, lit by a flashlight beam, with a second figure at lower right.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-03-800w.webp",
-        "tags": [
-          "time-travel",
-          "painting",
-          "hieroglyphs"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-06",
-      "indent": 1,
-      "location": "pages/future-traveler-06/index.html",
-      "slug": "future-traveler-06",
-      "order": 3,
-      "parent": "future-traveler",
-      "title": "Helmet icon (checkerboard)",
-      "description": "Orange helmet icon with HAX band, green goggles and a lightbulb on top, on a checkerboard background.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-06-800w.webp",
-        "tags": [
-          "icon",
-          "flat-vector"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-08",
-      "indent": 1,
-      "location": "pages/future-traveler-08/index.html",
-      "slug": "future-traveler-08",
-      "order": 4,
-      "parent": "future-traveler",
-      "title": "Cyberpunk traveler",
-      "description": "A man in a red HAX hoodie and goggles holding a glowing lightbulb on a cable, in a neon rain-soaked city, sword on his back.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-08-800w.webp",
-        "tags": [
-          "scene",
-          "photoreal",
-          "cyberpunk",
-          "human"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-09",
-      "indent": 1,
-      "location": "pages/future-traveler-09/index.html",
-      "slug": "future-traveler-09",
-      "order": 5,
-      "parent": "future-traveler",
-      "title": "Green helmet portrait",
-      "description": "Green helmet icon with a smiling human face, HAX band, goggles and lightbulb, on light gray.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-09-800w.webp",
-        "tags": [
-          "icon",
-          "portrait",
-          "color-variant"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-11",
-      "indent": 1,
-      "location": "pages/future-traveler-11/index.html",
-      "slug": "future-traveler-11",
-      "order": 6,
-      "parent": "future-traveler",
-      "title": "Foil balloon",
-      "description": "A silver star-shaped foil balloon printed with the helmeted traveler on a black background.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-11-800w.webp",
-        "tags": [
-          "merch",
-          "product-mockup",
-          "3d",
-          "humor"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-12",
-      "indent": 1,
-      "location": "pages/future-traveler-12/index.html",
-      "slug": "future-traveler-12",
-      "order": 7,
-      "parent": "future-traveler",
-      "title": "Paper-cut collage",
-      "description": "Torn-paper collage of the traveler resting his chin on his arm, red and white paper burst behind, yellow lightbulb.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-12-800w.webp",
-        "tags": [
-          "badge",
-          "paper-craft",
-          "collage",
-          "starburst-badge"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-13",
-      "indent": 1,
-      "location": "pages/future-traveler-13/index.html",
-      "slug": "future-traveler-13",
-      "order": 8,
-      "parent": "future-traveler",
-      "title": "Hoodie kid, tan burst",
-      "description": "Traveler in a red HAX hoodie with goggles and green backpack, hands on a desk, tan and orange starburst.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-13-800w.webp",
-        "tags": [
-          "badge",
-          "starburst-badge",
-          "flat-vector",
-          "sketch"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-15",
-      "indent": 1,
-      "location": "pages/future-traveler-15/index.html",
-      "slug": "future-traveler-15",
-      "order": 9,
-      "parent": "future-traveler",
-      "title": "Classic burst",
-      "description": "The baseline look: red helmet with HAX band, cyan goggles, green backpack with lightbulb, chin on arms, white starburst in a red circle.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-800w.webp",
-        "tags": [
-          "badge",
-          "starburst-badge",
-          "flat-vector"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-17",
-      "indent": 1,
-      "location": "pages/future-traveler-17/index.html",
-      "slug": "future-traveler-17",
-      "order": 10,
-      "parent": "future-traveler",
-      "title": "Helmet icon, light gray",
-      "description": "Orange helmet with HAX band, green goggles with cyan lenses and a lightbulb on top, on light gray.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-17-800w.webp",
-        "tags": [
-          "icon",
-          "flat-vector"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-18",
-      "indent": 1,
-      "location": "pages/future-traveler-18/index.html",
-      "slug": "future-traveler-18",
-      "order": 11,
-      "parent": "future-traveler",
-      "title": "Halloween",
-      "description": "The traveler lies chin-on-arms on cobblestones under a full moon among twisted trees and pumpkins.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-18-800w.webp",
-        "tags": [
-          "seasonal",
-          "scene",
-          "gothic"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-19",
-      "indent": 1,
-      "location": "pages/future-traveler-19/index.html",
-      "slug": "future-traveler-19",
-      "order": 12,
-      "parent": "future-traveler",
-      "title": "8-bit RPG dungeon",
-      "description": "Pixel-art traveler in a torch-lit stone dungeon with a status plate reading 'WORLD TRAVELER, HP 100/100, MP 50/100'.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-19-800w.webp",
-        "tags": [
-          "rpg",
-          "pixel-art",
-          "game"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-20",
-      "indent": 1,
-      "location": "pages/future-traveler-20/index.html",
-      "slug": "future-traveler-20",
-      "order": 13,
-      "parent": "future-traveler",
-      "title": "Helmet icon, light gray (alt)",
-      "description": "Orange helmet with HAX band, green goggles and a lightbulb on top, on light gray.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-20-800w.webp",
-        "tags": [
-          "icon",
-          "flat-vector"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-22",
-      "indent": 1,
-      "location": "pages/future-traveler-22/index.html",
-      "slug": "future-traveler-22",
-      "order": 14,
-      "parent": "future-traveler",
-      "title": "Pixel helmet face",
-      "description": "Pixel-art orange helmet with HAX band, green goggles and lightbulb, a smiling human face below.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-22-800w.webp",
-        "tags": [
-          "icon",
-          "pixel-art",
-          "8-bit"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-24",
-      "indent": 1,
-      "location": "pages/future-traveler-24/index.html",
-      "slug": "future-traveler-24",
-      "order": 15,
-      "parent": "future-traveler",
-      "title": "Classic burst, face hidden",
-      "description": "Flat-vector starburst badge: helmet, goggles and backpack with the face hidden behind folded arms.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-24-800w.webp",
-        "tags": [
-          "badge",
-          "starburst-badge",
-          "flat-vector"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-25",
-      "indent": 1,
-      "location": "pages/future-traveler-25/index.html",
-      "slug": "future-traveler-25",
-      "order": 16,
-      "parent": "future-traveler",
-      "title": "Helmet portrait, cyan goggles",
-      "description": "Red helmet with HAX band, glowing cyan goggles and a lightbulb on top, calm human face below, on light gray.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-25-800w.webp",
-        "tags": [
-          "icon",
-          "portrait"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-27",
-      "indent": 1,
-      "location": "pages/future-traveler-27/index.html",
-      "slug": "future-traveler-27",
-      "order": 17,
-      "parent": "future-traveler",
-      "title": "Layered papercraft",
-      "description": "Layered cut-paper version of the traveler with soft shadows under a white and red burst.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-27-800w.webp",
-        "tags": [
-          "badge",
-          "paper-craft",
-          "3d",
-          "starburst-badge"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-28",
-      "indent": 1,
-      "location": "pages/future-traveler-28/index.html",
-      "slug": "future-traveler-28",
-      "order": 18,
-      "parent": "future-traveler",
-      "title": "Toy-room 3D",
-      "description": "A small 3D-rendered traveler in a red HAX hoodie, hands in pockets, in a sunlit playroom with books and blocks.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-28-800w.webp",
-        "tags": [
-          "scene",
-          "3d",
-          "render",
-          "character"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-29",
-      "indent": 1,
-      "location": "pages/future-traveler-29/index.html",
-      "slug": "future-traveler-29",
-      "order": 19,
-      "parent": "future-traveler",
-      "title": "The ocean is rising",
-      "description": "Engraving-style circle: the traveler surfs a giant wave above sandcastles; caption 'The ocean is rising.'",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-29-800w.webp",
-        "tags": [
-          "comic",
-          "engraving",
-          "web-metaphor"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-30",
-      "indent": 1,
-      "location": "pages/future-traveler-30/index.html",
-      "slug": "future-traveler-30",
-      "order": 20,
-      "parent": "future-traveler",
-      "title": "Sticker badge",
-      "description": "Teal rounded badge showing a red helmet with HAX band, blue goggles and a gold lightbulb.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-30-800w.webp",
-        "tags": [
-          "sticker",
-          "flat-vector",
-          "color-variant"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-31",
-      "indent": 1,
-      "location": "pages/future-traveler-31/index.html",
-      "slug": "future-traveler-31",
-      "order": 21,
-      "parent": "future-traveler",
-      "title": "Pixel helmet, detailed",
-      "description": "Detailed pixel-art orange helmet with HAX band, cyan goggles, lightbulb and a smiling face.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-31-800w.webp",
-        "tags": [
-          "icon",
-          "pixel-art",
-          "16-bit"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-34",
-      "indent": 1,
-      "location": "pages/future-traveler-34/index.html",
-      "slug": "future-traveler-34",
-      "order": 22,
-      "parent": "future-traveler",
-      "title": "I my tummy hurts",
-      "description": "Crayon-style drawing of the traveler looking distressed with the caption 'I MY TUMMY HURTS'.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-34-800w.webp",
-        "tags": [
-          "humor",
-          "crayon",
-          "child-drawing"
-        ],
-        "created": 1795458308,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-35",
-      "indent": 1,
-      "location": "pages/future-traveler-35/index.html",
-      "slug": "future-traveler-35",
-      "order": 23,
-      "parent": "future-traveler",
-      "title": "Pixel helmet, green goggles",
-      "description": "Pixel-art orange helmet with HAX band and dark green goggles with cyan lenses, a lightbulb on top.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-35-800w.webp",
-        "tags": [
-          "icon",
-          "pixel-art",
-          "8-bit",
-          "color-variant"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
       "id": "era-steam",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-steam/index.html",
       "slug": "era-steam",
       "order": 1,
@@ -723,100 +159,8 @@
       }
     },
     {
-      "id": "future-traveler-view",
-      "indent": 1,
-      "location": "pages/future-traveler-view/index.html",
-      "slug": "future-traveler-view",
-      "order": 1,
-      "parent": "rpg-character",
-      "title": "Future Traveler View",
-      "description": "Put on the Future Traveler's hat in front of your camera and the goggles go on, showing how every piece of the page is made. Opt in to become a pixel Future Traveler that talks when you do, or stand in an animated scene from any era. The camera never leaves your browser.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-traveler-view/media/future-traveler-view-still-800w.webp",
-        "tags": [
-          "interactive"
-        ],
-        "created": 1796245748,
-        "updated": 1796245748
-      }
-    },
-    {
-      "id": "hax-wordmark",
-      "indent": 1,
-      "location": "pages/hax-wordmark/index.html",
-      "slug": "hax-wordmark",
-      "order": 1,
-      "parent": "brand",
-      "title": "h-a-x THE WEB wordmark",
-      "description": "The h-a-x THE WEB wordmark in black pixel letters between pixel curly braces.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/2019-08-14_13-05-52-800w.webp",
-        "tags": [
-          "logo"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "poster-1900s",
-      "indent": 1,
-      "location": "pages/poster-1900s/index.html",
-      "slug": "poster-1900s",
-      "order": 1,
-      "parent": "posters",
-      "title": "1900s modern marvel",
-      "description": "Cream Art Nouveau poster: \"HAX, a Modern Marvel of the New Century\" with a human, the Future Traveler and a lightbulb, a Headless Authoring Experience ribbon and seven pillars on a Ubiquity base.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_1900s_poster-800w.webp",
-        "tags": [
-          "across-time"
-        ],
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "hax-the-web-intro",
-      "indent": 1,
-      "location": "pages/hax-the-web-intro/index.html",
-      "slug": "hax-the-web-intro",
-      "order": 1,
-      "parent": "talks",
-      "title": "HAX The Web opening titles",
-      "description": "A 30-second neon title sequence. Credits tell the HAX story from a napkin in 2015 to hundreds of courses while red neon letters drift by, then lock into the HAX / THE / WEB mark. Play, pause, scrub, or read every credit as text.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-the-web-intro/media/stills/title-lock-800w.webp",
-        "tags": [
-          "interactive"
-        ],
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-eras",
-      "indent": 0,
-      "location": "pages/future-traveler-eras/index.html",
-      "slug": "future-traveler-eras",
-      "order": 2,
-      "parent": null,
-      "title": "Future Traveler across time",
-      "description": "The Future Traveler icon drawn the way each era would have drawn it.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/contact-sheet-800w.webp",
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
       "id": "era-nouveau",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-nouveau/index.html",
       "slug": "era-nouveau",
       "order": 2,
@@ -836,7 +180,7 @@
     },
     {
       "id": "era-deco",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-deco/index.html",
       "slug": "era-deco",
       "order": 3,
@@ -856,7 +200,7 @@
     },
     {
       "id": "era-rainbow",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-rainbow/index.html",
       "slug": "era-rainbow",
       "order": 4,
@@ -876,7 +220,7 @@
     },
     {
       "id": "era-stripes",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-stripes/index.html",
       "slug": "era-stripes",
       "order": 5,
@@ -896,7 +240,7 @@
     },
     {
       "id": "era-neon",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-neon/index.html",
       "slug": "era-neon",
       "order": 6,
@@ -916,7 +260,7 @@
     },
     {
       "id": "era-handheld",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-handheld/index.html",
       "slug": "era-handheld",
       "order": 7,
@@ -936,7 +280,7 @@
     },
     {
       "id": "era-web",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-web/index.html",
       "slug": "era-web",
       "order": 8,
@@ -956,7 +300,7 @@
     },
     {
       "id": "era-snapback",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-snapback/index.html",
       "slug": "era-snapback",
       "order": 9,
@@ -976,7 +320,7 @@
     },
     {
       "id": "era-polygon",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-polygon/index.html",
       "slug": "era-polygon",
       "order": 10,
@@ -996,7 +340,7 @@
     },
     {
       "id": "era-terminal",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-terminal/index.html",
       "slug": "era-terminal",
       "order": 11,
@@ -1016,7 +360,7 @@
     },
     {
       "id": "era-tomorrow-ubiquity",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-ubiquity/index.html",
       "slug": "era-tomorrow-ubiquity",
       "order": 12,
@@ -1036,7 +380,7 @@
     },
     {
       "id": "era-tomorrow-accessible",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-accessible/index.html",
       "slug": "era-tomorrow-accessible",
       "order": 13,
@@ -1056,7 +400,7 @@
     },
     {
       "id": "era-tomorrow-efficient",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-efficient/index.html",
       "slug": "era-tomorrow-efficient",
       "order": 14,
@@ -1076,7 +420,7 @@
     },
     {
       "id": "era-tomorrow-extensible",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-extensible/index.html",
       "slug": "era-tomorrow-extensible",
       "order": 15,
@@ -1096,7 +440,7 @@
     },
     {
       "id": "era-tomorrow-open",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-open/index.html",
       "slug": "era-tomorrow-open",
       "order": 16,
@@ -1116,7 +460,7 @@
     },
     {
       "id": "era-tomorrow-agnostic",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-agnostic/index.html",
       "slug": "era-tomorrow-agnostic",
       "order": 17,
@@ -1136,7 +480,7 @@
     },
     {
       "id": "era-tomorrow-remixable",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-remixable/index.html",
       "slug": "era-tomorrow-remixable",
       "order": 18,
@@ -1156,7 +500,7 @@
     },
     {
       "id": "era-tomorrow-sustainable",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/era-tomorrow-sustainable/index.html",
       "slug": "era-tomorrow-sustainable",
       "order": 19,
@@ -1175,46 +519,121 @@
       }
     },
     {
-      "id": "future-remix",
-      "indent": 1,
-      "location": "pages/future-remix/index.html",
-      "slug": "future-remix",
-      "order": 2,
-      "parent": "rpg-character",
-      "title": "F.U.T.U.R.E. Remix",
-      "description": "Why is he the Future Traveler? Swap any word of F.U.T.U.R.E. and it is still a sentence, travel through his eras and the page changes with him, or pick one of the golden ten: the top 3 and one for each pillar. Built from real HAX elements, with posters and a GIF ready for social media.",
+      "id": "future-traveler-01",
+      "indent": 2,
+      "location": "pages/future-traveler-01/index.html",
+      "slug": "future-traveler-01",
+      "order": 0,
+      "parent": "future-traveler-variants",
+      "title": "Android portrait",
+      "description": "Red android-style face with glowing cyan goggles, a HAX band across the brow and a gold lightbulb on the forehead.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-01-800w.webp",
         "tags": [
-          "interactive"
+          "portrait",
+          "flat-vector",
+          "robot"
         ],
-        "created": 1796313793,
-        "updated": 1796313793
+        "created": 1795458308,
+        "updated": 1795711246
       }
     },
     {
-      "id": "logo-explorations",
-      "indent": 1,
-      "location": "pages/logo-explorations/index.html",
-      "slug": "logo-explorations",
-      "order": 2,
-      "parent": "brand",
-      "title": "Logo explorations",
-      "description": "Sheet of HAX logo sketches: the letters H, A and X stacked as black pixel blocks in several arrangements, some with THE and WEB tucked in.",
+      "id": "future-traveler-badge",
+      "indent": 2,
+      "location": "pages/future-traveler-badge/index.html",
+      "slug": "future-traveler-badge",
+      "order": 0,
+      "parent": "future-traveler-logo",
+      "title": "Future Traveler badge",
+      "description": "Circular badge: the Future Traveler in a red HAX helmet and cyan goggles peeking over his arms in front of a red and white starburst, lightbulb glowing.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/117737906-d7618480-b1c8-11eb-8971-0885bdedd853-800w.webp",
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX.psu%20Future%20traveler-circle-800w.webp",
         "tags": [
-          "logo"
+          "badge"
         ],
         "created": 1795458309,
         "updated": 1795711246
       }
     },
     {
-      "id": "poster-1920s",
+      "id": "hax-morph",
       "indent": 1,
+      "location": "pages/hax-morph/index.html",
+      "slug": "hax-morph",
+      "order": 0,
+      "parent": "rpg-character",
+      "title": "HAX Morph",
+      "description": "HAX decays into Headless Authoring Experience, back to HAX, then into Human, Agent, Experience. Every transition breaks down into pixel blocks and bit noise, with rpg-characters thrown into the static.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/hax-morph/media/hax-morph.gif",
+        "tags": [
+          "gif"
+        ],
+        "created": 1795458309,
+        "updated": 1795622194
+      }
+    },
+    {
+      "id": "posters",
+      "indent": 1,
+      "location": "pages/posters/index.html",
+      "slug": "posters",
+      "order": 0,
+      "parent": "media",
+      "title": "Posters",
+      "description": "The HAX campus and social campaign: posters across time, console homages, the Quest and the World of Tomorrow.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_tomorrow_all_poster-800w.webp",
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "poster-1880s",
+      "indent": 2,
+      "location": "pages/poster-1880s/index.html",
+      "slug": "poster-1880s",
+      "order": 0,
+      "parent": "posters",
+      "title": "1880s steam age",
+      "description": "Sepia Victorian engraving-style poster: \"The Grand & Marvellous HAX, Open Source Authoring Engine\" with brass gears, a human, the Future Traveler and a lightbulb forming Humans + Agents = Experience, above seven stone pillars labeled with the HAX pillars on a Ubiquity base.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_1880s_poster-800w.webp",
+        "tags": [
+          "across-time"
+        ],
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "poster-1900s",
+      "indent": 2,
+      "location": "pages/poster-1900s/index.html",
+      "slug": "poster-1900s",
+      "order": 1,
+      "parent": "posters",
+      "title": "1900s modern marvel",
+      "description": "Cream Art Nouveau poster: \"HAX, a Modern Marvel of the New Century\" with a human, the Future Traveler and a lightbulb, a Headless Authoring Experience ribbon and seven pillars on a Ubiquity base.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_1900s_poster-800w.webp",
+        "tags": [
+          "across-time"
+        ],
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "poster-1920s",
+      "indent": 2,
       "location": "pages/poster-1920s/index.html",
       "slug": "poster-1920s",
       "order": 2,
@@ -1232,138 +651,8 @@
       }
     },
     {
-      "id": "episode-xxvi",
-      "indent": 1,
-      "location": "pages/episode-xxvi/index.html",
-      "slug": "episode-xxvi",
-      "order": 2,
-      "parent": "talks",
-      "title": "Episode XXVI: Return of the Open Web",
-      "description": "A space-opera opening crawl that catches people up on HAX: where it came from, the web standards it stands on, and where it is in 2026. It ends on a Join the Rebellion card. Viewers with reduced motion get a static, readable version.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/episode-xxvi/episode-xxvi-crawl-800w.webp",
-        "tags": [
-          "interactive"
-        ],
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "rpg-character",
-      "indent": 0,
-      "location": "pages/rpg-character/index.html",
-      "slug": "rpg-character",
-      "order": 3,
-      "parent": null,
-      "title": "rpg-character",
-      "description": "Games and toys starring HAX's remixable pixel character.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp",
-        "created": 1795458309,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "hax-morph",
-      "indent": 1,
-      "location": "pages/hax-morph/index.html",
-      "slug": "hax-morph",
-      "order": 3,
-      "parent": "rpg-character",
-      "title": "HAX Morph",
-      "description": "HAX decays into Headless Authoring Experience, back to HAX, then into Human, Agent, Experience. Every transition breaks down into pixel blocks and bit noise, with rpg-characters thrown into the static.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/hax-morph/media/hax-morph.gif",
-        "tags": [
-          "gif"
-        ],
-        "created": 1795458309,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "hax-the-web-game",
-      "indent": 1,
-      "location": "pages/hax-the-web-game/index.html",
-      "slug": "hax-the-web-game",
-      "order": 4,
-      "parent": "rpg-character",
-      "title": "HAX the Web",
-      "description": "A 16-bit title screen and speed run. Race an rpg-character through the web, jumping into glowing badges that each teach one piece of HAX, then read the run report.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp",
-        "tags": [
-          "game"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "wanted-poster",
-      "indent": 1,
-      "location": "pages/wanted-poster/index.html",
-      "slug": "wanted-poster",
-      "order": 5,
-      "parent": "rpg-character",
-      "title": "WANTED: HAX",
-      "description": "An old-west wanted poster for the Open Web Outlaw, starring the rpg-character in its cowboy hat. The reward is $0, because the source is already free for anyone who forks it.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/wanted-poster/hax-wanted-poster-wall-800w.webp",
-        "tags": [
-          "poster"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "hax-of-the-web",
-      "indent": 1,
-      "location": "pages/hax-of-the-web/index.html",
-      "slug": "hax-of-the-web",
-      "order": 6,
-      "parent": "rpg-character",
-      "title": "HAX of the Web",
-      "description": "A Halloween arcade title screen starring the rpg-character's zombie pirate girl (the element's zpg seed). Type cheat codes, ask Merlin, or press start to drop into a real HAXcms site and edit it.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-of-the-web/poster-800w.webp",
-        "tags": [
-          "game"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "future-traveler-badge",
-      "indent": 1,
-      "location": "pages/future-traveler-badge/index.html",
-      "slug": "future-traveler-badge",
-      "order": 3,
-      "parent": "brand",
-      "title": "Future Traveler badge",
-      "description": "Circular badge: the Future Traveler in a red HAX helmet and cyan goggles peeking over his arms in front of a red and white starburst, lightbulb glowing.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX.psu%20Future%20traveler-circle-800w.webp",
-        "tags": [
-          "badge"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
       "id": "poster-1970s",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-1970s/index.html",
       "slug": "poster-1970s",
       "order": 3,
@@ -1381,66 +670,8 @@
       }
     },
     {
-      "id": "by-the-numbers",
-      "indent": 1,
-      "location": "pages/by-the-numbers/index.html",
-      "slug": "by-the-numbers",
-      "order": 3,
-      "parent": "talks",
-      "title": "HAX by the numbers",
-      "description": "HAX by the numbers, 2015 to 2025: six colored icons with counts, including 675, 53, 29, 44, 247, 567, 67,515 and 14.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/3-800w.webp",
-        "tags": [
-          "diagram"
-        ],
-        "created": 1795458311,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "rpg-me",
-      "indent": 0,
-      "location": "pages/rpg-me/index.html",
-      "slug": "rpg-me",
-      "order": 4,
-      "parent": null,
-      "title": "RPG me",
-      "description": "Make the character that is you across HAX, in a stand-alone tool at rpg.art.hax.cloud.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp",
-        "tags": [
-          "tool",
-          "interactive"
-        ],
-        "created": 1795458309,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "helmet-mark",
-      "indent": 1,
-      "location": "pages/helmet-mark/index.html",
-      "slug": "helmet-mark",
-      "order": 4,
-      "parent": "brand",
-      "title": "Helmet mark",
-      "description": "The Future Traveler's red HAX helmet and glowing cyan goggles peeking over folded arms, on white.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-full-800w.webp",
-        "tags": [
-          "logo"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
       "id": "poster-1980s",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-1980s/index.html",
       "slug": "poster-1980s",
       "order": 4,
@@ -1458,138 +689,8 @@
       }
     },
     {
-      "id": "hax-history",
-      "indent": 1,
-      "location": "pages/hax-history/index.html",
-      "slug": "hax-history",
-      "order": 4,
-      "parent": "talks",
-      "title": "HAX history",
-      "description": "Dense timeline of HAX history on a black background, with many small yellow lightbulb markers and labeled icons along a horizontal line.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/HAX%20history-800w.webp",
-        "tags": [
-          "diagram"
-        ],
-        "created": 1795458311,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "brand",
-      "indent": 0,
-      "location": "pages/brand/index.html",
-      "slug": "brand",
-      "order": 5,
-      "parent": null,
-      "title": "Brand",
-      "description": "Logos, stickers, banners and posters.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX.psu%20Future%20traveler-circle-800w.webp",
-        "created": 1795458309,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "pattern-banner",
-      "indent": 1,
-      "location": "pages/pattern-banner/index.html",
-      "slug": "pattern-banner",
-      "order": 5,
-      "parent": "brand",
-      "title": "Pattern banner",
-      "description": "Wide gray banner of hexagons scattered with small pixel icons: hats, lightning bolts, molecules and tiny characters.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/Asset%201-800w.webp",
-        "tags": [
-          "banner"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "web-inar-banner",
-      "indent": 1,
-      "location": "pages/web-inar-banner/index.html",
-      "slug": "web-inar-banner",
-      "order": 6,
-      "parent": "brand",
-      "title": "h-a-x THE WEB-INAR banner",
-      "description": "Event banner: h-a-x THE WEB-INAR in white pixel letters between pixel braces on a dark hexagon pattern.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX%20Eventbrite-800w.webp",
-        "tags": [
-          "banner"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "hax-camp-poster",
-      "indent": 1,
-      "location": "pages/hax-camp-poster/index.html",
-      "slug": "hax-camp-poster",
-      "order": 7,
-      "parent": "brand",
-      "title": "HAX Camp poster",
-      "description": "HAX Camp event poster with the h-a-x THE WEB wordmark over a photo of a stone university tower, followed by event details.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/haxcampposter-800w.webp",
-        "tags": [
-          "poster"
-        ],
-        "created": 1795458309,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "contribute-flyer",
-      "indent": 1,
-      "location": "pages/contribute-flyer/index.html",
-      "slug": "contribute-flyer",
-      "order": 8,
-      "parent": "brand",
-      "title": "Contribute flyer",
-      "description": "Dark flyer titled Contribute to HAX the Web, explaining what HAX is, common use cases, the project in action and how to contribute, with QR codes.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/haxflyer-800w.webp",
-        "tags": [
-          "poster"
-        ],
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "video-thumbnails",
-      "indent": 1,
-      "location": "pages/video-thumbnails/index.html",
-      "slug": "video-thumbnails",
-      "order": 9,
-      "parent": "brand",
-      "title": "Video thumbnails",
-      "description": "Video thumbnail: HAX THE WEB ADVENTURE in bold red, white and purple letters over a black and white photo, with a red starburst badge.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/Creating%20web%20components-800w.webp",
-        "tags": [
-          "banner"
-        ],
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
       "id": "poster-1980s-cyberpunk",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-1980s-cyberpunk/index.html",
       "slug": "poster-1980s-cyberpunk",
       "order": 5,
@@ -1607,43 +708,8 @@
       }
     },
     {
-      "id": "legend",
-      "indent": 1,
-      "location": "pages/legend/index.html",
-      "slug": "legend",
-      "order": 5,
-      "parent": "talks",
-      "title": "Legend",
-      "description": "Legend for the HAX diagrams on black: icons for developers, projects and end users, each with its role.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/Legend-800w.webp",
-        "tags": [
-          "diagram"
-        ],
-        "created": 1795458311,
-        "updated": 1795711246
-      }
-    },
-    {
-      "id": "posters",
-      "indent": 0,
-      "location": "pages/posters/index.html",
-      "slug": "posters",
-      "order": 6,
-      "parent": null,
-      "title": "Posters",
-      "description": "The HAX campus and social campaign: posters across time, console homages, the Quest and the World of Tomorrow.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_tomorrow_all_poster-800w.webp",
-        "created": 1795458310,
-        "updated": 1795711246
-      }
-    },
-    {
       "id": "poster-1990s",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-1990s/index.html",
       "slug": "poster-1990s",
       "order": 6,
@@ -1662,7 +728,7 @@
     },
     {
       "id": "poster-gameboy",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-gameboy/index.html",
       "slug": "poster-gameboy",
       "order": 7,
@@ -1681,7 +747,7 @@
     },
     {
       "id": "poster-gba",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-gba/index.html",
       "slug": "poster-gba",
       "order": 8,
@@ -1700,7 +766,7 @@
     },
     {
       "id": "poster-ps",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-ps/index.html",
       "slug": "poster-ps",
       "order": 9,
@@ -1719,7 +785,7 @@
     },
     {
       "id": "poster-hacker",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-hacker/index.html",
       "slug": "poster-hacker",
       "order": 10,
@@ -1738,7 +804,7 @@
     },
     {
       "id": "poster-quest",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-quest/index.html",
       "slug": "poster-quest",
       "order": 11,
@@ -1757,7 +823,7 @@
     },
     {
       "id": "poster-quest-comic",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-quest-comic/index.html",
       "slug": "poster-quest-comic",
       "order": 12,
@@ -1776,7 +842,7 @@
     },
     {
       "id": "poster-now",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-now/index.html",
       "slug": "poster-now",
       "order": 13,
@@ -1795,7 +861,7 @@
     },
     {
       "id": "poster-tomorrow-all",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-all/index.html",
       "slug": "poster-tomorrow-all",
       "order": 14,
@@ -1814,7 +880,7 @@
     },
     {
       "id": "poster-tomorrow-accessible",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-accessible/index.html",
       "slug": "poster-tomorrow-accessible",
       "order": 15,
@@ -1833,7 +899,7 @@
     },
     {
       "id": "poster-tomorrow-efficient",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-efficient/index.html",
       "slug": "poster-tomorrow-efficient",
       "order": 16,
@@ -1852,7 +918,7 @@
     },
     {
       "id": "poster-tomorrow-extensible",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-extensible/index.html",
       "slug": "poster-tomorrow-extensible",
       "order": 17,
@@ -1871,7 +937,7 @@
     },
     {
       "id": "poster-tomorrow-open",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-open/index.html",
       "slug": "poster-tomorrow-open",
       "order": 18,
@@ -1890,7 +956,7 @@
     },
     {
       "id": "poster-tomorrow-agnostic",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-agnostic/index.html",
       "slug": "poster-tomorrow-agnostic",
       "order": 19,
@@ -1909,7 +975,7 @@
     },
     {
       "id": "poster-tomorrow-remixable",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-remixable/index.html",
       "slug": "poster-tomorrow-remixable",
       "order": 20,
@@ -1928,7 +994,7 @@
     },
     {
       "id": "poster-tomorrow-sustainable",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-tomorrow-sustainable/index.html",
       "slug": "poster-tomorrow-sustainable",
       "order": 21,
@@ -1947,7 +1013,7 @@
     },
     {
       "id": "poster-stage-select",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-stage-select/index.html",
       "slug": "poster-stage-select",
       "order": 22,
@@ -1966,7 +1032,7 @@
     },
     {
       "id": "poster-bulletin-board",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-bulletin-board/index.html",
       "slug": "poster-bulletin-board",
       "order": 23,
@@ -1985,7 +1051,7 @@
     },
     {
       "id": "poster-videos",
-      "indent": 1,
+      "indent": 2,
       "location": "pages/poster-videos/index.html",
       "slug": "poster-videos",
       "order": 24,
@@ -2003,11 +1069,856 @@
       }
     },
     {
-      "id": "class-club-lab",
+      "id": "hax-in-a-minute",
+      "indent": 2,
+      "location": "pages/hax-in-a-minute/index.html",
+      "slug": "hax-in-a-minute",
+      "order": 0,
+      "parent": "talks",
+      "title": "HAX in under a minute",
+      "description": "A one-minute doodle explainer of HAX.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-in-a-minute/media/stills/05-lift-off-800w.webp",
+        "tags": [
+          "explainer"
+        ],
+        "created": 1795458310,
+        "updated": 1795622194
+      }
+    },
+    {
+      "id": "hax-the-web-sticker",
+      "indent": 2,
+      "location": "pages/hax-the-web-sticker/index.html",
+      "slug": "hax-the-web-sticker",
+      "order": 0,
+      "parent": "brand",
+      "title": "HAX the Web sticker",
+      "description": "Die-cut sticker: the h-a-x THE WEB wordmark in chunky black pixel letters between pixel curly braces, with a white border.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-sticker_v1-2-800w.webp",
+        "tags": [
+          "sticker"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "contact",
       "indent": 1,
+      "location": "pages/contact/index.html",
+      "slug": "contact",
+      "order": 0,
+      "parent": "about",
+      "title": "Contact",
+      "description": "How to reach the people who make HAX.",
+      "metadata": {
+        "published": true,
+        "created": 1795618513,
+        "updated": 1795618513
+      }
+    },
+    {
+      "id": "interactives",
+      "indent": 0,
+      "location": "pages/interactives/index.html",
+      "slug": "interactives",
+      "order": 1,
+      "parent": null,
+      "title": "Interactives",
+      "description": "Every game, toy and playable piece from HAX in one place.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp",
+        "created": 1796319143,
+        "updated": 1796319143
+      }
+    },
+    {
+      "id": "future-traveler-view",
+      "indent": 1,
+      "location": "pages/future-traveler-view/index.html",
+      "slug": "future-traveler-view",
+      "order": 1,
+      "parent": "interactives",
+      "title": "Future Traveler View",
+      "description": "Put on the Future Traveler's hat in front of your camera and the goggles go on, showing how every piece of the page is made. Opt in to become a pixel Future Traveler that talks when you do, or stand in an animated scene from any era. The camera never leaves your browser.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-traveler-view/media/future-traveler-view-still-800w.webp",
+        "tags": [
+          "interactive",
+          "Future Traveler"
+        ],
+        "created": 1796245748,
+        "updated": 1796245748
+      }
+    },
+    {
+      "id": "rpg-me",
+      "indent": 1,
+      "location": "pages/rpg-me/index.html",
+      "slug": "rpg-me",
+      "order": 2,
+      "parent": "interactives",
+      "title": "RPG me",
+      "description": "Make the character that is you across HAX, in a stand-alone tool at rpg.art.hax.cloud.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp",
+        "tags": [
+          "tool",
+          "rpg-character"
+        ],
+        "created": 1795458309,
+        "updated": 1795622194
+      }
+    },
+    {
+      "id": "rpg-glitch",
+      "indent": 1,
+      "location": "pages/rpg-glitch/index.html",
+      "slug": "rpg-glitch",
+      "order": 3,
+      "parent": "interactives",
+      "title": "RPG Glitch",
+      "description": "The rpg-character on an 80s CRT, glitching between versions of itself. Click for a new character with a costume, pet, mood and pose from the element's wardrobe. Every character gets a link and a HAX embed code.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif",
+        "tags": [
+          "interactive",
+          "rpg-character"
+        ],
+        "created": 1795458309,
+        "updated": 1795622194
+      }
+    },
+    {
+      "id": "hax-the-web-game",
+      "indent": 1,
+      "location": "pages/hax-the-web-game/index.html",
+      "slug": "hax-the-web-game",
+      "order": 4,
+      "parent": "interactives",
+      "title": "HAX the Web",
+      "description": "A 16-bit title screen and speed run. Race an rpg-character through the web, jumping into glowing badges that each teach one piece of HAX, then read the run report.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp",
+        "tags": [
+          "game",
+          "rpg-character"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "hax-of-the-web",
+      "indent": 1,
+      "location": "pages/hax-of-the-web/index.html",
+      "slug": "hax-of-the-web",
+      "order": 5,
+      "parent": "interactives",
+      "title": "HAX of the Web",
+      "description": "A Halloween arcade title screen starring the rpg-character's zombie pirate girl (the element's zpg seed). Type cheat codes, ask Merlin, or press start to drop into a real HAXcms site and edit it.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-of-the-web/poster-800w.webp",
+        "tags": [
+          "game",
+          "rpg-character"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "hax-the-web-intro",
+      "indent": 1,
+      "location": "pages/hax-the-web-intro/index.html",
+      "slug": "hax-the-web-intro",
+      "order": 6,
+      "parent": "interactives",
+      "title": "HAX The Web opening titles",
+      "description": "A 30-second neon title sequence. Credits tell the HAX story from a napkin in 2015 to hundreds of courses while red neon letters drift by, then lock into the HAX / THE / WEB mark. Play, pause, scrub, or read every credit as text.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-the-web-intro/media/stills/title-lock-800w.webp",
+        "tags": [
+          "film",
+          "HAX"
+        ],
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "episode-xxvi",
+      "indent": 1,
+      "location": "pages/episode-xxvi/index.html",
+      "slug": "episode-xxvi",
+      "order": 7,
+      "parent": "interactives",
+      "title": "Episode XXVI: Return of the Open Web",
+      "description": "A space-opera opening crawl that catches people up on HAX: where it came from, the web standards it stands on, and where it is in 2026. It ends on a Join the Rebellion card. Viewers with reduced motion get a static, readable version.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/episode-xxvi/episode-xxvi-crawl-800w.webp",
+        "tags": [
+          "film",
+          "HAX"
+        ],
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-variants",
+      "indent": 1,
+      "location": "pages/future-traveler-variants/index.html",
+      "slug": "future-traveler-variants",
+      "order": 1,
+      "parent": "future-traveler",
+      "title": "Variants",
+      "description": "The Future Traveler in every style: badges, icons, pixel art, paper craft, scenes and more.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/contact-sheet-800w.webp",
+        "created": 1796319144,
+        "updated": 1796319144
+      }
+    },
+    {
+      "id": "future-traveler-02",
+      "indent": 2,
+      "location": "pages/future-traveler-02/index.html",
+      "slug": "future-traveler-02",
+      "order": 1,
+      "parent": "future-traveler-variants",
+      "title": "Glitch double-exposure badge",
+      "description": "Starburst badge with the traveler duplicated and glitching, several HAX visors overlapping.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-02-800w.webp",
+        "tags": [
+          "badge",
+          "starburst-badge",
+          "glitch",
+          "cartoon"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-03",
+      "indent": 2,
+      "location": "pages/future-traveler-03/index.html",
+      "slug": "future-traveler-03",
+      "order": 2,
+      "parent": "future-traveler-variants",
+      "title": "Egyptian wall",
+      "description": "The traveler drawn on a torch-lit hieroglyph wall, lit by a flashlight beam, with a second figure at lower right.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-03-800w.webp",
+        "tags": [
+          "time-travel",
+          "painting",
+          "hieroglyphs"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-06",
+      "indent": 2,
+      "location": "pages/future-traveler-06/index.html",
+      "slug": "future-traveler-06",
+      "order": 3,
+      "parent": "future-traveler-variants",
+      "title": "Helmet icon (checkerboard)",
+      "description": "Orange helmet icon with HAX band, green goggles and a lightbulb on top, on a checkerboard background.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-06-800w.webp",
+        "tags": [
+          "icon",
+          "flat-vector"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-08",
+      "indent": 2,
+      "location": "pages/future-traveler-08/index.html",
+      "slug": "future-traveler-08",
+      "order": 4,
+      "parent": "future-traveler-variants",
+      "title": "Cyberpunk traveler",
+      "description": "A man in a red HAX hoodie and goggles holding a glowing lightbulb on a cable, in a neon rain-soaked city, sword on his back.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-08-800w.webp",
+        "tags": [
+          "scene",
+          "photoreal",
+          "cyberpunk",
+          "human"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-09",
+      "indent": 2,
+      "location": "pages/future-traveler-09/index.html",
+      "slug": "future-traveler-09",
+      "order": 5,
+      "parent": "future-traveler-variants",
+      "title": "Green helmet portrait",
+      "description": "Green helmet icon with a smiling human face, HAX band, goggles and lightbulb, on light gray.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-09-800w.webp",
+        "tags": [
+          "icon",
+          "portrait",
+          "color-variant"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-11",
+      "indent": 2,
+      "location": "pages/future-traveler-11/index.html",
+      "slug": "future-traveler-11",
+      "order": 6,
+      "parent": "future-traveler-variants",
+      "title": "Foil balloon",
+      "description": "A silver star-shaped foil balloon printed with the helmeted traveler on a black background.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-11-800w.webp",
+        "tags": [
+          "merch",
+          "product-mockup",
+          "3d",
+          "humor"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-12",
+      "indent": 2,
+      "location": "pages/future-traveler-12/index.html",
+      "slug": "future-traveler-12",
+      "order": 7,
+      "parent": "future-traveler-variants",
+      "title": "Paper-cut collage",
+      "description": "Torn-paper collage of the traveler resting his chin on his arm, red and white paper burst behind, yellow lightbulb.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-12-800w.webp",
+        "tags": [
+          "badge",
+          "paper-craft",
+          "collage",
+          "starburst-badge"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-13",
+      "indent": 2,
+      "location": "pages/future-traveler-13/index.html",
+      "slug": "future-traveler-13",
+      "order": 8,
+      "parent": "future-traveler-variants",
+      "title": "Hoodie kid, tan burst",
+      "description": "Traveler in a red HAX hoodie with goggles and green backpack, hands on a desk, tan and orange starburst.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-13-800w.webp",
+        "tags": [
+          "badge",
+          "starburst-badge",
+          "flat-vector",
+          "sketch"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-15",
+      "indent": 2,
+      "location": "pages/future-traveler-15/index.html",
+      "slug": "future-traveler-15",
+      "order": 9,
+      "parent": "future-traveler-variants",
+      "title": "Classic burst",
+      "description": "The baseline look: red helmet with HAX band, cyan goggles, green backpack with lightbulb, chin on arms, white starburst in a red circle.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-800w.webp",
+        "tags": [
+          "badge",
+          "starburst-badge",
+          "flat-vector"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-17",
+      "indent": 2,
+      "location": "pages/future-traveler-17/index.html",
+      "slug": "future-traveler-17",
+      "order": 10,
+      "parent": "future-traveler-variants",
+      "title": "Helmet icon, light gray",
+      "description": "Orange helmet with HAX band, green goggles with cyan lenses and a lightbulb on top, on light gray.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-17-800w.webp",
+        "tags": [
+          "icon",
+          "flat-vector"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-18",
+      "indent": 2,
+      "location": "pages/future-traveler-18/index.html",
+      "slug": "future-traveler-18",
+      "order": 11,
+      "parent": "future-traveler-variants",
+      "title": "Halloween",
+      "description": "The traveler lies chin-on-arms on cobblestones under a full moon among twisted trees and pumpkins.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-18-800w.webp",
+        "tags": [
+          "seasonal",
+          "scene",
+          "gothic"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-19",
+      "indent": 2,
+      "location": "pages/future-traveler-19/index.html",
+      "slug": "future-traveler-19",
+      "order": 12,
+      "parent": "future-traveler-variants",
+      "title": "8-bit RPG dungeon",
+      "description": "Pixel-art traveler in a torch-lit stone dungeon with a status plate reading 'WORLD TRAVELER, HP 100/100, MP 50/100'.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-19-800w.webp",
+        "tags": [
+          "rpg",
+          "pixel-art",
+          "game"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-20",
+      "indent": 2,
+      "location": "pages/future-traveler-20/index.html",
+      "slug": "future-traveler-20",
+      "order": 13,
+      "parent": "future-traveler-variants",
+      "title": "Helmet icon, light gray (alt)",
+      "description": "Orange helmet with HAX band, green goggles and a lightbulb on top, on light gray.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-20-800w.webp",
+        "tags": [
+          "icon",
+          "flat-vector"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-22",
+      "indent": 2,
+      "location": "pages/future-traveler-22/index.html",
+      "slug": "future-traveler-22",
+      "order": 14,
+      "parent": "future-traveler-variants",
+      "title": "Pixel helmet face",
+      "description": "Pixel-art orange helmet with HAX band, green goggles and lightbulb, a smiling human face below.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-22-800w.webp",
+        "tags": [
+          "icon",
+          "pixel-art",
+          "8-bit"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-24",
+      "indent": 2,
+      "location": "pages/future-traveler-24/index.html",
+      "slug": "future-traveler-24",
+      "order": 15,
+      "parent": "future-traveler-variants",
+      "title": "Classic burst, face hidden",
+      "description": "Flat-vector starburst badge: helmet, goggles and backpack with the face hidden behind folded arms.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-24-800w.webp",
+        "tags": [
+          "badge",
+          "starburst-badge",
+          "flat-vector"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-25",
+      "indent": 2,
+      "location": "pages/future-traveler-25/index.html",
+      "slug": "future-traveler-25",
+      "order": 16,
+      "parent": "future-traveler-variants",
+      "title": "Helmet portrait, cyan goggles",
+      "description": "Red helmet with HAX band, glowing cyan goggles and a lightbulb on top, calm human face below, on light gray.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-25-800w.webp",
+        "tags": [
+          "icon",
+          "portrait"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-27",
+      "indent": 2,
+      "location": "pages/future-traveler-27/index.html",
+      "slug": "future-traveler-27",
+      "order": 17,
+      "parent": "future-traveler-variants",
+      "title": "Layered papercraft",
+      "description": "Layered cut-paper version of the traveler with soft shadows under a white and red burst.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-27-800w.webp",
+        "tags": [
+          "badge",
+          "paper-craft",
+          "3d",
+          "starburst-badge"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-28",
+      "indent": 2,
+      "location": "pages/future-traveler-28/index.html",
+      "slug": "future-traveler-28",
+      "order": 18,
+      "parent": "future-traveler-variants",
+      "title": "Toy-room 3D",
+      "description": "A small 3D-rendered traveler in a red HAX hoodie, hands in pockets, in a sunlit playroom with books and blocks.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-28-800w.webp",
+        "tags": [
+          "scene",
+          "3d",
+          "render",
+          "character"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-29",
+      "indent": 2,
+      "location": "pages/future-traveler-29/index.html",
+      "slug": "future-traveler-29",
+      "order": 19,
+      "parent": "future-traveler-variants",
+      "title": "The ocean is rising",
+      "description": "Engraving-style circle: the traveler surfs a giant wave above sandcastles; caption 'The ocean is rising.'",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-29-800w.webp",
+        "tags": [
+          "comic",
+          "engraving",
+          "web-metaphor"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-30",
+      "indent": 2,
+      "location": "pages/future-traveler-30/index.html",
+      "slug": "future-traveler-30",
+      "order": 20,
+      "parent": "future-traveler-variants",
+      "title": "Sticker badge",
+      "description": "Teal rounded badge showing a red helmet with HAX band, blue goggles and a gold lightbulb.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-30-800w.webp",
+        "tags": [
+          "sticker",
+          "flat-vector",
+          "color-variant"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-31",
+      "indent": 2,
+      "location": "pages/future-traveler-31/index.html",
+      "slug": "future-traveler-31",
+      "order": 21,
+      "parent": "future-traveler-variants",
+      "title": "Pixel helmet, detailed",
+      "description": "Detailed pixel-art orange helmet with HAX band, cyan goggles, lightbulb and a smiling face.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-31-800w.webp",
+        "tags": [
+          "icon",
+          "pixel-art",
+          "16-bit"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-34",
+      "indent": 2,
+      "location": "pages/future-traveler-34/index.html",
+      "slug": "future-traveler-34",
+      "order": 22,
+      "parent": "future-traveler-variants",
+      "title": "I my tummy hurts",
+      "description": "Crayon-style drawing of the traveler looking distressed with the caption 'I MY TUMMY HURTS'.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-34-800w.webp",
+        "tags": [
+          "humor",
+          "crayon",
+          "child-drawing"
+        ],
+        "created": 1795458308,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-35",
+      "indent": 2,
+      "location": "pages/future-traveler-35/index.html",
+      "slug": "future-traveler-35",
+      "order": 23,
+      "parent": "future-traveler-variants",
+      "title": "Pixel helmet, green goggles",
+      "description": "Pixel-art orange helmet with HAX band and dark green goggles with cyan lenses, a lightbulb on top.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-35-800w.webp",
+        "tags": [
+          "icon",
+          "pixel-art",
+          "8-bit",
+          "color-variant"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "future-traveler-37",
+      "indent": 2,
+      "location": "pages/future-traveler-37/index.html",
+      "slug": "future-traveler-37",
+      "order": 24,
+      "parent": "future-traveler-variants",
+      "title": "Egyptian wall, 404",
+      "description": "The traveler drawn on a torch-lit hieroglyph wall with 404 painted in a cartouche above him, lit by a flashlight beam, with a second figure holding the flashlight at lower right.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-37-800w.webp",
+        "tags": [
+          "time-travel",
+          "painting",
+          "hieroglyphs",
+          "404"
+        ],
+        "created": 1796319144,
+        "updated": 1796319144
+      }
+    },
+    {
+      "id": "helmet-mark",
+      "indent": 2,
+      "location": "pages/helmet-mark/index.html",
+      "slug": "helmet-mark",
+      "order": 1,
+      "parent": "future-traveler-logo",
+      "title": "Helmet mark",
+      "description": "The Future Traveler's red HAX helmet and glowing cyan goggles peeking over folded arms, on white.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-full-800w.webp",
+        "tags": [
+          "logo"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "wanted-poster",
+      "indent": 1,
+      "location": "pages/wanted-poster/index.html",
+      "slug": "wanted-poster",
+      "order": 1,
+      "parent": "rpg-character",
+      "title": "WANTED: HAX",
+      "description": "An old-west wanted poster for the Open Web Outlaw, starring the rpg-character in its cowboy hat. The reward is $0, because the source is already free for anyone who forks it.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/wanted-poster/hax-wanted-poster-wall-800w.webp",
+        "tags": [
+          "poster"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "talks",
+      "indent": 1,
+      "location": "pages/talks/index.html",
+      "slug": "talks",
+      "order": 1,
+      "parent": "media",
+      "title": "Talks and explainers",
+      "description": "Diagrams and explainers for presentations.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-in-a-minute/media/stills/05-lift-off-800w.webp",
+        "created": 1795458310,
+        "updated": 1796319141
+      }
+    },
+    {
+      "id": "by-the-numbers",
+      "indent": 2,
+      "location": "pages/by-the-numbers/index.html",
+      "slug": "by-the-numbers",
+      "order": 1,
+      "parent": "talks",
+      "title": "HAX by the numbers",
+      "description": "HAX by the numbers, 2015 to 2025: six colored icons with counts, including 675, 53, 29, 44, 247, 567, 67,515 and 14.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/3-800w.webp",
+        "tags": [
+          "diagram"
+        ],
+        "created": 1795458311,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "hax-history",
+      "indent": 2,
+      "location": "pages/hax-history/index.html",
+      "slug": "hax-history",
+      "order": 2,
+      "parent": "talks",
+      "title": "HAX history",
+      "description": "Dense timeline of HAX history on a black background, with many small yellow lightbulb markers and labeled icons along a horizontal line.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/HAX%20history-800w.webp",
+        "tags": [
+          "diagram"
+        ],
+        "created": 1795458311,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "legend",
+      "indent": 2,
+      "location": "pages/legend/index.html",
+      "slug": "legend",
+      "order": 3,
+      "parent": "talks",
+      "title": "Legend",
+      "description": "Legend for the HAX diagrams on black: icons for developers, projects and end users, each with its role.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/Legend-800w.webp",
+        "tags": [
+          "diagram"
+        ],
+        "created": 1795458311,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "class-club-lab",
+      "indent": 2,
       "location": "pages/class-club-lab/index.html",
       "slug": "class-club-lab",
-      "order": 6,
+      "order": 4,
       "parent": "talks",
       "title": "Class, club, lab",
       "description": "Venn diagram of three overlapping circles labeled Class, Club and Lab.",
@@ -2022,74 +1933,31 @@
       }
     },
     {
-      "id": "talks",
-      "indent": 0,
-      "location": "pages/talks/index.html",
-      "slug": "talks",
-      "order": 7,
-      "parent": null,
-      "title": "Talks",
-      "description": "Diagrams and explainers for presentations.",
+      "id": "hax-wordmark",
+      "indent": 2,
+      "location": "pages/hax-wordmark/index.html",
+      "slug": "hax-wordmark",
+      "order": 1,
+      "parent": "brand",
+      "title": "h-a-x THE WEB wordmark",
+      "description": "The h-a-x THE WEB wordmark in black pixel letters between pixel curly braces.",
       "metadata": {
         "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-in-a-minute/media/stills/05-lift-off-800w.webp",
-        "created": 1795458310,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "use-the-art",
-      "indent": 0,
-      "location": "pages/use-the-art/index.html",
-      "slug": "use-the-art",
-      "order": 8,
-      "parent": null,
-      "title": "Use the art",
-      "description": "Attribution, licensing and hotlinking.",
-      "metadata": {
-        "published": true,
-        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-30-800w.webp",
-        "created": 1795458311,
-        "updated": 1795622194
-      }
-    },
-    {
-      "id": "about",
-      "indent": 0,
-      "location": "pages/about/index.html",
-      "slug": "about",
-      "order": 9,
-      "parent": null,
-      "title": "About",
-      "description": "What this site is and who makes it.",
-      "metadata": {
-        "published": true,
-        "created": 1795618512,
-        "updated": 1795618512
-      }
-    },
-    {
-      "id": "contact",
-      "indent": 0,
-      "location": "pages/contact/index.html",
-      "slug": "contact",
-      "order": 10,
-      "parent": null,
-      "title": "Contact",
-      "description": "How to reach the people who make HAX.",
-      "metadata": {
-        "published": true,
-        "created": 1795618513,
-        "updated": 1795618513
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/2019-08-14_13-05-52-800w.webp",
+        "tags": [
+          "logo"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
       }
     },
     {
       "id": "privacy",
-      "indent": 0,
+      "indent": 1,
       "location": "pages/privacy/index.html",
       "slug": "privacy",
-      "order": 11,
-      "parent": null,
+      "order": 1,
+      "parent": "about",
       "title": "Privacy",
       "description": "What this site keeps about you, in plain words.",
       "metadata": {
@@ -2097,6 +1965,247 @@
         "hideInMenu": true,
         "created": 1795618515,
         "updated": 1795618515
+      }
+    },
+    {
+      "id": "future-traveler",
+      "indent": 0,
+      "location": "pages/future-traveler/index.html",
+      "slug": "future-traveler",
+      "order": 2,
+      "parent": null,
+      "title": "Future Traveler",
+      "description": "HAX's mascot and logo: his story, what makes him him, his eras, his variants and his logo.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-800w.webp",
+        "created": 1795458308,
+        "updated": 1796319141
+      }
+    },
+    {
+      "id": "future-traveler-logo",
+      "indent": 1,
+      "location": "pages/future-traveler-logo/index.html",
+      "slug": "future-traveler-logo",
+      "order": 2,
+      "parent": "future-traveler",
+      "title": "Logo and icons",
+      "description": "The Future Traveler as HAX's logo: the platform icon in every size, the badge and the helmet mark.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-logo/png/logo-512-800w.webp",
+        "created": 1796319144,
+        "updated": 1796319144
+      }
+    },
+    {
+      "id": "brand",
+      "indent": 1,
+      "location": "pages/brand/index.html",
+      "slug": "brand",
+      "order": 2,
+      "parent": "media",
+      "title": "Brand assets",
+      "description": "Wordmarks, stickers, banners, flyers and logo explorations.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX.psu%20Future%20traveler-circle-800w.webp",
+        "created": 1795458309,
+        "updated": 1796319141
+      }
+    },
+    {
+      "id": "logo-explorations",
+      "indent": 2,
+      "location": "pages/logo-explorations/index.html",
+      "slug": "logo-explorations",
+      "order": 2,
+      "parent": "brand",
+      "title": "Logo explorations",
+      "description": "Sheet of HAX logo sketches: the letters H, A and X stacked as black pixel blocks in several arrangements, some with THE and WEB tucked in.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/117737906-d7618480-b1c8-11eb-8971-0885bdedd853-800w.webp",
+        "tags": [
+          "logo"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "pattern-banner",
+      "indent": 2,
+      "location": "pages/pattern-banner/index.html",
+      "slug": "pattern-banner",
+      "order": 3,
+      "parent": "brand",
+      "title": "Pattern banner",
+      "description": "Wide gray banner of hexagons scattered with small pixel icons: hats, lightning bolts, molecules and tiny characters.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/Asset%201-800w.webp",
+        "tags": [
+          "banner"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "web-inar-banner",
+      "indent": 2,
+      "location": "pages/web-inar-banner/index.html",
+      "slug": "web-inar-banner",
+      "order": 4,
+      "parent": "brand",
+      "title": "h-a-x THE WEB-INAR banner",
+      "description": "Event banner: h-a-x THE WEB-INAR in white pixel letters between pixel braces on a dark hexagon pattern.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/HAX%20Eventbrite-800w.webp",
+        "tags": [
+          "banner"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "hax-camp-poster",
+      "indent": 2,
+      "location": "pages/hax-camp-poster/index.html",
+      "slug": "hax-camp-poster",
+      "order": 5,
+      "parent": "brand",
+      "title": "HAX Camp poster",
+      "description": "HAX Camp event poster with the h-a-x THE WEB wordmark over a photo of a stone university tower, followed by event details.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/haxcampposter-800w.webp",
+        "tags": [
+          "poster"
+        ],
+        "created": 1795458309,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "contribute-flyer",
+      "indent": 2,
+      "location": "pages/contribute-flyer/index.html",
+      "slug": "contribute-flyer",
+      "order": 6,
+      "parent": "brand",
+      "title": "Contribute flyer",
+      "description": "Dark flyer titled Contribute to HAX the Web, explaining what HAX is, common use cases, the project in action and how to contribute, with QR codes.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/haxflyer-800w.webp",
+        "tags": [
+          "poster"
+        ],
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "video-thumbnails",
+      "indent": 2,
+      "location": "pages/video-thumbnails/index.html",
+      "slug": "video-thumbnails",
+      "order": 7,
+      "parent": "brand",
+      "title": "Video thumbnails",
+      "description": "Video thumbnail: HAX THE WEB ADVENTURE in bold red, white and purple letters over a black and white photo, with a red starburst badge.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/Creating%20web%20components-800w.webp",
+        "tags": [
+          "banner"
+        ],
+        "created": 1795458310,
+        "updated": 1795711246
+      }
+    },
+    {
+      "id": "rpg-character",
+      "indent": 0,
+      "location": "pages/rpg-character/index.html",
+      "slug": "rpg-character",
+      "order": 3,
+      "parent": null,
+      "title": "rpg-character",
+      "description": "HAX's remixable pixel character, and everything made with it.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp",
+        "created": 1795458309,
+        "updated": 1796319141
+      }
+    },
+    {
+      "id": "use-the-art",
+      "indent": 1,
+      "location": "pages/use-the-art/index.html",
+      "slug": "use-the-art",
+      "order": 3,
+      "parent": "media",
+      "title": "Use the art",
+      "description": "Attribution, licensing and hotlinking.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-30-800w.webp",
+        "created": 1795458311,
+        "updated": 1796319141
+      }
+    },
+    {
+      "id": "media",
+      "indent": 0,
+      "location": "pages/media/index.html",
+      "slug": "media",
+      "order": 4,
+      "parent": null,
+      "title": "Media and making",
+      "description": "Posters, talks and brand assets, how to use the art, and how to make more.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/contact-sheet-800w.webp",
+        "created": 1796319144,
+        "updated": 1796319144
+      }
+    },
+    {
+      "id": "make-more",
+      "indent": 1,
+      "location": "pages/make-more/index.html",
+      "slug": "make-more",
+      "order": 4,
+      "parent": "media",
+      "title": "Make more",
+      "description": "How to add a Future Traveler variant, an era, a poster or an interactive piece to the collection.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/contact-sheet-800w.webp",
+        "created": 1796319145,
+        "updated": 1796319145
+      }
+    },
+    {
+      "id": "about",
+      "indent": 0,
+      "location": "pages/about/index.html",
+      "slug": "about",
+      "order": 5,
+      "parent": null,
+      "title": "About",
+      "description": "What this site is and who makes it.",
+      "metadata": {
+        "published": true,
+        "created": 1795618512,
+        "updated": 1796319141
       }
     }
   ],

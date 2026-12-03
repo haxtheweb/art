@@ -1,8 +1,8 @@
 id: poster-1990s
-indent: 1
+indent: 2
 location: pages/poster-1990s/index.yaml
 slug: poster-1990s
-order: 74
+order: 72
 parent: posters
 title: "1990s early web"
 description: ""

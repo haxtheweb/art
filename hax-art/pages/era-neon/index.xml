@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-neon</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-neon/index.xml</location>
 <slug>era-neon</slug>
-<order>33</order>
+<order>18</order>
 <parent>future-traveler-eras</parent>
 <title>1980s cyberpunk</title>
 <description></description>

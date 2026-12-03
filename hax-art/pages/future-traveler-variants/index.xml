@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>future-traveler-variants</id>
+<indent>1</indent>
+<location>pages/future-traveler-variants/index.xml</location>
+<slug>future-traveler-variants</slug>
+<order>32</order>
+<parent>future-traveler</parent>
+<title>Variants</title>
+<description></description>
+<metadata>
+<published>true</published>
+<image>https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/contact-sheet-800w.webp</image>
+<created>1796319144</created>
+<updated>1796319144</updated>
+</metadata>
+<content><![CDATA[<p>Remixing is the point, so he has been drawn many ways: a paper cut, a sticker, a pixel sprite, a toy, a comic. The variants change the style and the setting, never the helmet, the goggles, the lightbulb or the backpack. Filter the grid by what each one is best for.</p>
+<p>Most variants are AI-generated remixes of the original human-made character. A few riff closely on other creators' work; those are left off this site and flagged in <a href="https://github.com/haxtheweb/art/blob/main/manifest.json">manifest.json</a>.</p>
+<ul><li><a href="https://github.com/haxtheweb/art/tree/main/future-traveler">All files and the contact sheet on GitHub</a></li></ul>]]></content>
+</item>

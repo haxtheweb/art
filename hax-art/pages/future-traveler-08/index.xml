@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-08</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-08/index.xml</location>
 <slug>future-traveler-08</slug>
-<order>6</order>
-<parent>future-traveler</parent>
+<order>37</order>
+<parent>future-traveler-variants</parent>
 <title>Cyberpunk traveler</title>
 <description></description>
 <metadata>

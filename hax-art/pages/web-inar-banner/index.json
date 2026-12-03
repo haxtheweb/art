@@ -1,9 +1,9 @@
 {
     "id": "web-inar-banner",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/web-inar-banner/index.json",
     "slug": "web-inar-banner",
-    "order": 63,
+    "order": 102,
     "parent": "brand",
     "title": "h-a-x THE WEB-INAR banner",
     "description": "",

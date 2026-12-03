@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-1900s</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-1900s/index.xml</location>
 <slug>poster-1900s</slug>
-<order>69</order>
+<order>67</order>
 <parent>posters</parent>
 <title>1900s modern marvel</title>
 <description></description>

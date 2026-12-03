@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-09</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-09/index.xml</location>
 <slug>future-traveler-09</slug>
-<order>7</order>
-<parent>future-traveler</parent>
+<order>38</order>
+<parent>future-traveler-variants</parent>
 <title>Green helmet portrait</title>
 <description></description>
 <metadata>

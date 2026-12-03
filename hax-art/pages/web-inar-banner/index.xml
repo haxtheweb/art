@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>web-inar-banner</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/web-inar-banner/index.xml</location>
 <slug>web-inar-banner</slug>
-<order>63</order>
+<order>102</order>
 <parent>brand</parent>
 <title>h-a-x THE WEB-INAR banner</title>
 <description></description>

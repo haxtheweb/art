@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-stripes</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-stripes/index.xml</location>
 <slug>era-stripes</slug>
-<order>32</order>
+<order>17</order>
 <parent>future-traveler-eras</parent>
 <title>1980s corporate</title>
 <description></description>

@@ -4,8 +4,8 @@
 <indent>1</indent>
 <location>pages/future-traveler-view/index.xml</location>
 <slug>future-traveler-view</slug>
-<order>50</order>
-<parent>rpg-character</parent>
+<order>3</order>
+<parent>interactives</parent>
 <title>Future Traveler View</title>
 <description></description>
 <metadata>
@@ -13,6 +13,7 @@
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-traveler-view/media/future-traveler-view-still-800w.webp</image>
 <tags>
 <item>interactive</item>
+<item>Future Traveler</item>
 </tags>
 <created>1796245748</created>
 <updated>1796245748</updated>

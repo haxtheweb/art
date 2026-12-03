@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-steam</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-steam/index.xml</location>
 <slug>era-steam</slug>
-<order>28</order>
+<order>13</order>
 <parent>future-traveler-eras</parent>
 <title>1880s steam age</title>
 <description></description>

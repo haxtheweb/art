@@ -1,1 +1,1 @@
-Diagrams and explainers for talks about HAX. The PNGs are ready for slides; the explainer comes as a page, a video, GIFs and a deck.
+Diagrams and explainers for talks about HAX. The PNGs are ready for slides; the explainer comes as a page, a video, GIFs and a deck. The opening titles and Episode XXVI are with the [interactives](interactives).

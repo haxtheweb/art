@@ -1,9 +1,9 @@
 {
     "id": "poster-quest",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/poster-quest/index.json",
     "slug": "poster-quest",
-    "order": 79,
+    "order": 77,
     "parent": "posters",
     "title": "HAX Quest",
     "description": "",

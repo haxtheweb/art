@@ -1,8 +1,8 @@
 id: era-terminal
-indent: 1
+indent: 2
 location: pages/era-terminal/index.yaml
 slug: era-terminal
-order: 38
+order: 23
 parent: future-traveler-eras
 title: Terminal
 description: ""

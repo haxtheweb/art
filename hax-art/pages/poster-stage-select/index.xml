@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-stage-select</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-stage-select/index.xml</location>
 <slug>poster-stage-select</slug>
-<order>90</order>
+<order>88</order>
 <parent>posters</parent>
 <title>Select a Pillar</title>
 <description></description>

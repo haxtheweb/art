@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-tomorrow-open</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-tomorrow-open/index.xml</location>
 <slug>poster-tomorrow-open</slug>
-<order>86</order>
+<order>84</order>
 <parent>posters</parent>
 <title>World of Tomorrow: FREE AND OPEN</title>
 <description></description>

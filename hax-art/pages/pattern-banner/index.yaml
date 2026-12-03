@@ -1,8 +1,8 @@
 id: pattern-banner
-indent: 1
+indent: 2
 location: pages/pattern-banner/index.yaml
 slug: pattern-banner
-order: 62
+order: 101
 parent: brand
 title: Pattern banner
 description: ""

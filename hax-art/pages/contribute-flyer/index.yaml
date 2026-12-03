@@ -1,8 +1,8 @@
 id: contribute-flyer
-indent: 1
+indent: 2
 location: pages/contribute-flyer/index.yaml
 slug: contribute-flyer
-order: 65
+order: 104
 parent: brand
 title: Contribute flyer
 description: ""

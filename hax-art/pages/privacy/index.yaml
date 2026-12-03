@@ -1,9 +1,9 @@
 id: privacy
-indent: 0
+indent: 1
 location: pages/privacy/index.yaml
 slug: privacy
-order: 104
-parent: null
+order: 110
+parent: about
 title: Privacy
 description: ""
 metadata:

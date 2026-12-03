@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-gameboy</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-gameboy/index.xml</location>
 <slug>poster-gameboy</slug>
-<order>75</order>
+<order>73</order>
 <parent>posters</parent>
 <title>Game Boy</title>
 <description></description>

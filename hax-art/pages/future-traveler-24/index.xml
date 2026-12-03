@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-24</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-24/index.xml</location>
 <slug>future-traveler-24</slug>
-<order>17</order>
-<parent>future-traveler</parent>
+<order>48</order>
+<parent>future-traveler-variants</parent>
 <title>Classic burst, face hidden</title>
 <description></description>
 <metadata>

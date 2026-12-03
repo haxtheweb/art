@@ -1,9 +1,9 @@
 id: future-traveler-34
-indent: 1
+indent: 2
 location: pages/future-traveler-34/index.yaml
 slug: future-traveler-34
-order: 24
-parent: future-traveler
+order: 55
+parent: future-traveler-variants
 title: I my tummy hurts
 description: ""
 metadata:

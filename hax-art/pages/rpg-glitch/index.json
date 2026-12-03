@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/rpg-glitch/index.json",
     "slug": "rpg-glitch",
-    "order": 49,
-    "parent": "rpg-character",
+    "order": 5,
+    "parent": "interactives",
     "title": "RPG Glitch",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif",
         "tags": [
-            "interactive"
+            "interactive",
+            "rpg-character"
         ],
         "created": 1795458309,
         "updated": 1795622194

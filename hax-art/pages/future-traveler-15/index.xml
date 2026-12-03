@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-15</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-15/index.xml</location>
 <slug>future-traveler-15</slug>
-<order>11</order>
-<parent>future-traveler</parent>
+<order>42</order>
+<parent>future-traveler-variants</parent>
 <title>Classic burst</title>
 <description></description>
 <metadata>

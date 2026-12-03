@@ -1,10 +1,10 @@
 {
     "id": "future-traveler-20",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/future-traveler-20/index.json",
     "slug": "future-traveler-20",
-    "order": 15,
-    "parent": "future-traveler",
+    "order": 46,
+    "parent": "future-traveler-variants",
     "title": "Helmet icon, light gray (alt)",
     "description": "",
     "metadata": {

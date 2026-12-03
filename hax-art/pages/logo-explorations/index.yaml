@@ -1,8 +1,8 @@
 id: logo-explorations
-indent: 1
+indent: 2
 location: pages/logo-explorations/index.yaml
 slug: logo-explorations
-order: 59
+order: 100
 parent: brand
 title: Logo explorations
 description: ""

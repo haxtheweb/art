@@ -1,9 +1,9 @@
 {
     "id": "era-rainbow",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/era-rainbow/index.json",
     "slug": "era-rainbow",
-    "order": 31,
+    "order": 16,
     "parent": "future-traveler-eras",
     "title": "1970s rainbow",
     "description": "",

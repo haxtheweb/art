@@ -4,15 +4,16 @@
 <indent>1</indent>
 <location>pages/episode-xxvi/index.xml</location>
 <slug>episode-xxvi</slug>
-<order>96</order>
-<parent>talks</parent>
+<order>9</order>
+<parent>interactives</parent>
 <title>Episode XXVI: Return of the Open Web</title>
 <description></description>
 <metadata>
 <published>true</published>
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/episode-xxvi/episode-xxvi-crawl-800w.webp</image>
 <tags>
-<item>interactive</item>
+<item>film</item>
+<item>HAX</item>
 </tags>
 <created>1795458310</created>
 <updated>1795711246</updated>

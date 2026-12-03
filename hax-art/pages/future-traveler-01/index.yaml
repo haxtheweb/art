@@ -1,9 +1,9 @@
 id: future-traveler-01
-indent: 1
+indent: 2
 location: pages/future-traveler-01/index.yaml
 slug: future-traveler-01
-order: 2
-parent: future-traveler
+order: 33
+parent: future-traveler-variants
 title: Android portrait
 description: ""
 metadata:

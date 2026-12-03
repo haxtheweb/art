@@ -1,9 +1,9 @@
 {
     "id": "poster-1920s",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/poster-1920s/index.json",
     "slug": "poster-1920s",
-    "order": 70,
+    "order": 68,
     "parent": "posters",
     "title": "1920s roaring twenties",
     "description": "",

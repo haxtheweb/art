@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/future-remix/index.json",
     "slug": "future-remix",
-    "order": 51,
-    "parent": "rpg-character",
+    "order": 2,
+    "parent": "interactives",
     "title": "F.U.T.U.R.E. Remix",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp",
         "tags": [
-            "interactive"
+            "interactive",
+            "Future Traveler"
         ],
         "created": 1796313793,
         "updated": 1796313793

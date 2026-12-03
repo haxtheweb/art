@@ -1,10 +1,10 @@
 {
     "id": "posters",
-    "indent": 0,
+    "indent": 1,
     "location": "pages/posters/index.json",
     "slug": "posters",
-    "order": 67,
-    "parent": null,
+    "order": 65,
+    "parent": "media",
     "title": "Posters",
     "description": "",
     "metadata": {

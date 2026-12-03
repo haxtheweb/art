@@ -1,10 +1,10 @@
 {
     "id": "future-traveler-29",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/future-traveler-29/index.json",
     "slug": "future-traveler-29",
-    "order": 21,
-    "parent": "future-traveler",
+    "order": 52,
+    "parent": "future-traveler-variants",
     "title": "The ocean is rising",
     "description": "",
     "metadata": {

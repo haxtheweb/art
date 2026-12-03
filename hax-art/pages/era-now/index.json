@@ -1,9 +1,9 @@
 {
     "id": "era-now",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/era-now/index.json",
     "slug": "era-now",
-    "order": 27,
+    "order": 12,
     "parent": "future-traveler-eras",
     "title": "Today",
     "description": "",

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>contact</id>
-<indent>0</indent>
+<indent>1</indent>
 <location>pages/contact/index.xml</location>
 <slug>contact</slug>
-<order>103</order>
-<parent></parent>
+<order>109</order>
+<parent>about</parent>
 <title>Contact</title>
 <description></description>
 <metadata>
