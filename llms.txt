@@ -7,7 +7,7 @@ Most variants are AI-generated remixes of the original human-made character; sev
 ## Start here
 - [HAX art portfolio (a HAXsite browsing this repo)](https://art.hax.cloud/)
 - [AGENTS.md](https://github.com/haxtheweb/art/blob/main/AGENTS.md): repo map, usage guidance, contribution rules
-- [manifest.json](https://raw.githubusercontent.com/haxtheweb/art/main/manifest.json): catalog of all 36 Future Traveler images with alt text, style tags, setting, third-party flags
+- [manifest.json](https://raw.githubusercontent.com/haxtheweb/art/main/manifest.json): catalog of all 37 Future Traveler images with alt text, style tags, setting, third-party flags
 - [Future Traveler story and character sheet](https://github.com/haxtheweb/art/blob/main/future-traveler/README.md)
 - [Contact sheet of all variants](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/contact-sheet.jpg)
 
