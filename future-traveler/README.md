@@ -44,6 +44,7 @@ Because some variants parody other creators' work, they are marked `third_party_
 | Small icon / favicon-style | `funny-traveler-17.jpeg`, `funny-traveler-20.jpeg`, or [`HAXLogo.svg`](../HAXLogo.svg) |
 | Retro / game / dev events | 19 (RPG dungeon), 21 (trading card), 22/31/35 (pixel helmets) |
 | Time travel storytelling | 03 (Egypt), 14 (lava), 19 (dungeon), 08 (cyberpunk future) |
+| Page not found (404) | 37 (Egypt, 404 in a cartouche) |
 | Web metaphors | 26 (web, web everywhere), 29 (the ocean is rising) |
 | Merch ideas | 11 (balloon), 30 (sticker), 32 (bottle) |
 | Humor / community | 05, 33, 34 |

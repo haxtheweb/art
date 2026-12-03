@@ -13,7 +13,7 @@
     "tagline": "Dream it, remix it, have it, share it."
   },
   "contact_sheet": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/contact-sheet.jpg",
-  "future_traveler_count": 36,
+  "future_traveler_count": 37,
   "future_traveler": [
     {
       "id": "future-traveler-01",
@@ -766,6 +766,28 @@
       "third_party_reference": "Style parodies a long-running animated sitcom",
       "reuse": "homage-review-before-promoting",
       "notes": "Maintainer said this one can be ignored or removed."
+    },
+    {
+      "id": "future-traveler-37",
+      "file": "future-traveler/funny-traveler-37.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-37.png",
+      "title": "Egyptian wall, 404",
+      "alt": "The traveler drawn on a torch-lit hieroglyph wall with 404 painted in a cartouche above him, lit by a flashlight beam, with a second figure holding the flashlight at lower right.",
+      "role": "time-travel",
+      "styles": [
+        "painting",
+        "hieroglyphs",
+        "time-travel",
+        "404"
+      ],
+      "setting": "ancient-egypt",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1426880,
+      "canon": true,
+      "third_party_reference": null,
+      "reuse": "hax-original-or-unreviewed",
+      "notes": "Remix of 03 (Egyptian wall, itself AI-generated): the HAX lettering above the portrait was replaced with 404 in a cartouche, painted in the ink of the wall's glyphs, with the 0 as a sun disk. Made for the HAXcms lost page (site-lost-page, haxtheweb/issues#3461). Still carries the image generator's mark at lower right, like 03."
     }
   ],
   "other_groups": [
