@@ -7,4 +7,4 @@
 *   [The world of tomorrow: play it and hear it](era-tomorrow)
 *   [SVG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-tomorrow-remixable.svg)
 *   [PNG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-tomorrow-remixable.png)
-*   [The poster it follows](https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_tomorrow_remixable_poster.png)
+*   [Its poster](https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_tomorrow_remixable_poster.png)

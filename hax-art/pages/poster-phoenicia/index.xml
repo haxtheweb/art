@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>poster-phoenicia</id>
+<indent>2</indent>
+<location>pages/poster-phoenicia/index.xml</location>
+<slug>poster-phoenicia</slug>
+<order>80</order>
+<parent>posters</parent>
+<title>Phoenicia</title>
+<description></description>
+<metadata>
+<published>true</published>
+<image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_phoenicia_poster-800w.webp</image>
+<tags>
+<item>across-time</item>
+</tags>
+<created>1796333867</created>
+<updated>1796333867</updated>
+</metadata>
+<content><![CDATA[<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_phoenicia_poster-1600w.webp" alt="Cream and sea-blue poster: purple script HAX, a pixel sailor with a sack + the purple Future Traveler = a lightbulb, seven pillars on Ubiquity rising from rolling waves with Accessible lit in purple, and &quot;Letters anyone can learn.&quot; in script."></media-image>
+<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>
+<ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_phoenicia_poster.png">Full-size still</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_phoenicia_poster.png">View on GitHub</a></li></ul>]]></content>
+</item>

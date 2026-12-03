@@ -1,0 +1,16 @@
+id: poster-future
+indent: 2
+location: pages/poster-future/index.yaml
+slug: poster-future
+order: 95
+parent: posters
+title: The future we build
+description: ""
+metadata:
+  published: true
+  image: "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_future_poster-800w.webp"
+  tags:
+    - across-time
+  created: 1796333867
+  updated: 1796333867
+content: "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_future_poster-1600w.webp\" alt=\"Deep space poster with stars and red, gold and cyan streaks: glowing HAX, &quot;Off into space to make dreams real&quot;, a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and &quot;We will build a better tomorrow.&quot;\"></media-image>\n<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>\n<ul><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_future_poster.png\">Full-size still</a></li><li><a href=\"https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_future_poster.png\">View on GitHub</a></li></ul>"

@@ -128,7 +128,7 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
           transform: translateY(1px);
         }
       }
-    `]}render(){const e=this._e;if(!e)return a``;const t=e.registry.HAX_TRAVELER_REGISTRY[this.era],r=e.sounds.HAX_GOGGLES_ERA_FEEL[this.era],i=e.sounds.HAX_GOGGLES_ERA_SOUND_ABOUT[this.era];if(!t||!r||!i)return a``;const l=Object.keys(e.draw.HAX_TRAVELER_PILLAR_TINTS),s=this.era==="now"?"Today":t.label;return a`<div
+    `]}render(){const e=this._e;if(!e)return a``;const t=e.registry.HAX_TRAVELER_REGISTRY[this.era],r=e.sounds.HAX_GOGGLES_ERA_FEEL[this.era],i=e.sounds.HAX_GOGGLES_ERA_SOUND_ABOUT[this.era];if(!t||!r||!i)return a``;const s=Object.keys(e.draw.HAX_TRAVELER_PILLAR_TINTS),o=this.era==="now"?"Today":t.label;return a`<div
       class="wrap"
       style="--pad:${r.button};--pad-ink:${r.ink};--lens:${r.lens}"
     >
@@ -137,7 +137,7 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
           class="stage ft-host"
           type="button"
           style="background:${t.palette.bg};color:${t.palette.ink}"
-          aria-label="The Future Traveler, ${s}: play his motion"
+          data-name="${o}"
           @mouseenter="${this._go}"
           @focus="${this._go}"
           @click="${this._go}"
@@ -148,14 +148,14 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
         </button>
         <p class="hint">${t.traveler.motion}</p>
         ${this.era==="tomorrow"?a`<div class="row" role="group" aria-label="Pillar color">
-              ${l.map(o=>a`<button
+              ${s.map(d=>a`<button
                     class="tint"
                     type="button"
-                    style="background:${e.draw.HAX_TRAVELER_PILLAR_TINTS[o]}"
-                    aria-pressed="${this.tint===o?"true":"false"}"
-                    aria-label="${e.registry.HAX_TRAVELER_PILLARS[o].label}"
-                    title="${e.registry.HAX_TRAVELER_PILLARS[o].label}"
-                    @click="${()=>{this.tint=o}}"
+                    style="background:${e.draw.HAX_TRAVELER_PILLAR_TINTS[d]}"
+                    aria-pressed="${this.tint===d?"true":"false"}"
+                    aria-label="${e.registry.HAX_TRAVELER_PILLARS[d].label}"
+                    title="${e.registry.HAX_TRAVELER_PILLARS[d].label}"
+                    @click="${()=>{this.tint=d}}"
                   ></button>`)}
             </div>`:""}
         <div class="row">
@@ -175,7 +175,7 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
                 stroke-linejoin="round"
               />
             </svg>
-            ${this._here?`HAX is in ${s}`:`Travel HAX to ${s}`}
+            ${this._here?`HAX is in ${o}`:`Travel HAX to ${o}`}
           </button>
           <button class="action" type="button" @click="${this._playAll}">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -191,9 +191,9 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
         </p>
       </div>
       <div>
-        ${b.map(([o,d])=>a`<h3>${o}</h3>
+        ${b.map(([d,l])=>a`<h3>${d}</h3>
               <ul>
-                ${d.map(n=>a`<li>
+                ${l.map(n=>a`<li>
                       <button
                         class="pad"
                         type="button"
@@ -206,7 +206,7 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
                     </li>`)}
               </ul>`)}
       </div>
-    </div>`}_go(){if(this.era!=="now"||this._timer||T()||!this._e)return;const e=this._e.draw,t=e.HAX_TRAVELER_REMIX_GRID,r=e.HAX_TRAVELER_ERAS.map(d=>d.id).filter(d=>d!=="now"),i=Array.from({length:t*t},(d,n)=>n),l=[0,4,8,2,6,1,5,3,7];let s=0;this._mix=i.map(()=>"now");const o=()=>{const d=[...this._mix];if(s<l.length)d[l[s]]=r[(s*5+3+Math.floor(Date.now()/997))%r.length],this._mix=d,s++,this._timer=globalThis.setTimeout(o,380);else if(s<l.length+t){const n=s-l.length;i.filter(p=>Math.floor(p/t)===n).forEach(p=>{d[p]="now"}),this._mix=d,s++,this._timer=globalThis.setTimeout(o,340)}else this._mix=null,this._timer=null};this._timer=globalThis.setTimeout(o,250)}_stop(){globalThis.clearTimeout(this._timer),this._timer=null,this._mix=null}_travel(){try{this.era==="now"?globalThis.localStorage.removeItem(c):globalThis.localStorage.setItem(c,this.era)}catch{}globalThis.dispatchEvent(new CustomEvent(u,{detail:{era:this.era,source:this}})),globalThis.HAXCMS||this._play("travel")}_play(e){if(!this._e)return 0;let t=0;if(this.era==="now"&&y[e]){const r=globalThis.WCGlobalBasePath;if(r){const i=new Audio(`${r}@haxtheweb/app-hax/lib/assets/sounds/${y[e]}`);i.volume=.3,i.play().catch(()=>{}),t=400}}else t=this._e.sounds.playEraSound(this.era,_[e][1]);return this._playing=e,globalThis.setTimeout(()=>{this._playing===e&&(this._playing="")},Math.max(t,250)),t}async _playAll(){for(const[,e]of b)for(const t of e){const r=this._play(t);await new Promise(i=>{globalThis.setTimeout(i,Math.max(r,400)+250)})}}}globalThis.customElements.define(w.tag,w);const A=[["timeline","Timeline","M3 12h18M6 8v8M12 6v12M18 8v8"],["pillars","Pillars","M4 20h16M4 5h16M7 5v15M12 5v15M17 5v15"],["leaps","Leaps","M4 18c2-8 5-8 7-3s5 3 9-9M16 6h4v4"],["threads","Threads","M3 7c6 0 6 10 18 10M3 17c6 0 6-10 18-10"]],m=[["tech","Technology","The technical innovation that reshaped society"],["gathering","Gathering","Where people came together"],["music","Music","What they sang and played"],["play","Entertainment","What they watched and played together"],["bulb","Eureka! light","How his bulb is lit in that era"],["medium","Medium","The format the era's knowledge traveled in"],["cheat","Cheat code","The developer cheat code that travels there"]];class $ extends f{static get tag(){return"future-traveler-eras-gallery"}static get properties(){return{view:{type:String,reflect:!0},thread:{type:String},_e:{type:Object,state:!0}}}constructor(){super(),this.view="timeline",this.thread="gathering",this._e=null}connectedCallback(){super.connectedCallback(),x().then(e=>{this.shadowRoot&&e.draw.HaxFutureTravelerStyles.styleSheet&&(this.shadowRoot.adoptedStyleSheets=[...this.shadowRoot.adoptedStyleSheets,e.draw.HaxFutureTravelerStyles.styleSheet]),this._e=e}).catch(()=>{})}static get styles(){return[super.styles,v`
+    </div>`}updated(e){super.updated&&super.updated(e);const t=this.renderRoot&&this.renderRoot.querySelector(".stage");if(!t)return;const r=t.querySelector("svg"),i=r?r.textContent.replace(/\s+/g," ").trim():"",s=t.dataset.name;t.setAttribute("aria-label",i?`${i}: the Future Traveler, ${s}. Play his motion`:`The Future Traveler, ${s}: play his motion`)}_go(){if(this.era!=="now"||this._timer||T()||!this._e)return;const e=this._e.draw,t=e.HAX_TRAVELER_REMIX_GRID,r=e.HAX_TRAVELER_ERAS.map(l=>l.id).filter(l=>l!=="now"),i=Array.from({length:t*t},(l,n)=>n),s=[0,4,8,2,6,1,5,3,7];let o=0;this._mix=i.map(()=>"now");const d=()=>{const l=[...this._mix];if(o<s.length)l[s[o]]=r[(o*5+3+Math.floor(Date.now()/997))%r.length],this._mix=l,o++,this._timer=globalThis.setTimeout(d,380);else if(o<s.length+t){const n=o-s.length;i.filter(p=>Math.floor(p/t)===n).forEach(p=>{l[p]="now"}),this._mix=l,o++,this._timer=globalThis.setTimeout(d,340)}else this._mix=null,this._timer=null};this._timer=globalThis.setTimeout(d,250)}_stop(){globalThis.clearTimeout(this._timer),this._timer=null,this._mix=null}_travel(){try{this.era==="now"?globalThis.localStorage.removeItem(c):globalThis.localStorage.setItem(c,this.era)}catch{}globalThis.dispatchEvent(new CustomEvent(u,{detail:{era:this.era,source:this}})),globalThis.HAXCMS||this._play("travel")}_play(e){if(!this._e)return 0;let t=0;if(this.era==="now"&&y[e]){const r=globalThis.WCGlobalBasePath;if(r){const i=new Audio(`${r}@haxtheweb/app-hax/lib/assets/sounds/${y[e]}`);i.volume=.3,i.play().catch(()=>{}),t=400}}else t=this._e.sounds.playEraSound(this.era,_[e][1]);return this._playing=e,globalThis.setTimeout(()=>{this._playing===e&&(this._playing="")},Math.max(t,250)),t}async _playAll(){for(const[,e]of b)for(const t of e){const r=this._play(t);await new Promise(i=>{globalThis.setTimeout(i,Math.max(r,400)+250)})}}}globalThis.customElements.define(w.tag,w);const A=[["timeline","Timeline","M3 12h18M6 8v8M12 6v12M18 8v8"],["pillars","Pillars","M4 20h16M4 5h16M7 5v15M12 5v15M17 5v15"],["leaps","Leaps","M4 18c2-8 5-8 7-3s5 3 9-9M16 6h4v4"],["threads","Threads","M3 7c6 0 6 10 18 10M3 17c6 0 6-10 18-10"]],m=[["tech","Technology","The technical innovation that reshaped society"],["gathering","Gathering","Where people came together"],["music","Music","What they sang and played"],["play","Entertainment","What they watched and played together"],["bulb","Eureka! light","How his bulb is lit in that era"],["medium","Medium","The format the era's knowledge traveled in"],["cheat","Cheat code","The developer cheat code that travels there"]];class $ extends f{static get tag(){return"future-traveler-eras-gallery"}static get properties(){return{view:{type:String,reflect:!0},thread:{type:String},_e:{type:Object,state:!0}}}constructor(){super(),this.view="timeline",this.thread="gathering",this._e=null}connectedCallback(){super.connectedCallback(),x().then(e=>{this.shadowRoot&&e.draw.HaxFutureTravelerStyles.styleSheet&&(this.shadowRoot.adoptedStyleSheets=[...this.shadowRoot.adoptedStyleSheets,e.draw.HaxFutureTravelerStyles.styleSheet]),this._e=e}).catch(()=>{})}static get styles(){return[super.styles,v`
         :host {
           display: block;
           margin-block: var(--ddd-spacing-6);
@@ -399,7 +399,7 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
             <h3>${i+1}. ${t}</h3>
             <p>${r}</p>
             <div class="chips">
-              ${this._order.filter(l=>this._rec(l).leap===e).map(l=>this._chip(l))}
+              ${this._order.filter(s=>this._rec(s).leap===e).map(s=>this._chip(s))}
             </div>
           </div>`)}`}_threads(){const e=m.find(r=>r[0]===this.thread)||m[0],t=r=>e[0]==="cheat"?a`<code>${r.cheat.code}</code> ${r.cheat.effect}`:e[0]==="bulb"?r.traveler.bulb:e[0]==="medium"?r.medium:r.threads[e[0]];return a`<div class="views" role="group" aria-label="Pick a thread">
         ${m.map(([r,i])=>a`<button

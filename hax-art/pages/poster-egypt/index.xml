@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>poster-egypt</id>
+<indent>2</indent>
+<location>pages/poster-egypt/index.xml</location>
+<slug>poster-egypt</slug>
+<order>79</order>
+<parent>posters</parent>
+<title>Egypt</title>
+<description></description>
+<metadata>
+<published>true</published>
+<image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_egypt_poster-800w.webp</image>
+<tags>
+<item>across-time</item>
+</tags>
+<created>1796333867</created>
+<updated>1796333867</updated>
+</metadata>
+<content><![CDATA[<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_egypt_poster-1600w.webp" alt="Sandstone poster framed in lapis and gold bands: navy HAX over a red sun disc, a pixel builder in a hard hat + the Egyptian Future Traveler = a gold lightbulb, seven pillars on Ubiquity with Platform agnostic lit in gold, and &quot;Ideas that travel.&quot;"></media-image>
+<ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>
+<ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_egypt_poster.png">Full-size still</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_egypt_poster.png">View on GitHub</a></li></ul>]]></content>
+</item>

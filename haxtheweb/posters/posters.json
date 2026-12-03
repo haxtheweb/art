@@ -4,6 +4,83 @@
   "note": "Stills live in git. Video, GIF and print PDFs live as assets on the release above so they don't bloat the repo's history.",
   "posters": [
     {
+      "id": "cave",
+      "series": "HAX across time",
+      "title": "Cave walls",
+      "file": "social/hax_cave_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_cave_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Firelit cave wall poster in ochre and rust: rough painted HAX among red handprints and pigment dots, a pixel human with a paintbrush + the ochre Future Traveler = a lightbulb, seven rounded pillars on Ubiquity with Sustainable lit, and \"The first idea that outlived its maker.\"",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "egypt",
+      "series": "HAX across time",
+      "title": "Egypt",
+      "file": "social/hax_egypt_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_egypt_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Sandstone poster framed in lapis and gold bands: navy HAX over a red sun disc, a pixel builder in a hard hat + the Egyptian Future Traveler = a gold lightbulb, seven pillars on Ubiquity with Platform agnostic lit in gold, and \"Ideas that travel.\"",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "phoenicia",
+      "series": "HAX across time",
+      "title": "Phoenicia",
+      "file": "social/hax_phoenicia_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_phoenicia_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Cream and sea-blue poster: purple script HAX, a pixel sailor with a sack + the purple Future Traveler = a lightbulb, seven pillars on Ubiquity rising from rolling waves with Accessible lit in purple, and \"Letters anyone can learn.\" in script.",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "rome",
+      "series": "HAX across time",
+      "title": "Rome",
+      "file": "social/hax_rome_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_rome_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Marble poster with a thin red border: carved capital HAX, a pixel knight with a letter + the stone Future Traveler in a laurel wreath = a gold lightbulb, seven fluted columns on a Ubiquity base, and \"All roads carry ideas.\"",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "scribes",
+      "series": "HAX across time",
+      "title": "Scholars and scribes",
+      "file": "social/hax_scribes_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_scribes_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Illuminated manuscript page in a dark wooden frame: a blue and gold capital H with blackletter ax, a pixel scholar with a book + the vellum Future Traveler with a quill = a gold lightbulb, arched pillars on a blue Ubiquity band with Free and open lit in gold, and \"Save it, translate it, pass it on.\"",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "press",
+      "series": "HAX across time",
+      "title": "Printing press",
+      "file": "social/hax_press_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_press_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Cream broadsheet poster in black and red ink: bold HAX with a red misregistered shadow, \"Extra! Read all about it\", a pixel printer in a visor + the broadsheet Future Traveler = a lightbulb, seven pillars with red offset shadows on Ubiquity, Efficient lit in red, and \"Set it once, share it with everyone.\"",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "renaissance",
+      "series": "HAX across time",
+      "title": "Renaissance",
+      "file": "social/hax_renaissance_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_renaissance_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Parchment notebook poster in red chalk: italic hand-lettered HAX inside construction circles and squares, sketched wings at both sides, a pixel painter in a beret + the sketched Future Traveler = a lightbulb, dashed pillars on Ubiquity with Remixable shaded, and \"Sketch it before it's possible.\"",
+      "reuse": "hax-original"
+    },
+    {
       "id": "1880s",
       "series": "HAX across time",
       "title": "1880s steam age",
@@ -44,6 +121,17 @@
       "video": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_1920s.mp4",
       "gif": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_1920s.gif",
       "print_11x17": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_campus_1920s.pdf"
+    },
+    {
+      "id": "wartime",
+      "series": "HAX across time",
+      "title": "1940s home front",
+      "file": "social/hax_wartime_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_wartime_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Cream home front poster with sunburst rays and an olive border: red stencil HAX, \"Together we rebuild\", a pixel helper in an olive helmet with a wrench + the steel-helmet Future Traveler with a star = a yellow lightbulb, olive pillars on a navy Ubiquity band with Sustainable lit in red, and \"We saw the worst of us and chose to rebuild together.\"",
+      "reuse": "hax-original"
     },
     {
       "id": "1970s",
@@ -89,6 +177,17 @@
       "print_11x17": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_campus_1980s_cyberpunk.pdf"
     },
     {
+      "id": "genx",
+      "series": "HAX across time",
+      "title": "1990s Gen X",
+      "file": "social/hax_genx_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_genx_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Photocopied show flyer on charcoal, taped at the corners: tall red HAX by a cracked-glass mark, a pixel guitarist in a ball cap + the Gen X Future Traveler in shades = a yellow lightbulb, tilted outlined pillars on Ubiquity with Remixable lit in red, and \"Some things are worth saving.\"",
+      "reuse": "hax-original"
+    },
+    {
       "id": "1990s",
       "series": "HAX across time",
       "title": "1990s early web",
@@ -101,6 +200,28 @@
       "video": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_1990s.mp4",
       "gif": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_1990s.gif",
       "print_11x17": "https://github.com/haxtheweb/art/releases/download/media-2026-11/hax_campus_1990s.pdf"
+    },
+    {
+      "id": "flash",
+      "series": "HAX across time",
+      "title": "2000s web cartoon",
+      "file": "social/hax_flash_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_flash_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Bright sky-blue cartoon poster with a white starburst: chunky red HAX with a thick black outline, \"New episode in the lab!\", a pixel human with a phone + the cartoon Future Traveler = a lightbulb in white rounded tiles, rounded pillars on a red Ubiquity bar with Efficient lit, and \"One person, one cartoon, the whole internet.\"",
+      "reuse": "hax-original"
+    },
+    {
+      "id": "future",
+      "series": "HAX across time",
+      "title": "The future we build",
+      "file": "social/hax_future_poster.png",
+      "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_future_poster.png",
+      "width": 1080,
+      "height": 1350,
+      "alt": "Deep space poster with stars and red, gold and cyan streaks: glowing HAX, \"Off into space to make dreams real\", a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and \"We will build a better tomorrow.\"",
+      "reuse": "hax-original"
     },
     {
       "id": "gameboy",

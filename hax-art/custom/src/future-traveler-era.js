@@ -287,7 +287,7 @@ export class FutureTravelerEra extends DDD {
           class="stage ft-host"
           type="button"
           style="background:${rec.palette.bg};color:${rec.palette.ink}"
-          aria-label="The Future Traveler, ${name}: play his motion"
+          data-name="${name}"
           @mouseenter="${this._go}"
           @focus="${this._go}"
           @click="${this._go}"
@@ -372,6 +372,29 @@ export class FutureTravelerEra extends DDD {
         )}
       </div>
     </div>`;
+  }
+
+  /**
+   * The button's name, with any lettering the drawing shows (HAX, Hax, a
+   * monogram) first, so what you see is what a voice user says to press it
+   */
+  updated(changed) {
+    if (super.updated) {
+      super.updated(changed);
+    }
+    const stage = this.renderRoot && this.renderRoot.querySelector(".stage");
+    if (!stage) {
+      return;
+    }
+    const svg = stage.querySelector("svg");
+    const seen = svg ? svg.textContent.replace(/\s+/g, " ").trim() : "";
+    const name = stage.dataset.name;
+    stage.setAttribute(
+      "aria-label",
+      seen
+        ? `${seen}: the Future Traveler, ${name}. Play his motion`
+        : `The Future Traveler, ${name}: play his motion`,
+    );
   }
 
   /** hover, focus or press: today remixes the eras a block at a time */
