@@ -2,7 +2,7 @@ id: contact
 indent: 1
 location: pages/contact/index.yaml
 slug: contact
-order: 109
+order: 121
 parent: about
 title: Contact
 description: ""

@@ -1,6 +1,34 @@
-*   **Era:** Today
-*   **Size:** 24 by 24 grid SVG, 512 × 512 px PNG
+**Dream it, remix it, have it, share it.**
 
+Then
+----
+
+Everything the Traveler carried forward is in one pack.
+
+Carried forward
+---------------
+
+Author, remix and publish without needing to understand the web.
+
+The record
+----------
+
+*   **When:** Now
+*   **Kind:** A period of history
+*   **Pillar:** All pillars
+*   **Leap:** Network: Everyone can publish to everyone.
+*   **Technology:** Web components, static publishing, agents that help.
+*   **Gathering:** HAX Lab: students, staff and alumni building together.
+*   **Music:** Whatever you bring.
+*   **Entertainment:** The arcade on Learn HAX.
+*   **Eureka! light:** Eureka!
+*   **Medium:** HAXsite
+*   **Motion:** He remixes in chunks, one block of the grid at a time, then snaps back with Eureka! lit.
+*   **Cheat code:** REMIX: The logo remixes block by block through every era.
+*   **Say:** "Future, travel to today", "Future, travel to now"
+
+*   [Hear Today on the soundboard](https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=now)
+*   [Every era, and the contract](future-traveler-eras)
 *   [SVG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-now.svg)
 *   [PNG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-now.png)
-*   [View on GitHub](https://github.com/haxtheweb/art/blob/main/future-traveler-eras/svg/future-traveler-now.svg)
+*   [The era contract](https://github.com/haxtheweb/issues/issues/3462)

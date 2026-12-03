@@ -2,7 +2,7 @@ id: privacy
 indent: 1
 location: pages/privacy/index.yaml
 slug: privacy
-order: 110
+order: 122
 parent: about
 title: Privacy
 description: ""

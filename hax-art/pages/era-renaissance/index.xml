@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>era-renaissance</id>
+<indent>2</indent>
+<location>pages/era-renaissance/index.xml</location>
+<slug>era-renaissance</slug>
+<order>18</order>
+<parent>future-traveler-eras</parent>
+<title>Renaissance</title>
+<description></description>
+<metadata>
+<published>true</published>
+<image>https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-renaissance-800w.webp</image>
+<tags>
+<item>era</item>
+<item>remixable</item>
+</tags>
+<created>1796331640</created>
+<updated>1796332203</updated>
+</metadata>
+<content><![CDATA[<future-traveler-era era="renaissance"></future-traveler-era>
+<p><strong>Sketch it before it's possible.</strong></p>
+<h2>Then</h2>
+<p>Painters, philosophers and dreamers filled notebooks with machines that could not be built yet, and mixed art with science.</p>
+<h2>Carried forward</h2>
+<p>Every page and element can be opened, changed and combined into something new.</p>
+<h2>The record</h2>
+<ul><li><strong>When:</strong> 1400s to 1600s</li><li><strong>Kind:</strong> A period of history</li><li><strong>Pillar:</strong> Remixable</li><li><strong>Leap:</strong> Imagine: The future is pictured before it can be built.</li><li><strong>Technology:</strong> Perspective drawing, the notebook, the workshop.</li><li><strong>Gathering:</strong> The workshop, where apprentices learned by making beside a master.</li><li><strong>Music:</strong> Lutes, and choirs singing in parts.</li><li><strong>Entertainment:</strong> Theater on a public stage.</li><li><strong>Eureka! light:</strong> Candle and mirror</li><li><strong>Medium:</strong> Sketchbook</li><li><strong>Motion:</strong> The flying-machine wings flap.</li><li><strong>Cheat code:</strong> FLYINGMACHINE: The page turns into a red-chalk sketch with construction lines.</li><li><strong>Say:</strong> "Future, travel to Renaissance"</li></ul>
+<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-renaissance-1600w.webp" alt="The Future Traveler as a red-chalk notebook sketch: construction circle and square behind him, schematic goggles with center lines, ribbed flying-machine wings at both sides and an italic HAX." caption="Renaissance, as a still."></media-image>
+<ul><li><a href="https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=renaissance">Hear Renaissance on the soundboard</a></li><li><a href="future-traveler-eras">Every era, and the contract</a></li><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-renaissance.svg">SVG file</a></li><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-renaissance.png">PNG file</a></li><li><a href="https://github.com/haxtheweb/issues/issues/3462">The era contract</a></li></ul>]]></content>
+</item>

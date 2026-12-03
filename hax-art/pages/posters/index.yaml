@@ -2,7 +2,7 @@ id: posters
 indent: 1
 location: pages/posters/index.yaml
 slug: posters
-order: 65
+order: 77
 parent: media
 title: Posters
 description: ""

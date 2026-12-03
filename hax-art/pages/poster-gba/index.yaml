@@ -2,7 +2,7 @@ id: poster-gba
 indent: 2
 location: pages/poster-gba/index.yaml
 slug: poster-gba
-order: 74
+order: 86
 parent: posters
 title: Game Boy Advance
 description: ""

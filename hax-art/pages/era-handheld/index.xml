@@ -4,7 +4,7 @@
 <indent>2</indent>
 <location>pages/era-handheld/index.xml</location>
 <slug>era-handheld</slug>
-<order>19</order>
+<order>35</order>
 <parent>future-traveler-eras</parent>
 <title>Handheld, four greens</title>
 <description></description>
@@ -12,14 +12,21 @@
 <published>true</published>
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-handheld-800w.webp</image>
 <tags>
-<item>era</item>
-<item>handheld</item>
+<item>medium</item>
+<item>agnostic</item>
 </tags>
 <created>1795458309</created>
-<updated>1795711246</updated>
+<updated>1796332203</updated>
 </metadata>
-<content><![CDATA[<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-handheld-1600w.webp" alt="The Future Traveler as chunky pixels in four shades of green on a light green handheld screen."></media-image>
-<ul><li><strong>Era:</strong> Handheld, four greens</li><li><strong>Size:</strong> 24 by 24 grid SVG, 512 × 512 px PNG</li></ul>
+<content><![CDATA[<future-traveler-era era="handheld"></future-traveler-era>
+<p><strong>Take it with you. Link up with a friend.</strong></p>
+<h2>Then</h2>
+<p>Games left the living room and fit in a pocket, and a cable between two handhelds let friends trade and play face to face.</p>
+<h2>Carried forward</h2>
+<p>The same site works on whatever you carry.</p>
+<h2>The record</h2>
+<ul><li><strong>When:</strong> 1989</li><li><strong>Kind:</strong> A dated technology style</li><li><strong>Pillar:</strong> Platform agnostic</li><li><strong>Leap:</strong> Carry: An idea can leave the place it was made.</li><li><strong>Technology:</strong> Pocket screens, batteries, the link cable.</li><li><strong>Gathering:</strong> Two kids, one cable, the back seat of a car.</li><li><strong>Music:</strong> Chiptune.</li><li><strong>Entertainment:</strong> Handheld games traded by link cable.</li><li><strong>Eureka! light:</strong> Pixel bulb</li><li><strong>Medium:</strong> Cartridge</li><li><strong>Motion:</strong> His pixel eyes blink and the bulb flips on and off.</li><li><strong>Cheat code:</strong> LINKCABLE: The page shrinks to a four-green handheld screen.</li><li><strong>Say:</strong> "Future, travel to handheld"</li></ul>
+<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-handheld-1600w.webp" alt="The Future Traveler as chunky pixels in four shades of green on a light green handheld screen." caption="Handheld, four greens, as a still."></media-image>
 <p><strong>Review before promoting.</strong> Follows hax_gameboy_poster (handheld console homage). See <a href="https://github.com/haxtheweb/art/blob/main/LICENSING.md">LICENSING.md</a>.</p>
-<ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-handheld.svg">SVG file</a></li><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-handheld.png">PNG file</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_gameboy_poster.png">The poster it follows</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/future-traveler-eras/svg/future-traveler-handheld.svg">View on GitHub</a></li></ul>]]></content>
+<ul><li><a href="https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=handheld">Hear Handheld, four greens on the soundboard</a></li><li><a href="future-traveler-eras">Every era, and the contract</a></li><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-handheld.svg">SVG file</a></li><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-handheld.png">PNG file</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_gameboy_poster.png">The poster it follows</a></li><li><a href="https://github.com/haxtheweb/issues/issues/3462">The era contract</a></li></ul>]]></content>
 </item>
