@@ -1,0 +1,20 @@
+{
+    "id": "future-remix",
+    "indent": 1,
+    "location": "pages/future-remix/index.json",
+    "slug": "future-remix",
+    "order": 51,
+    "parent": "rpg-character",
+    "title": "F.U.T.U.R.E. Remix",
+    "description": "",
+    "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp",
+        "tags": [
+            "interactive"
+        ],
+        "created": 1796313793,
+        "updated": 1796313793
+    },
+    "content": "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-1600w.webp\" alt=\"The Future Traveler in his 1920s roaring twenties look beside F.U.T.U.R.E. in gold, on black and gold deco, spelling out Fearlessly Unpacking Tomorrow's Ultra Rad Eurekas. A chip reads Top 3: The Original.\"></media-image>\n<p>Why is he the Future Traveler? Swap any word of F.U.T.U.R.E. and it is still a sentence, travel through his eras and the page changes with him, or pick one of the golden ten: the top 3 and one for each pillar. Built from real HAX elements, with posters and a GIF ready for social media.</p>\n<simple-cta link=\"https://haxtheweb.github.io/art/haxtheweb/future-remix/\" label=\"Play F.U.T.U.R.E. Remix\"></simple-cta>\n<ul><li><a href=\"https://github.com/haxtheweb/art/tree/main/haxtheweb/future-remix\">Files, alt text and credits on GitHub</a></li></ul>"
+}
