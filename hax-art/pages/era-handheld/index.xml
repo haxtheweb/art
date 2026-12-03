@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-handheld</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-handheld/index.xml</location>
 <slug>era-handheld</slug>
-<order>34</order>
+<order>19</order>
 <parent>future-traveler-eras</parent>
 <title>Handheld, four greens</title>
 <description></description>

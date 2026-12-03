@@ -1,8 +1,8 @@
 id: hax-history
-indent: 1
+indent: 2
 location: pages/hax-history/index.yaml
 slug: hax-history
-order: 98
+order: 94
 parent: talks
 title: HAX history
 description: ""

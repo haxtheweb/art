@@ -1,4 +1,4 @@
-HAX art collects the art and media of the HAX project: the Future Traveler mascot, brand assets, posters and materials from talks, browsed with HAX itself.
+HAX art collects the art and media of the HAX project: its interactive pieces, the Future Traveler mascot, the rpg-character, brand assets, posters and materials from talks, browsed with HAX itself.
 
 How you may reuse the art is described in [LICENSING.md](https://github.com/haxtheweb/art/blob/main/LICENSING.md); some pieces reference other works, and that file says which.
 

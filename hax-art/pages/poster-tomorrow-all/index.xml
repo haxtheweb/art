@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-tomorrow-all</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-tomorrow-all/index.xml</location>
 <slug>poster-tomorrow-all</slug>
-<order>82</order>
+<order>80</order>
 <parent>posters</parent>
 <title>World of Tomorrow: UBIQUITY</title>
 <description></description>

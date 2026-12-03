@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/hax-the-web-intro/index.json",
     "slug": "hax-the-web-intro",
-    "order": 95,
-    "parent": "talks",
+    "order": 8,
+    "parent": "interactives",
     "title": "HAX The Web opening titles",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/presentation-materials/hax-the-web-intro/media/stills/title-lock-800w.webp",
         "tags": [
-            "interactive"
+            "film",
+            "HAX"
         ],
         "created": 1795458310,
         "updated": 1795711246

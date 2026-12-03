@@ -1,8 +1,8 @@
 id: poster-bulletin-board
-indent: 1
+indent: 2
 location: pages/poster-bulletin-board/index.yaml
 slug: poster-bulletin-board
-order: 91
+order: 89
 parent: posters
 title: Bulletin board
 description: ""

@@ -1,8 +1,8 @@
 id: poster-hacker
-indent: 1
+indent: 2
 location: pages/poster-hacker/index.yaml
 slug: poster-hacker
-order: 78
+order: 76
 parent: posters
 title: Hacker
 description: ""

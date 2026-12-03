@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-snapback</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-snapback/index.xml</location>
 <slug>era-snapback</slug>
-<order>36</order>
+<order>21</order>
 <parent>future-traveler-eras</parent>
 <title>1990s snapback</title>
 <description></description>

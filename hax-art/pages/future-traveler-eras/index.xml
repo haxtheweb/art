@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-eras</id>
-<indent>0</indent>
+<indent>1</indent>
 <location>pages/future-traveler-eras/index.xml</location>
 <slug>future-traveler-eras</slug>
-<order>26</order>
-<parent></parent>
-<title>Future Traveler across time</title>
+<order>11</order>
+<parent>future-traveler</parent>
+<title>Across time</title>
 <description></description>
 <metadata>
 <published>true</published>
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/contact-sheet-800w.webp</image>
 <created>1795458309</created>
-<updated>1795711246</updated>
+<updated>1796319141</updated>
 </metadata>
 <content><![CDATA[<p>The Future Traveler has collected the best ideas of every era in his backpack, so his icon can be drawn the way each era would have drawn it: an 1880s engraving, a 1920s gold line drawing, a neon sign, four greens on a handheld screen. He is still him in all of them: the helmet with HAX on it, the goggles, the lightbulb.</p>
 <media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/contact-sheet-1600w.webp" alt="The Future Traveler icon in 20 era versions on dark gray, from the icon as it ships through engraving, art nouveau, art deco, rainbow, stripes, neon, handheld pixels, early web, a snapback cap, polygons and terminal, to the 1960s world of tomorrow in eight pillar colors." caption="Every era at a glance."></media-image>

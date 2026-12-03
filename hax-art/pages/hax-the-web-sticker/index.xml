@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>hax-the-web-sticker</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/hax-the-web-sticker/index.xml</location>
 <slug>hax-the-web-sticker</slug>
-<order>57</order>
+<order>98</order>
 <parent>brand</parent>
 <title>HAX the Web sticker</title>
 <description></description>

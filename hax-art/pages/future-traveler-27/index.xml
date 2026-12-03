@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-27</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-27/index.xml</location>
 <slug>future-traveler-27</slug>
-<order>19</order>
-<parent>future-traveler</parent>
+<order>50</order>
+<parent>future-traveler-variants</parent>
 <title>Layered papercraft</title>
 <description></description>
 <metadata>

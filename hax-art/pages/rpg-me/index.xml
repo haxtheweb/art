@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>rpg-me</id>
-<indent>0</indent>
+<indent>1</indent>
 <location>pages/rpg-me/index.xml</location>
 <slug>rpg-me</slug>
-<order>48</order>
-<parent></parent>
+<order>4</order>
+<parent>interactives</parent>
 <title>RPG me</title>
 <description></description>
 <metadata>
@@ -13,7 +13,7 @@
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/rpg-glitch/media/rpg-glitch-still-800w.webp</image>
 <tags>
 <item>tool</item>
-<item>interactive</item>
+<item>rpg-character</item>
 </tags>
 <created>1795458309</created>
 <updated>1795622194</updated>

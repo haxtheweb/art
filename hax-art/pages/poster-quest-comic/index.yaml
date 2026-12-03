@@ -1,8 +1,8 @@
 id: poster-quest-comic
-indent: 1
+indent: 2
 location: pages/poster-quest-comic/index.yaml
 slug: poster-quest-comic
-order: 80
+order: 78
 parent: posters
 title: HAX Quest comic
 description: ""

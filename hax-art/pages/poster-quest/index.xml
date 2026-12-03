@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>poster-quest</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/poster-quest/index.xml</location>
 <slug>poster-quest</slug>
-<order>79</order>
+<order>77</order>
 <parent>posters</parent>
 <title>HAX Quest</title>
 <description></description>

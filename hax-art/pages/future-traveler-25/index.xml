@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-25</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-25/index.xml</location>
 <slug>future-traveler-25</slug>
-<order>18</order>
-<parent>future-traveler</parent>
+<order>49</order>
+<parent>future-traveler-variants</parent>
 <title>Helmet portrait, cyan goggles</title>
 <description></description>
 <metadata>

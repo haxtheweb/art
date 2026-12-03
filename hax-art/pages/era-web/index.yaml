@@ -1,8 +1,8 @@
 id: era-web
-indent: 1
+indent: 2
 location: pages/era-web/index.yaml
 slug: era-web
-order: 35
+order: 20
 parent: future-traveler-eras
 title: "1990s early web"
 description: ""

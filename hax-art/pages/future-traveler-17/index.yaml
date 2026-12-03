@@ -1,9 +1,9 @@
 id: future-traveler-17
-indent: 1
+indent: 2
 location: pages/future-traveler-17/index.yaml
 slug: future-traveler-17
-order: 12
-parent: future-traveler
+order: 43
+parent: future-traveler-variants
 title: "Helmet icon, light gray"
 description: ""
 metadata:

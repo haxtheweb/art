@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-nouveau</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-nouveau/index.xml</location>
 <slug>era-nouveau</slug>
-<order>29</order>
+<order>14</order>
 <parent>future-traveler-eras</parent>
 <title>1900s modern marvel</title>
 <description></description>

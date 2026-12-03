@@ -1,8 +1,8 @@
 id: poster-gameboy
-indent: 1
+indent: 2
 location: pages/poster-gameboy/index.yaml
 slug: poster-gameboy
-order: 75
+order: 73
 parent: posters
 title: Game Boy
 description: ""

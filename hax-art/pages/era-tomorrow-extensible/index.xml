@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>era-tomorrow-extensible</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/era-tomorrow-extensible/index.xml</location>
 <slug>era-tomorrow-extensible</slug>
-<order>42</order>
+<order>27</order>
 <parent>future-traveler-eras</parent>
 <title>1960s world of tomorrow: Extensible</title>
 <description></description>

@@ -4,8 +4,8 @@
 <indent>1</indent>
 <location>pages/future-remix/index.xml</location>
 <slug>future-remix</slug>
-<order>51</order>
-<parent>rpg-character</parent>
+<order>2</order>
+<parent>interactives</parent>
 <title>F.U.T.U.R.E. Remix</title>
 <description></description>
 <metadata>
@@ -13,6 +13,7 @@
 <image>https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp</image>
 <tags>
 <item>interactive</item>
+<item>Future Traveler</item>
 </tags>
 <created>1796313793</created>
 <updated>1796313793</updated>

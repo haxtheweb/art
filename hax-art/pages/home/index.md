@@ -3,13 +3,12 @@ Art and media from [HAX](https://haxtheweb.org): open-source tools that let anyo
 Browse
 ------
 
-*   [Future Traveler: the HAX mascot in every style](future-traveler)
-*   [Future Traveler across time: the icon in every era](future-traveler-eras)
-*   [rpg-character: games and toys starring HAX's pixel character](rpg-character)
-*   [RPG me: make the character that is you across HAX](rpg-me)
-*   [Brand: logos, stickers, banners and posters](brand)
-*   [Posters: the HAX campus and social campaign](posters)
-*   [Talks: diagrams and explainers for presentations](talks)
-*   [Use the art: attribution, licensing and hotlinking](use-the-art)
+*   [Interactives: every game, toy and playable piece in one place](interactives)
+*   [Future Traveler: HAX's mascot, his story, his eras and his logo](future-traveler)
+*   [rpg-character: HAX's remixable pixel character and everything made with it](rpg-character)
+*   [Media and making: posters, talks, brand assets, how to use the art and how to make more](media)
+
+Play something
+--------------
 
 **Dream it, remix it, have it, share it.**

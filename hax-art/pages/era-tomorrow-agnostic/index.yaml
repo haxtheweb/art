@@ -1,8 +1,8 @@
 id: era-tomorrow-agnostic
-indent: 1
+indent: 2
 location: pages/era-tomorrow-agnostic/index.yaml
 slug: era-tomorrow-agnostic
-order: 44
+order: 29
 parent: future-traveler-eras
 title: "1960s world of tomorrow: Platform agnostic"
 description: ""

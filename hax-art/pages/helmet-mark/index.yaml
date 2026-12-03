@@ -1,9 +1,9 @@
 id: helmet-mark
-indent: 1
+indent: 2
 location: pages/helmet-mark/index.yaml
 slug: helmet-mark
-order: 61
-parent: brand
+order: 60
+parent: future-traveler-logo
 title: Helmet mark
 description: ""
 metadata:

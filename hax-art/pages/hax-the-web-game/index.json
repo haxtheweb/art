@@ -3,15 +3,16 @@
     "indent": 1,
     "location": "pages/hax-the-web-game/index.json",
     "slug": "hax-the-web-game",
-    "order": 53,
-    "parent": "rpg-character",
+    "order": 6,
+    "parent": "interactives",
     "title": "HAX the Web",
     "description": "",
     "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp",
         "tags": [
-            "game"
+            "game",
+            "rpg-character"
         ],
         "created": 1795458309,
         "updated": 1795711246

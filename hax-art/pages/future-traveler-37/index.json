@@ -1,0 +1,23 @@
+{
+    "id": "future-traveler-37",
+    "indent": 2,
+    "location": "pages/future-traveler-37/index.json",
+    "slug": "future-traveler-37",
+    "order": 57,
+    "parent": "future-traveler-variants",
+    "title": "Egyptian wall, 404",
+    "description": "",
+    "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-37-800w.webp",
+        "tags": [
+            "time-travel",
+            "painting",
+            "hieroglyphs",
+            "404"
+        ],
+        "created": 1796319144,
+        "updated": 1796319144
+    },
+    "content": "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-37-1600w.webp\" alt=\"The traveler drawn on a torch-lit hieroglyph wall with 404 painted in a cartouche above him, lit by a flashlight beam, with a second figure holding the flashlight at lower right.\"></media-image>\n<ul><li><strong>Variant:</strong> #37</li><li><strong>Best for:</strong> Time travel</li><li><strong>Style:</strong> Painting, Hieroglyphs, Time travel, 404</li><li><strong>Setting:</strong> Ancient egypt</li><li><strong>Size:</strong> 1024 × 1024 px</li><li><strong>Notes:</strong> Remix of 03 (Egyptian wall, itself AI-generated): the HAX lettering above the portrait was replaced with 404 in a cartouche, painted in the ink of the wall's glyphs, with the 0 as a sun disk. Made for the HAXcms lost page (site-lost-page, haxtheweb/issues#3461). Still carries the image generator's mark at lower right, like 03.</li></ul>\n<ul><li><a href=\"https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-37.png\">Full-size file</a></li><li><a href=\"https://github.com/haxtheweb/art/blob/main/future-traveler/funny-traveler-37.png\">View on GitHub</a></li></ul>"
+}

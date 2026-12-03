@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>future-traveler-20</id>
-<indent>1</indent>
+<indent>2</indent>
 <location>pages/future-traveler-20/index.xml</location>
 <slug>future-traveler-20</slug>
-<order>15</order>
-<parent>future-traveler</parent>
+<order>46</order>
+<parent>future-traveler-variants</parent>
 <title>Helmet icon, light gray (alt)</title>
 <description></description>
 <metadata>

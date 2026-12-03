@@ -1,9 +1,9 @@
 {
     "id": "era-tomorrow-accessible",
-    "indent": 1,
+    "indent": 2,
     "location": "pages/era-tomorrow-accessible/index.json",
     "slug": "era-tomorrow-accessible",
-    "order": 40,
+    "order": 25,
     "parent": "future-traveler-eras",
     "title": "1960s world of tomorrow: Accessible",
     "description": "",

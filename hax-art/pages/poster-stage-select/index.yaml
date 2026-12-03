@@ -1,8 +1,8 @@
 id: poster-stage-select
-indent: 1
+indent: 2
 location: pages/poster-stage-select/index.yaml
 slug: poster-stage-select
-order: 90
+order: 88
 parent: posters
 title: Select a Pillar
 description: ""
