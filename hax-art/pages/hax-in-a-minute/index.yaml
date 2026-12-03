@@ -2,7 +2,7 @@ id: hax-in-a-minute
 indent: 1
 location: pages/hax-in-a-minute/index.yaml
 slug: hax-in-a-minute
-order: 93
+order: 94
 parent: talks
 title: HAX in under a minute
 description: ""

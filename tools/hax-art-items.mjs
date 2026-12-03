@@ -267,6 +267,16 @@ const pieces = [
     tags: ["interactive"],
   },
   {
+    id: "future-remix",
+    title: "F.U.T.U.R.E. Remix",
+    still: "haxtheweb/future-remix/media/golden-01-the-original.png",
+    alt: "The Future Traveler in his 1920s roaring twenties look beside F.U.T.U.R.E. in gold, on black and gold deco, spelling out Fearlessly Unpacking Tomorrow's Ultra Rad Eurekas. A chip reads Top 3: The Original.",
+    text: "Why is he the Future Traveler? Swap any word of F.U.T.U.R.E. and it is still a sentence, travel through his eras and the page changes with him, or pick one of the golden ten: the top 3 and one for each pillar. Built from real HAX elements, with posters and a GIF ready for social media.",
+    play: PAGES + "haxtheweb/future-remix/",
+    source: TREE + "haxtheweb/future-remix",
+    tags: ["interactive"],
+  },
+  {
     id: "hax-morph",
     title: "HAX Morph",
     still: "haxtheweb/hax-morph/media/hax-morph.gif",

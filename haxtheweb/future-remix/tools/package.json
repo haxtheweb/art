@@ -1,0 +1,19 @@
+{
+  "name": "future-remix-tools",
+  "private": true,
+  "type": "module",
+  "description": "Builds the F.U.T.U.R.E. remixer (../future-remix.js and ../vendor/) from future-remix.js and the HAX web components, and captures its social media (../media/).",
+  "scripts": {
+    "build": "node build.mjs",
+    "capture": "node capture.mjs"
+  },
+  "devDependencies": {
+    "@haxtheweb/d-d-d": "^26.11.0",
+    "@haxtheweb/future-terminal-text": "^26.11.0",
+    "@haxtheweb/hax-network-bar": "^26.11.0",
+    "@haxtheweb/simple-fields": "^26.11.0",
+    "@haxtheweb/simple-toolbar": "^26.11.0",
+    "esbuild": "^0.25.0",
+    "playwright-core": "^1.48.0"
+  }
+}

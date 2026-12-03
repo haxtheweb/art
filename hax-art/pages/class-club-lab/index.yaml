@@ -2,7 +2,7 @@ id: class-club-lab
 indent: 1
 location: pages/class-club-lab/index.yaml
 slug: class-club-lab
-order: 99
+order: 100
 parent: talks
 title: "Class, club, lab"
 description: ""
