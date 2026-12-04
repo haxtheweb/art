@@ -1,14 +1,14 @@
-**All roads carry ideas.**
+**All roads carry ideas**
 
 Then
 ----
 
-Paved roads tied far places together, so messages, laws and people moved faster than ever before.
+Roads tied far places together, so messages and people moved faster than ever
 
 Carried forward
 ---------------
 
-One site reaches every device, host and network from the same source.
+Sites reach every device, host and network on any Waypoint
 
 The record
 ----------

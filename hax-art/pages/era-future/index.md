@@ -1,14 +1,14 @@
-**We will build a better tomorrow.**
+**We build, own, remix, and share, together**
 
 Then
 ----
 
-Not written yet.
+Not written yet; ours to chart our own course. The next chapter in human history empowered by technology
 
 Carried forward
 ---------------
 
-A bright, vibrant, accessible, open, fun and remixable future where we co-construct knowledge and technologies to enhance the human condition.
+Together we build knowledge and tools for a bright, open future that all can participate in
 
 The record
 ----------
@@ -27,7 +27,7 @@ The record
 *   **Cheat code:** WARPSPEED: Stars drift past and the page eases forward.
 *   **Say:** "Future, travel to the future", "Future, travel to future"
 
-*   [Hear The future we build on the soundboard](https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=future)
+*   [Hear A ubiquitous future on the soundboard](https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=future)
 *   [Every era, and the contract](future-traveler-eras)
 *   [SVG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-future.svg)
 *   [PNG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-future.png)

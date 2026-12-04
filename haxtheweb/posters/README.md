@@ -49,7 +49,7 @@ The Future Traveler's eras each have a poster in this series. The original seven
   Alt text: Early-web style poster with rainbow WordArt-like HAX, a Windows-style dialog showing Humans + Agents = Experience, a Headless Authoring Experience banner, seven pillars and a "Ubiquity 100%" progress bar.
 - **2000s web cartoon**: [still](social/hax_flash_poster.png) (still only so far)  
   Alt text: Bright sky-blue cartoon poster with a white starburst: chunky red HAX with a thick black outline, "New episode in the lab!", a pixel human with a phone + the cartoon Future Traveler = a lightbulb in white rounded tiles, rounded pillars on a red Ubiquity bar with Efficient lit, and "One person, one cartoon, the whole internet."
-- **The future we build**: [still](social/hax_future_poster.png) (still only so far)  
+- **A ubiquitous future**: [still](social/hax_future_poster.png) (still only so far)  
   Alt text: Deep space poster with stars and red, gold and cyan streaks: glowing HAX, "Off into space to make dreams real", a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and "We will build a better tomorrow."
 
 ## Game consoles

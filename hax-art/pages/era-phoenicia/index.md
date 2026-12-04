@@ -1,14 +1,14 @@
-**Letters anyone can learn.**
+**Letters to simplify language**
 
 Then
 ----
 
-Traders spread an alphabet of 22 signs, simple enough that reading was no longer only for scribes.
+A simple alphabet of 22 letters meant reading was no longer only for scribes
 
 Carried forward
 ---------------
 
-HAX builds on web standards, so what you make can be read anywhere, by any person and any tool.
+HAX is built on web and schema standards, so any person and any tool can read it
 
 The record
 ----------

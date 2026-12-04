@@ -1,14 +1,14 @@
-**Dream it, remix it, have it, share it.**
+**Dream, remix, own, share, endlessly**
 
 Then
 ----
 
-Everything the Traveler carried forward is in one pack.
+Every idea the Traveler gathered across time fits in one pack
 
 Carried forward
 ---------------
 
-Author, remix and publish without needing to understand the web.
+Make, remix and publish without needing to know how the web works. Let creativity flow
 
 The record
 ----------

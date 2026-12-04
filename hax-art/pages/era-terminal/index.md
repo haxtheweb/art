@@ -1,14 +1,14 @@
-**See the code behind the world.**
+**Code powers the world**
 
 Then
 ----
 
-As the decade closed, films and philosophy asked what was real, and a generation learned the world they used was made of code they could read.
+A generation learned the world they used runs on code they could read and more enter the field to participate
 
 Carried forward
 ---------------
 
-View source is a right. The goggles' x-ray lens shows the code under any part of HAX.
+Future Traveler's goggles show how everything is made in the HAX ecosystem; View Source, forever
 
 The record
 ----------

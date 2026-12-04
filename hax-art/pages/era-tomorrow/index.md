@@ -1,14 +1,14 @@
-**The whole world watched at once.**
+**A shared vision of the future of humanity**
 
 Then
 ----
 
-Television and satellites let hundreds of millions watch one event live, and room-sized computers helped take people to the moon.
+The world gathered at fairs and around the TV to picture tomorrow together, inspired by rockets and tech
 
 Carried forward
 ---------------
 
-The future needs every pillar, so this era is drawn in each pillar's color.
+The vision of this age creates the foundation for every pillar as future building blocks
 
 The record
 ----------

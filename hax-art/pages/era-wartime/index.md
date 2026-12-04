@@ -1,14 +1,14 @@
-**We saw the worst of us and chose to rebuild together.**
+**Together we can overcome any obstacle**
 
 Then
 ----
 
-A global threat demanded cooperation on a scale never tried. Codebreakers built the first computers, and afterward nations chose rebuilding and reconciliation.
+A world at war learned to cooperate, break codes with early computers and rebuilt a more integrated world
 
 Carried forward
 ---------------
 
-A platform built by cooperation and meant to last, owned by the people who make it.
+A platform built by people working together, made to last, with no problem too big to solve
 
 The record
 ----------

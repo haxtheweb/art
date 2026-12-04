@@ -1,14 +1,14 @@
-**Set it once, share it with everyone.**
+**Set it once, share it with everyone**
 
 Then
 ----
 
-Movable type, first in China and Korea and then in Europe, turned one page into thousands of identical copies.
+Movable type turned one page into thousands of identical copies
 
 Carried forward
 ---------------
 
-Write once and publish everywhere: one source builds the site, its feeds and the copy agents read.
+Write it once, and HAX publishes the site and the copy agents read
 
 The record
 ----------

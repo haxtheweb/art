@@ -1,14 +1,14 @@
-**Save it, translate it, pass it on.**
+**Save it, translate it, pass it on**
 
 Then
 ----
 
-Scholars translated the world's knowledge, monks copied books by hand, and choirs learned to write sound down as notes.
+Scholars translated and copied books by hand so knowledge wasn't lost
 
 Carried forward
 ---------------
 
-Open formats, locale files and a translator lens keep work readable across languages and generations.
+Open formats and translation keep work readable for generations; content abstract of design
 
 The record
 ----------

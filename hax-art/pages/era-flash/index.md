@@ -1,14 +1,14 @@
-**One person, one cartoon, the whole internet.**
+**Artistic expression online expanded**
 
 Then
 ----
 
-One person with one tool could draw, animate and publish a cartoon that millions watched and quoted to each other.
+One person with one tool could animate a cartoon and publish it to millions using film style tools
 
 Carried forward
 ---------------
 
-One person with HAX can ship what used to take a team.
+HAX is standards-based and like tools then is fun, easy, and expands creativity for the masses
 
 The record
 ----------

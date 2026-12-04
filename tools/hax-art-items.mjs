@@ -299,7 +299,7 @@ add({
     `<h2>He stars in</h2>`,
     cards([
       ...interactives.filter((x) => x.star === "future-traveler").map(cardOf),
-      { title: "HAX across time posters", line: "The pillars told once per era, from cave walls to the future we build.", url: "poster-1880s", image: raw("haxtheweb/posters/social/hax_1880s_poster.png"), alt: "The HAX across time poster for the 1880s steam age.", tags: "Posters" },
+      { title: "HAX across time posters", line: "The pillars told once per era, from cave walls to a ubiquitous future.", url: "poster-1880s", image: raw("haxtheweb/posters/social/hax_1880s_poster.png"), alt: "The HAX across time poster for the 1880s steam age.", tags: "Posters" },
       { title: "World of Tomorrow posters", line: "One poster for each HAX pillar.", url: "poster-tomorrow-all", image: raw("haxtheweb/posters/social/hax_tomorrow_all_poster.png"), alt: "The World of Tomorrow poster for ubiquity, with all seven pillars.", tags: "Posters" },
     ]),
     `<h2>More about him</h2>`,
@@ -661,7 +661,7 @@ add({
   description: "The HAX campus and social campaign: posters across time, console homages, the Quest and the World of Tomorrow.",
   image: raw(POSTERS + "social/hax_tomorrow_all_poster.png"),
   content: [
-    p("Posters for the HAX campus and social campaign. HAX brings the best ideas of every era into the future, so the series travels from cave walls to the future we build, through console start-up screens and a Game Boy battle against THE VOID, to a World of Tomorrow poster for each HAX pillar. Each poster is a 1080×1350 still for social posts; the original 23 also come as a 5-second video, a GIF and an 11×17 print."),
+    p("Posters for the HAX campus and social campaign. HAX brings the best ideas of every era into the future, so the series travels from cave walls to a ubiquitous future, through console start-up screens and a Game Boy battle against THE VOID, to a World of Tomorrow poster for each HAX pillar. Each poster is a 1080×1350 still for social posts; the original 23 also come as a 5-second video, a GIF and an 11×17 print."),
     image(POSTERS + "contact-sheet.jpg", "Every HAX poster grouped by series: HAX across time, game consoles, the Quest, World of Tomorrow pillars, stage select, and the bulletin board scene.", "The whole campaign at a glance."),
     links([
       [TREE + "haxtheweb/posters", "Stills, alt text and the catalog on GitHub"],

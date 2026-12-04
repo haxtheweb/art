@@ -1,14 +1,14 @@
-**We imagined the network before we built it.**
+**Envisioning computer networks**
 
 Then
 ----
 
-Writers and filmmakers pictured a world of connected screens years before most people were online, and arcades glowed on every main street.
+Stories pictured a world of connected screens before it existed, while arcades inspired creativity
 
 Carried forward
 ---------------
 
-That imagined network is real. HAX exists so everyone can build on it.
+HAX lets everyone build on the open internet together the way arcade controls became ubiquitous
 
 The record
 ----------
