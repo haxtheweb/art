@@ -28,6 +28,8 @@ rm -rf hax-art/false hax-art/theme hax-art/create-cli.recipe
 if command -v python3 > /dev/null && python3 -c "import PIL" 2> /dev/null; then
   node tools/hax-art-items.mjs --list-images | python3 tools/web-images.py
   python3 tools/web-images.py --widths 160 future-traveler/funny-traveler-15.png
+  # the logo: the Future Traveler heading off into the future era
+  python3 tools/web-images.py --widths 160 future-traveler-eras/png/future-traveler-future.png
   # the hero is also the site's social card (og:image): JPEG, which every
   # network previews
   python3 tools/web-images.py --widths 1600 --format jpg future-traveler/funny-traveler-08.png
@@ -79,7 +81,12 @@ s.author = 'HAX (haxtheweb)';
 s.metadata.author = { name: 'HAX (haxtheweb)' };
 s.metadata.site.domain = 'https://art.hax.cloud';
 s.metadata.site.sameAs = ['https://github.com/haxtheweb', 'https://github.com/haxtheweb/art'];
-s.metadata.site.logo = pick('funny-traveler-15-160w.webp', 'funny-traveler-15.png');
+// the logo is the Future Traveler heading off into the future era
+const ERAS_RAW = 'https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/';
+const ERAS_WEB = 'https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/';
+s.metadata.site.logo = fs.existsSync('../web/future-traveler-eras/png/future-traveler-future-160w.webp')
+  ? ERAS_WEB + 'future-traveler-future-160w.webp'
+  : ERAS_RAW + 'future-traveler-future.png';
 s.metadata.theme.variables.image = pick('funny-traveler-08-1600w.jpg', 'funny-traveler-08.png');
 s.metadata.theme.variables.hexCode = '#c8102e';
 // in the HAX network: the platform puts the network bar above the theme
