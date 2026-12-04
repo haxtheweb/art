@@ -22,7 +22,7 @@ var shellFiles = [
     ],
     [
         "site.json",
-        "bHPQqCNjPQI352Pn24aG0QHwCkAAmGeLOZKmhgtfLBw"
+        "DVtZqf7ZUdYs6RfPWB93wgfMZ4_SelnQ05NyPAln0I"
     ],
     [
         "manifest.json",
