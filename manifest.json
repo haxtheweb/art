@@ -10,7 +10,11 @@
       "World Changer"
     ],
     "naming_note": "Always use Future Traveler. Former names are retired and appear only in former_names and in alt text that quotes words printed in the art.",
-    "tagline": "Dream it, remix it, have it, share it."
+    "tagline": "Dream it, remix it, have it, share it.",
+    "taglines": [
+      "Dream it, remix it, have it, share it.",
+      "Dream, remix, own, share, endlessly."
+    ]
   },
   "contact_sheet": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/contact-sheet.jpg",
   "future_traveler_count": 37,

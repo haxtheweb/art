@@ -11,4 +11,4 @@ Browse
 Play something
 --------------
 
-**Dream it, remix it, have it, share it.**
+**Dream it, remix it, have it, share it.** **Dream, remix, own, share, endlessly.**

@@ -3,6 +3,7 @@
 ![All 36 Future Traveler variants](contact-sheet.jpg)
 
 > **Dream it, remix it, have it, share it.**
+> **Dream, remix, own, share, endlessly.**
 
 The **Future Traveler** is the official mascot of [HAX](https://haxtheweb.org). He traveled to the future to bring our ideas to life. He is fun, a bit silly, and on a mission to bring the rest of us along.
 

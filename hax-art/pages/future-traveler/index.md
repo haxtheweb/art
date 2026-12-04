@@ -3,7 +3,7 @@ His story
 
 The Future Traveler is HAX's official mascot and its logo. He traveled to the future to bring our ideas to life. He moves through time, from exploring Egypt to 8-bit worlds, taking the best ideas of each era and carrying them forward so they can improve every space we work in. He has seen a future where data flows like water, and he is trying to bring it back so everyone can see what he sees as possible.
 
-He is a variant of the [rpg-character](rpg-character), itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His message: **Dream it, remix it, have it, share it.**
+He is a variant of the [rpg-character](rpg-character), itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His messages include **Dream it, remix it, have it, share it.** and **Dream, remix, own, share, endlessly.**
 
 What makes him him
 ------------------

@@ -6,7 +6,7 @@ Artwork for **[HAX](https://haxtheweb.org)**: open-source tools that let anyone 
 
 ## Meet the Future Traveler
 
-HAX's official mascot: a red-helmeted, steampunk-goggled time traveler who traveled to the future to bring our ideas to life. He collects the best ideas of every era and carries them into the future, where data flows like water. **Dream it, remix it, have it, share it.** Read his story and character sheet in [`future-traveler/`](future-traveler/README.md).
+HAX's official mascot: a red-helmeted, steampunk-goggled time traveler who traveled to the future to bring our ideas to life. He collects the best ideas of every era and carries them into the future, where data flows like water. **Dream it, remix it, have it, share it.** **Dream, remix, own, share, endlessly.** Read his story and character sheet in [`future-traveler/`](future-traveler/README.md).
 
 ## What's in this repo
 
