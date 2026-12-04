@@ -1,14 +1,14 @@
-**Built in a garage.**
+**Built in the garage, anyone can dream**
 
 Then
 ----
 
-Hobbyists built computers on workbenches and in garages, swapped designs at club meetings, and put a machine in the home.
+Hobbyists built computers in their garages and brought ideas from wires to every home
 
 Carried forward
 ---------------
 
-The tools are yours to open up, learn from and rebuild. With the right tools you can build anything.
+Open tools you can take apart, learn from and grow. With the right tools you can build anything
 
 The record
 ----------

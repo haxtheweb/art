@@ -1,14 +1,14 @@
-**Build it from parts.**
+**Build from reusable mechanical parts**
 
 Then
 ----
 
-Factories learned to build from standard, interchangeable parts, and steam presses put a newspaper in every hand.
+Factories built machines from standard parts that fit together to improve maintenance, distribution, quality
 
 Carried forward
 ---------------
 
-Web components are small standard parts that snap together into anything.
+Web components are standard parts that snap together into anything and easily accessible
 
 The record
 ----------

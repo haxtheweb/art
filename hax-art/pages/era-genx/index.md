@@ -1,14 +1,14 @@
-**Some things are worth saving.**
+**Break to fix, right to repair**
 
 Then
 ----
 
-A generation asked what the point of it all was, loudly. Old certainties were smashed, and the release showed what still mattered: things worth saving, defending, building and growing.
+A generation smashed old certainties to find new realities in music, media and technology
 
 Carried forward
 ---------------
 
-Break it apart, keep what matters, rebuild it better. That is a remix, and it is how HAX was built.
+Pick content apart, break it down, keep what matters, rebuild and remix it, you always own it
 
 The record
 ----------

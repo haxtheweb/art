@@ -1,14 +1,14 @@
-**Ideas that travel.**
+**Written ideas that travel**
 
 Then
 ----
 
-Papyrus made writing light enough to roll up and carry. Ideas could leave the wall and cross a kingdom.
+Papyrus made writing light enough to roll up and carry anywhere, allowing ideas to travel distances
 
 Carried forward
 ---------------
 
-A HAX site is a folder you can pick up and move to any host, and it still works.
+Your site is a folder you can move to any host, and it still works
 
 The record
 ----------

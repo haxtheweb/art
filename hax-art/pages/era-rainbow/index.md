@@ -1,14 +1,14 @@
-**Everybody on the floor.**
+**Remix is born, home games**
 
 Then
 ----
 
-Funk and disco were built by layering and reworking each other's grooves, and the first home video games moved play into the living room.
+Cassettes let anyone record, mix and share their own tapes while children marvel at home video games
 
 Carried forward
 ---------------
 
-Remixing is how culture gets made, so everything in HAX can be remixed.
+Everything in HAX can be copied, remixed and passed along with a flair for joy
 
 The record
 ----------

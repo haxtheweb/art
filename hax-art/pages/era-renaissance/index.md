@@ -1,14 +1,14 @@
-**Sketch it before it's possible.**
+**Dreaming the future of man and machine**
 
 Then
 ----
 
-Painters, philosophers and dreamers filled notebooks with machines that could not be built yet, and mixed art with science.
+Dreamers drew flying machines centuries before anyone could build one
 
 Carried forward
 ---------------
 
-Every page and element can be opened, changed and combined into something new.
+Art and code mix freely: every page and element can become something new and is future proof
 
 The record
 ----------

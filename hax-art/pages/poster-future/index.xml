@@ -6,7 +6,7 @@
 <slug>poster-future</slug>
 <order>95</order>
 <parent>posters</parent>
-<title>The future we build</title>
+<title>A ubiquitous future</title>
 <description></description>
 <metadata>
 <published>true</published>
@@ -15,9 +15,9 @@
 <item>across-time</item>
 </tags>
 <created>1796333867</created>
-<updated>1796333867</updated>
+<updated>1796398938</updated>
 </metadata>
-<content><![CDATA[<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_future_poster-1600w.webp" alt="Deep space poster with stars and red, gold and cyan streaks: glowing HAX, &quot;Off into space to make dreams real&quot;, a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and &quot;We will build a better tomorrow.&quot;"></media-image>
+<content><![CDATA[<media-image source="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_future_poster-1600w.webp" alt="Deep space poster with stars and red, gold and cyan streaks: glowing HAX, &quot;Off into space to make dreams real&quot;, a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and &quot;We build, own, remix, and share, together&quot;"></media-image>
 <ul><li><strong>Series:</strong> HAX across time</li><li><strong>Size:</strong> 1080 × 1350 px</li></ul>
 <ul><li><a href="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/posters/social/hax_future_poster.png">Full-size still</a></li><li><a href="https://github.com/haxtheweb/art/blob/main/haxtheweb/posters/social/hax_future_poster.png">View on GitHub</a></li></ul>]]></content>
 </item>

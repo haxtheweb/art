@@ -1,14 +1,14 @@
-**The first idea that outlived its maker.**
+**The first idea that outlived its maker**
 
 Then
 ----
 
-People painted what they knew on stone. For the first time, knowledge survived the person who held it.
+People painted what they knew on stone, and it outlasted them
 
 Carried forward
 ---------------
 
-A HAX site is plain files that outlast any one tool, host or author.
+Plain files that outlast any one tool, host or author, AI or not
 
 The record
 ----------

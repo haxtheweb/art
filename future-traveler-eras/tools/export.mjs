@@ -349,7 +349,7 @@ ol{margin:0;padding-left:16pt}li{margin-bottom:5pt}.cols{display:grid;grid-templ
 .foot{position:absolute;left:.6in;right:.6in;bottom:.3in;font:500 7.5pt Roboto,sans-serif;color:#52607a;display:flex;justify-content:space-between}
 </style></head><body>
 <section class="page"><p class="k">HAX · the era contract · haxtheweb/issues#3462</p><h1>The Future Traveler across time</h1>
-<p class="lead">He reaches back across human history and carries the best ideas forward. Each era names the leap it made in how people share ideas, the HAX pillar it stands on, and where people gathered. ${recs.length} eras and styles, from cave walls to the future we build.</p>
+<p class="lead">He reaches back across human history and carries the best ideas forward. Each era names the leap it made in how people share ideas, the HAX pillar it stands on, and where people gathered. ${recs.length} eras and styles, from cave walls to a ubiquitous future.</p>
 <div class="sheet">${recs.map((r) => `<div><span style="background:${r.palette.bg}">${art(r.id)}</span>${esc(r.id === "now" ? "Today" : r.label)}</div>`).join("")}</div>
 <div class="foot"><span>Drawn in code (SVG) by Claude, an AI, under HAX team direction.</span><span>art.hax.cloud/future-traveler-eras</span></div></section>
 <section class="page"><h2>The contract</h2><div class="cols"><div><h3>Rules every era passes</h3><ol>${RULES.map(([a, b]) => `<li><b>${a}.</b> ${b}</li>`).join("")}</ol></div>

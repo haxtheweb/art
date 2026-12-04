@@ -1036,7 +1036,7 @@
     },
     {
       "path": "future-traveler-eras/",
-      "description": "The Future Traveler drawn the way each era would have drawn it, under the era contract (haxtheweb/issues#3462): 23 eras and styles from cave walls to the future we build, each with its HAX pillar, leap, sounds and cheat code, plus the 1960s world of tomorrow in each of the 8 pillar colors (30 files in use, and the retired 1990s snapback). Exported from the HAX network bar's code by tools/export.mjs, with the full write-up as future-traveler-eras.pdf.",
+      "description": "The Future Traveler drawn the way each era would have drawn it, under the era contract (haxtheweb/issues#3462): 23 eras and styles from cave walls to a ubiquitous future, each with its HAX pillar, leap, sounds and cheat code, plus the 1960s world of tomorrow in each of the 8 pillar colors (30 files in use, and the retired 1990s snapback). Exported from the HAX network bar's code by tools/export.mjs, with the full write-up as future-traveler-eras.pdf.",
       "status": "in use: the network bar's Future Traveler remixes through them on hover and click",
       "reuse": "hax-original-or-unreviewed",
       "contact_sheet": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/contact-sheet.jpg",
@@ -1312,12 +1312,12 @@
         },
         {
           "id": "future-traveler-polygon",
-          "title": "32-bit polygons",
+          "title": "64-bit polygons",
           "era": "polygon",
           "file": "future-traveler-eras/svg/future-traveler-polygon.svg",
           "url": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-polygon.svg",
           "png": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-polygon.png",
-          "alt": "The Future Traveler in 32-bit style: a helmet of flat-shaded red polygons, teal faceted goggles and a faceted yellow bulb.",
+          "alt": "The Future Traveler in 64-bit style: a helmet of flat-shaded red polygons, teal faceted goggles and a faceted yellow bulb.",
           "after_poster": "haxtheweb/posters/social/hax_ps_poster.png",
           "third_party_reference": "hax_ps_poster (32-bit console homage)"
         },
@@ -1342,7 +1342,7 @@
         },
         {
           "id": "future-traveler-future",
-          "title": "The future we build",
+          "title": "A ubiquitous future",
           "era": "future",
           "file": "future-traveler-eras/svg/future-traveler-future.svg",
           "url": "https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-future.svg",

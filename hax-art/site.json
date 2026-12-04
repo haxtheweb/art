@@ -18,7 +18,7 @@
         "pathauto": true
       },
       "created": 1795458307,
-      "updated": 1796333867,
+      "updated": 1796398938,
       "git": {
         "vendor": "github",
         "branch": "gh-pages"
@@ -115,7 +115,7 @@
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/contact-sheet-800w.webp",
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -126,7 +126,7 @@
       "order": 0,
       "parent": "future-traveler-eras",
       "title": "Cave walls",
-      "description": "The first idea that outlived its maker. People painted what they knew on stone. For the first time, knowledge survived the person who held it.",
+      "description": "The first idea that outlived its maker People painted what they knew on stone, and it outlasted them",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-cave-800w.webp",
@@ -135,7 +135,7 @@
           "sustainable"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -146,7 +146,7 @@
       "order": 1,
       "parent": "future-traveler-eras",
       "title": "Egypt",
-      "description": "Ideas that travel. Papyrus made writing light enough to roll up and carry. Ideas could leave the wall and cross a kingdom.",
+      "description": "Written ideas that travel Papyrus made writing light enough to roll up and carry anywhere, allowing ideas to travel distances",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-egypt-800w.webp",
@@ -155,7 +155,7 @@
           "agnostic"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -166,7 +166,7 @@
       "order": 2,
       "parent": "future-traveler-eras",
       "title": "Phoenicia",
-      "description": "Letters anyone can learn. Traders spread an alphabet of 22 signs, simple enough that reading was no longer only for scribes.",
+      "description": "Letters to simplify language A simple alphabet of 22 letters meant reading was no longer only for scribes",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-phoenicia-800w.webp",
@@ -175,7 +175,7 @@
           "accessible"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -186,7 +186,7 @@
       "order": 3,
       "parent": "future-traveler-eras",
       "title": "Rome",
-      "description": "All roads carry ideas. Paved roads tied far places together, so messages, laws and people moved faster than ever before.",
+      "description": "All roads carry ideas Roads tied far places together, so messages and people moved faster than ever",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-rome-800w.webp",
@@ -195,7 +195,7 @@
           "ubiquity"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -206,7 +206,7 @@
       "order": 4,
       "parent": "future-traveler-eras",
       "title": "Scholars and scribes",
-      "description": "Save it, translate it, pass it on. Scholars translated the world's knowledge, monks copied books by hand, and choirs learned to write sound down as notes.",
+      "description": "Save it, translate it, pass it on Scholars translated and copied books by hand so knowledge wasn't lost",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-scribes-800w.webp",
@@ -215,7 +215,7 @@
           "open"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -226,7 +226,7 @@
       "order": 5,
       "parent": "future-traveler-eras",
       "title": "Printing press",
-      "description": "Set it once, share it with everyone. Movable type, first in China and Korea and then in Europe, turned one page into thousands of identical copies.",
+      "description": "Set it once, share it with everyone Movable type turned one page into thousands of identical copies",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-press-800w.webp",
@@ -235,7 +235,7 @@
           "efficient"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -246,7 +246,7 @@
       "order": 6,
       "parent": "future-traveler-eras",
       "title": "Renaissance",
-      "description": "Sketch it before it's possible. Painters, philosophers and dreamers filled notebooks with machines that could not be built yet, and mixed art with science.",
+      "description": "Dreaming the future of man and machine Dreamers drew flying machines centuries before anyone could build one",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-renaissance-800w.webp",
@@ -255,7 +255,7 @@
           "remixable"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -266,7 +266,7 @@
       "order": 7,
       "parent": "future-traveler-eras",
       "title": "1880s steam age",
-      "description": "Build it from parts. Factories learned to build from standard, interchangeable parts, and steam presses put a newspaper in every hand.",
+      "description": "Build from reusable mechanical parts Factories built machines from standard parts that fit together to improve maintenance, distribution, quality",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-steam-800w.webp",
@@ -275,7 +275,7 @@
           "extensible"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -286,7 +286,7 @@
       "order": 8,
       "parent": "future-traveler-eras",
       "title": "1900s modern marvel",
-      "description": "Ideas at the speed of a wire. The telegraph and telephone carried a message, then a voice, across a continent in an instant.",
+      "description": "Ideas at the speed of a wire The telegraph and telephone sent words across a continent in an instant connecting vast distances",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-nouveau-800w.webp",
@@ -295,7 +295,7 @@
           "ubiquity"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -306,7 +306,7 @@
       "order": 9,
       "parent": "future-traveler-eras",
       "title": "1920s roaring twenties",
-      "description": "One voice, every living room. Radio and cinema brought the same music, news and stories to people who could never have traveled to hear them.",
+      "description": "Mass communication standards in your living room Radio brought the same music, news and stories into every home transforming culture through media",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-deco-800w.webp",
@@ -315,7 +315,7 @@
           "accessible"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -326,7 +326,7 @@
       "order": 10,
       "parent": "future-traveler-eras",
       "title": "1940s home front",
-      "description": "We saw the worst of us and chose to rebuild together. A global threat demanded cooperation on a scale never tried. Codebreakers built the first computers, and afterward nations chose rebuilding and reconciliation.",
+      "description": "Together we can overcome any obstacle A world at war learned to cooperate, break codes with early computers and rebuilt a more integrated world",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-wartime-800w.webp",
@@ -335,7 +335,7 @@
           "sustainable"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -346,7 +346,7 @@
       "order": 11,
       "parent": "future-traveler-eras",
       "title": "1960s world of tomorrow",
-      "description": "The whole world watched at once. Television and satellites let hundreds of millions watch one event live, and room-sized computers helped take people to the moon.",
+      "description": "A shared vision of the future of humanity The world gathered at fairs and around the TV to picture tomorrow together, inspired by rockets and tech",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-tomorrow-ubiquity-800w.webp",
@@ -355,7 +355,7 @@
           "all pillars"
         ],
         "created": 1796331640,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -526,7 +526,7 @@
       "order": 12,
       "parent": "future-traveler-eras",
       "title": "1970s rainbow",
-      "description": "Everybody on the floor. Funk and disco were built by layering and reworking each other's grooves, and the first home video games moved play into the living room.",
+      "description": "Remix is born, home games Cassettes let anyone record, mix and share their own tapes while children marvel at home video games",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-rainbow-800w.webp",
@@ -535,7 +535,7 @@
           "remixable"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -546,7 +546,7 @@
       "order": 13,
       "parent": "future-traveler-eras",
       "title": "1980s home computer",
-      "description": "Built in a garage. Hobbyists built computers on workbenches and in garages, swapped designs at club meetings, and put a machine in the home.",
+      "description": "Built in the garage, anyone can dream Hobbyists built computers in their garages and brought ideas from wires to every home",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-stripes-800w.webp",
@@ -555,7 +555,7 @@
           "open"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -566,7 +566,7 @@
       "order": 14,
       "parent": "future-traveler-eras",
       "title": "1980s cyberpunk",
-      "description": "We imagined the network before we built it. Writers and filmmakers pictured a world of connected screens years before most people were online, and arcades glowed on every main street.",
+      "description": "Envisioning computer networks Stories pictured a world of connected screens before it existed, while arcades inspired creativity",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-neon-800w.webp",
@@ -575,7 +575,7 @@
           "ubiquity"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -586,7 +586,7 @@
       "order": 15,
       "parent": "future-traveler-eras",
       "title": "Handheld, four greens",
-      "description": "Take it with you. Link up with a friend. Games left the living room and fit in a pocket, and a cable between two handhelds let friends trade and play face to face.",
+      "description": "Portable entertainment in your hands Games fit in a pocket, and a link cable let friends play together",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-handheld-800w.webp",
@@ -595,7 +595,7 @@
           "agnostic"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -606,7 +606,7 @@
       "order": 16,
       "parent": "future-traveler-eras",
       "title": "1990s Gen X",
-      "description": "Some things are worth saving. A generation asked what the point of it all was, loudly. Old certainties were smashed, and the release showed what still mattered: things worth saving, defending, building and growing.",
+      "description": "Break to fix, right to repair A generation smashed old certainties to find new realities in music, media and technology",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-genx-800w.webp",
@@ -615,7 +615,7 @@
           "remixable"
         ],
         "created": 1796331641,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -626,7 +626,7 @@
       "order": 17,
       "parent": "future-traveler-eras",
       "title": "1990s early web",
-      "description": "Everyone gets a page. The web gave anyone with a modem a page of their own and a way to link it to everyone else's.",
+      "description": "Everyone gets a bright space online The web gave anyone a home page, fan site, movie listing, passion projects all as shiny links others could see",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-web-800w.webp",
@@ -635,7 +635,7 @@
           "open"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -645,8 +645,8 @@
       "slug": "era-polygon",
       "order": 18,
       "parent": "future-traveler-eras",
-      "title": "32-bit polygons",
-      "description": "Four controllers, one couch. Consoles shipped with four controller ports so a whole room could play together on one screen.",
+      "title": "64-bit polygons",
+      "description": "Seeing in three dimensions Games opened into 3D worlds, with four controllers on one couch to collaborate around media locally",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-polygon-800w.webp",
@@ -655,7 +655,7 @@
           "extensible"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -666,7 +666,7 @@
       "order": 19,
       "parent": "future-traveler-eras",
       "title": "1999 terminal",
-      "description": "See the code behind the world. As the decade closed, films and philosophy asked what was real, and a generation learned the world they used was made of code they could read.",
+      "description": "Code powers the world A generation learned the world they used runs on code they could read and more enter the field to participate",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-terminal-800w.webp",
@@ -675,7 +675,7 @@
           "open"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -686,7 +686,7 @@
       "order": 20,
       "parent": "future-traveler-eras",
       "title": "2000s web cartoon",
-      "description": "One person, one cartoon, the whole internet. One person with one tool could draw, animate and publish a cartoon that millions watched and quoted to each other.",
+      "description": "Artistic expression online expanded One person with one tool could animate a cartoon and publish it to millions using film style tools",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-flash-800w.webp",
@@ -695,7 +695,7 @@
           "efficient"
         ],
         "created": 1796331641,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -706,7 +706,7 @@
       "order": 21,
       "parent": "future-traveler-eras",
       "title": "Today",
-      "description": "Dream it, remix it, have it, share it. Everything the Traveler carried forward is in one pack.",
+      "description": "Dream, remix, own, share, endlessly Every idea the Traveler gathered across time fits in one pack",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-now-800w.webp",
@@ -715,7 +715,7 @@
           "all pillars"
         ],
         "created": 1795458309,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -725,8 +725,8 @@
       "slug": "era-future",
       "order": 22,
       "parent": "future-traveler-eras",
-      "title": "The future we build",
-      "description": "We will build a better tomorrow. Not written yet.",
+      "title": "A ubiquitous future",
+      "description": "We build, own, remix, and share, together Not written yet; ours to chart our own course. The next chapter in human history empowered by technology",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/future-traveler-future-800w.webp",
@@ -735,7 +735,7 @@
           "all pillars"
         ],
         "created": 1796331641,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -829,7 +829,7 @@
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_tomorrow_all_poster-800w.webp",
         "created": 1795458310,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {
@@ -840,7 +840,7 @@
       "order": 0,
       "parent": "posters",
       "title": "Cave walls",
-      "description": "Firelit cave wall poster in ochre and rust: rough painted HAX among red handprints and pigment dots, a pixel human with a paintbrush + the ochre Future Traveler = a lightbulb, seven rounded pillars on Ubiquity with Sustainable lit, and \"The first idea that outlived its maker.\"",
+      "description": "Firelit cave wall poster in ochre and rust: rough painted HAX among red handprints and pigment dots, a pixel human with a paintbrush + the ochre Future Traveler = a lightbulb, seven rounded pillars on Ubiquity with Sustainable lit, and \"The first idea that outlived its maker\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_cave_poster-800w.webp",
@@ -848,7 +848,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -859,7 +859,7 @@
       "order": 1,
       "parent": "posters",
       "title": "Egypt",
-      "description": "Sandstone poster framed in lapis and gold bands: navy HAX over a red sun disc, a pixel builder in a hard hat + the Egyptian Future Traveler = a gold lightbulb, seven pillars on Ubiquity with Platform agnostic lit in gold, and \"Ideas that travel.\"",
+      "description": "Sandstone poster framed in lapis and gold bands: navy HAX over a red sun disc, a pixel builder in a hard hat + the Egyptian Future Traveler = a gold lightbulb, seven pillars on Ubiquity with Platform agnostic lit in gold, and \"Written ideas that travel\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_egypt_poster-800w.webp",
@@ -867,7 +867,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -878,7 +878,7 @@
       "order": 2,
       "parent": "posters",
       "title": "Phoenicia",
-      "description": "Cream and sea-blue poster: purple script HAX, a pixel sailor with a sack + the purple Future Traveler = a lightbulb, seven pillars on Ubiquity rising from rolling waves with Accessible lit in purple, and \"Letters anyone can learn.\" in script.",
+      "description": "Cream and sea-blue poster: purple script HAX, a pixel sailor with a sack + the purple Future Traveler = a lightbulb, seven pillars on Ubiquity rising from rolling waves with Accessible lit in purple, and \"Letters to simplify language\" in script.",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_phoenicia_poster-800w.webp",
@@ -886,7 +886,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -897,7 +897,7 @@
       "order": 3,
       "parent": "posters",
       "title": "Rome",
-      "description": "Marble poster with a thin red border: carved capital HAX, a pixel knight with a letter + the stone Future Traveler in a laurel wreath = a gold lightbulb, seven fluted columns on a Ubiquity base, and \"All roads carry ideas.\"",
+      "description": "Marble poster with a thin red border: carved capital HAX, a pixel knight with a letter + the stone Future Traveler in a laurel wreath = a gold lightbulb, seven fluted columns on a Ubiquity base, and \"All roads carry ideas\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_rome_poster-800w.webp",
@@ -905,7 +905,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -916,7 +916,7 @@
       "order": 4,
       "parent": "posters",
       "title": "Scholars and scribes",
-      "description": "Illuminated manuscript page in a dark wooden frame: a blue and gold capital H with blackletter ax, a pixel scholar with a book + the vellum Future Traveler with a quill = a gold lightbulb, arched pillars on a blue Ubiquity band with Free and open lit in gold, and \"Save it, translate it, pass it on.\"",
+      "description": "Illuminated manuscript page in a dark wooden frame: a blue and gold capital H with blackletter ax, a pixel scholar with a book + the vellum Future Traveler with a quill = a gold lightbulb, arched pillars on a blue Ubiquity band with Free and open lit in gold, and \"Save it, translate it, pass it on\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_scribes_poster-800w.webp",
@@ -924,7 +924,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -935,7 +935,7 @@
       "order": 5,
       "parent": "posters",
       "title": "Printing press",
-      "description": "Cream broadsheet poster in black and red ink: bold HAX with a red misregistered shadow, \"Extra! Read all about it\", a pixel printer in a visor + the broadsheet Future Traveler = a lightbulb, seven pillars with red offset shadows on Ubiquity, Efficient lit in red, and \"Set it once, share it with everyone.\"",
+      "description": "Cream broadsheet poster in black and red ink: bold HAX with a red misregistered shadow, \"Extra! Read all about it\", a pixel printer in a visor + the broadsheet Future Traveler = a lightbulb, seven pillars with red offset shadows on Ubiquity, Efficient lit in red, and \"Set it once, share it with everyone\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_press_poster-800w.webp",
@@ -943,7 +943,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -954,7 +954,7 @@
       "order": 6,
       "parent": "posters",
       "title": "Renaissance",
-      "description": "Parchment notebook poster in red chalk: italic hand-lettered HAX inside construction circles and squares, sketched wings at both sides, a pixel painter in a beret + the sketched Future Traveler = a lightbulb, dashed pillars on Ubiquity with Remixable shaded, and \"Sketch it before it's possible.\"",
+      "description": "Parchment notebook poster in red chalk: italic hand-lettered HAX inside construction circles and squares, sketched wings at both sides, a pixel painter in a beret + the sketched Future Traveler = a lightbulb, dashed pillars on Ubiquity with Remixable shaded, and \"Dreaming the future of man and machine\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_renaissance_poster-800w.webp",
@@ -962,7 +962,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -1030,7 +1030,7 @@
       "order": 10,
       "parent": "posters",
       "title": "1940s home front",
-      "description": "Cream home front poster with sunburst rays and an olive border: red stencil HAX, \"Together we rebuild\", a pixel helper in an olive helmet with a wrench + the steel-helmet Future Traveler with a star = a yellow lightbulb, olive pillars on a navy Ubiquity band with Sustainable lit in red, and \"We saw the worst of us and chose to rebuild together.\"",
+      "description": "Cream home front poster with sunburst rays and an olive border: red stencil HAX, \"Together we rebuild\", a pixel helper in an olive helmet with a wrench + the steel-helmet Future Traveler with a star = a yellow lightbulb, olive pillars on a navy Ubiquity band with Sustainable lit in red, and \"Together we can overcome any obstacle\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_wartime_poster-800w.webp",
@@ -1038,7 +1038,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -1106,7 +1106,7 @@
       "order": 14,
       "parent": "posters",
       "title": "1990s Gen X",
-      "description": "Photocopied show flyer on charcoal, taped at the corners: tall red HAX by a cracked-glass mark, a pixel guitarist in a ball cap + the Gen X Future Traveler in shades = a yellow lightbulb, tilted outlined pillars on Ubiquity with Remixable lit in red, and \"Some things are worth saving.\"",
+      "description": "Photocopied show flyer on charcoal, taped at the corners: tall red HAX by a cracked-glass mark, a pixel guitarist in a ball cap + the Gen X Future Traveler in shades = a yellow lightbulb, tilted outlined pillars on Ubiquity with Remixable lit in red, and \"Break to fix, right to repair\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_genx_poster-800w.webp",
@@ -1114,7 +1114,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -1144,7 +1144,7 @@
       "order": 16,
       "parent": "posters",
       "title": "2000s web cartoon",
-      "description": "Bright sky-blue cartoon poster with a white starburst: chunky red HAX with a thick black outline, \"New episode in the lab!\", a pixel human with a phone + the cartoon Future Traveler = a lightbulb in white rounded tiles, rounded pillars on a red Ubiquity bar with Efficient lit, and \"One person, one cartoon, the whole internet.\"",
+      "description": "Bright sky-blue cartoon poster with a white starburst: chunky red HAX with a thick black outline, \"New episode in the lab!\", a pixel human with a phone + the cartoon Future Traveler = a lightbulb in white rounded tiles, rounded pillars on a red Ubiquity bar with Efficient lit, and \"Artistic expression online expanded\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_flash_poster-800w.webp",
@@ -1152,7 +1152,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -1162,8 +1162,8 @@
       "slug": "poster-future",
       "order": 17,
       "parent": "posters",
-      "title": "The future we build",
-      "description": "Deep space poster with stars and red, gold and cyan streaks: glowing HAX, \"Off into space to make dreams real\", a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and \"We will build a better tomorrow.\"",
+      "title": "A ubiquitous future",
+      "description": "Deep space poster with stars and red, gold and cyan streaks: glowing HAX, \"Off into space to make dreams real\", a pixel astronaut + the Future Traveler flying off = a yellow lightbulb, glowing cyan pillars, all lit, on a gold Ubiquity bar, and \"We build, own, remix, and share, together\"",
       "metadata": {
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/posters/social/hax_future_poster-800w.webp",
@@ -1171,7 +1171,7 @@
           "across-time"
         ],
         "created": 1796333867,
-        "updated": 1796333867
+        "updated": 1796398938
       }
     },
     {
@@ -2428,7 +2428,7 @@
         "published": true,
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler/funny-traveler-15-800w.webp",
         "created": 1795458308,
-        "updated": 1796333863
+        "updated": 1796398938
       }
     },
     {

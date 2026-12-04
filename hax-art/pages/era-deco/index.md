@@ -1,14 +1,14 @@
-**One voice, every living room.**
+**Mass communication standards in your living room**
 
 Then
 ----
 
-Radio and cinema brought the same music, news and stories to people who could never have traveled to hear them.
+Radio brought the same music, news and stories into every home transforming culture through media
 
 Carried forward
 ---------------
 
-The same content reaches every person, however they read, hear or navigate.
+Your content reaches every person, however they read, hear or navigate in a forever format
 
 The record
 ----------

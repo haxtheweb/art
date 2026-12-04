@@ -1,14 +1,14 @@
-**Ideas at the speed of a wire.**
+**Ideas at the speed of a wire**
 
 Then
 ----
 
-The telegraph and telephone carried a message, then a voice, across a continent in an instant.
+The telegraph and telephone sent words across a continent in an instant connecting vast distances
 
 Carried forward
 ---------------
 
-A change you publish is live for everyone at once.
+Small, fast, portable, publish a change to a Waypoint and it's live instantly
 
 The record
 ----------

@@ -1,14 +1,14 @@
-**Four controllers, one couch.**
+**Seeing in three dimensions**
 
 Then
 ----
 
-Consoles shipped with four controller ports so a whole room could play together on one screen.
+Games opened into 3D worlds, with four controllers on one couch to collaborate around media locally
 
 Carried forward
 ---------------
 
-There is always another port. Add an element, a theme or a plugin and everyone gets to play.
+There's always another controller port: add elements, themes and plugins and share with friends
 
 The record
 ----------
@@ -22,14 +22,14 @@ The record
 *   **Music:** CD soundtracks.
 *   **Entertainment:** Four-player split screen.
 *   **Eureka! light:** Faceted bulb
-*   **Medium:** Game disc
+*   **Medium:** Cartridge
 *   **Motion:** He floats up and down.
 *   **Cheat code:** FOURPLAYER: The screen splits into four quadrants, one per player.
 *   **Say:** "Future, travel to 32-bit", "Future, travel to polygons"
 
 **Review before promoting.** Follows hax\_ps\_poster (32-bit console homage). See [LICENSING.md](https://github.com/haxtheweb/art/blob/main/LICENSING.md).
 
-*   [Hear 32-bit polygons on the soundboard](https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=polygon)
+*   [Hear 64-bit polygons on the soundboard](https://webcomponents.hax.cloud/elements/haxcms-elements/demo/goggles-soundboard.html?era=polygon)
 *   [Every era, and the contract](future-traveler-eras)
 *   [SVG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/svg/future-traveler-polygon.svg)
 *   [PNG file](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/future-traveler-polygon.png)

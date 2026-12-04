@@ -1,14 +1,14 @@
-**Take it with you. Link up with a friend.**
+**Portable entertainment in your hands**
 
 Then
 ----
 
-Games left the living room and fit in a pocket, and a cable between two handhelds let friends trade and play face to face.
+Games fit in a pocket, and a link cable let friends play together
 
 Carried forward
 ---------------
 
-The same site works on whatever you carry.
+The same site works on whatever you carry with mobile editing tools that are efficient and easy
 
 The record
 ----------

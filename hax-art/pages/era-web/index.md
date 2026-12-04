@@ -1,14 +1,14 @@
-**Everyone gets a page.**
+**Everyone gets a bright space online**
 
 Then
 ----
 
-The web gave anyone with a modem a page of their own and a way to link it to everyone else's.
+The web gave anyone a home page, fan site, movie listing, passion projects all as shiny links others could see
 
 Carried forward
 ---------------
 
-Your site is HTML you own, on standards nobody can take away.
+Your site is HTML you own, on standards nobody can take away that works forever
 
 The record
 ----------
