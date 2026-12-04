@@ -3,7 +3,7 @@
   <title>HAX art</title>
   <link href="https://art.hax.cloud/" rel="self" />
   <subtitle>Art and media from the HAX project, browsed with HAX.</subtitle>
-  <updated>2026-12-04T15:42:18.000Z</updated>
+  <updated>2026-12-04T16:00:31.000Z</updated>
   <author>
       <name>HAX (haxtheweb)</name>
   </author>
@@ -11,7 +11,7 @@
   <entry>
     <title>HAX art</title>
     <id>home</id>
-    <updated>2026-12-03T17:32:21.000Z</updated>
+    <updated>2026-12-04T16:00:31.000Z</updated>
     <published>2026-11-23T18:25:08.000Z</published>
     <summary>Art and media from the HAX project, browsed with HAX.</summary>
     <link href="https://art.hax.cloud/home"/>
@@ -23,7 +23,7 @@
 <ul><li><a href="interactives">Interactives: every game, toy and playable piece in one place</a></li><li><a href="future-traveler">Future Traveler: HAX's mascot, his story, his eras and his logo</a></li><li><a href="rpg-character">rpg-character: HAX's remixable pixel character and everything made with it</a></li><li><a href="media">Media and making: posters, talks, brand assets, how to use the art and how to make more</a></li></ul>
 <h2>Play something</h2>
 <collection-list><collection-item line1="F.U.T.U.R.E. Remix" line2="Swap any word of his name; every mix is a sentence." url="future-remix" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/future-remix/media/golden-01-the-original-800w.webp" alt="The Future Traveler in his 1920s roaring twenties look beside F.U.T.U.R.E. in gold, on black and gold deco, spelling out Fearlessly Unpacking Tomorrow's Ultra Rad Eurekas. A chip reads Top 3: The Original." tags="Future Traveler"></collection-item><collection-item line1="RPG Glitch" line2="Click for a new character, glitching on an 80s CRT." url="rpg-glitch" image="https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch.gif" alt="A pixel rpg-character on an 80s CRT over a synthwave grid, tearing into cyan and magenta slices and reassembling in a new costume, captioned hax_the_web, the future is remixable." tags="rpg-character"></collection-item><collection-item line1="HAX the Web" line2="A 16-bit speed run through 12 pieces of HAX." url="hax-the-web-game" image="https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/hax-the-web-game/media/01-title-800w.webp" alt="Title screen: the rpg-character inside a ring of hex links above a HAX THE WEB banner and a blinking PRESS START." tags="rpg-character"></collection-item></collection-list>
-<p><strong>Dream it, remix it, have it, share it.</strong></p> ]]>
+<p><strong>Dream it, remix it, have it, share it.</strong> <strong>Dream, remix, own, share, endlessly.</strong></p> ]]>
     </content>
   </entry>
   <entry>
@@ -351,7 +351,7 @@
   <entry>
     <title>Future Traveler</title>
     <id>future-traveler</id>
-    <updated>2026-12-04T15:42:18.000Z</updated>
+    <updated>2026-12-04T16:00:31.000Z</updated>
     <published>2026-11-23T18:25:08.000Z</published>
     <summary>HAX&apos;s mascot and logo: his story, what makes him him, his eras, his variants and his logo.</summary>
     <link href="https://art.hax.cloud/future-traveler"/>
@@ -359,7 +359,7 @@
     <content type="html">
       <![CDATA[ <h2>His story</h2>
 <p>The Future Traveler is HAX's official mascot and its logo. He traveled to the future to bring our ideas to life. He moves through time, from exploring Egypt to 8-bit worlds, taking the best ideas of each era and carrying them forward so they can improve every space we work in. He has seen a future where data flows like water, and he is trying to bring it back so everyone can see what he sees as possible.</p>
-<p>He is a variant of the <a href="rpg-character">rpg-character</a>, itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His message: <strong>Dream it, remix it, have it, share it.</strong></p>
+<p>He is a variant of the <a href="rpg-character">rpg-character</a>, itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His messages include <strong>Dream it, remix it, have it, share it.</strong> and <strong>Dream, remix, own, share, endlessly.</strong></p>
 <h2>What makes him him</h2>
 <ul><li><strong>Red helmet with HAX across it:</strong> He wears the project's name.</li><li><strong>Steampunk goggles:</strong> Seeing. He lends you the view; the lenses light when you look.</li><li><strong>The lightbulb, Eureka!:</strong> The idea, at the moment it arrives.</li><li><strong>Green backpack:</strong> Every idea he has collected, from every era, which he draws on to build the future.</li></ul>
 <p>Any era, any medium, but always the helmet with HAX on it, the goggles and the lightbulb. Always call him the Future Traveler; older names like World Traveler are retired. Colors: red, deep green, cyan and warm yellow. Tone: playful, never snarky.</p>

@@ -226,7 +226,7 @@ add({
     ]),
     `<h2>Play something</h2>`,
     cards([interactives[0], interactives[2], interactives[3]].map(cardOf)),
-    p("<strong>Dream it, remix it, have it, share it.</strong>"),
+    p("<strong>Dream it, remix it, have it, share it.</strong> <strong>Dream, remix, own, share, endlessly.</strong>"),
   ].join("\n"),
 });
 
@@ -287,7 +287,7 @@ add({
   content: [
     `<h2>His story</h2>`,
     p("The Future Traveler is HAX's official mascot and its logo. He traveled to the future to bring our ideas to life. He moves through time, from exploring Egypt to 8-bit worlds, taking the best ideas of each era and carrying them forward so they can improve every space we work in. He has seen a future where data flows like water, and he is trying to bring it back so everyone can see what he sees as possible."),
-    p("He is a variant of the <a href=\"rpg-character\">rpg-character</a>, itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His message: <strong>Dream it, remix it, have it, share it.</strong>"),
+    p("He is a variant of the <a href=\"rpg-character\">rpg-character</a>, itself a caricature of HAX's creator, who wears a goofy hat with steampunk goggles and sees the future. His messages include <strong>Dream it, remix it, have it, share it.</strong> and <strong>Dream, remix, own, share, endlessly.</strong>"),
     `<h2>What makes him him</h2>`,
     facts([
       ["Red helmet with HAX across it", "He wears the project's name."],

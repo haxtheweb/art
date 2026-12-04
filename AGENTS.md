@@ -30,7 +30,7 @@ Use `future-traveler/contact-sheet.jpg` to see the first 36 variants in one imag
 
 ## The one-paragraph version
 
-The Future Traveler is HAX's official mascot: a fun, slightly silly time traveler in a red helmet with a "HAX" visor band, steampunk goggles with cyan lenses, a green backpack, and a lightbulb on a stalk. He traveled to the future to bring our ideas to life, collecting the best ideas of every era and carrying them forward so everyone can see what's possible: a world where data flows like water. He is a caricature of the creator of HAX, via the `rpg-character` lineage. His message: **Dream it, remix it, have it, share it.** In HAX terms: people should be able to author, remix and publish with a well-structured voice online without needing to learn how the web works.
+The Future Traveler is HAX's official mascot: a fun, slightly silly time traveler in a red helmet with a "HAX" visor band, steampunk goggles with cyan lenses, a green backpack, and a lightbulb on a stalk. He traveled to the future to bring our ideas to life, collecting the best ideas of every era and carrying them forward so everyone can see what's possible: a world where data flows like water. He is a caricature of the creator of HAX, via the `rpg-character` lineage. His messages include **Dream it, remix it, have it, share it.** and **Dream, remix, own, share, endlessly.** In HAX terms: people should be able to author, remix and publish with a well-structured voice online without needing to learn how the web works.
 
 ## How to use this art when you help a human
 

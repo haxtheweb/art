@@ -1,6 +1,6 @@
 # HAX art
 
-> Artwork for HAX (https://haxtheweb.org), open-source tools for creating, remixing and publishing web content without needing to understand the web. The official mascot is the Future Traveler (formerly called World Traveler or World Changer): a red-helmeted time traveler in steampunk goggles who carries the best ideas of every era into the future. Tagline: "Dream it, remix it, have it, share it."
+> Artwork for HAX (https://haxtheweb.org), open-source tools for creating, remixing and publishing web content without needing to understand the web. The official mascot is the Future Traveler (formerly called World Traveler or World Changer): a red-helmeted time traveler in steampunk goggles who carries the best ideas of every era into the future. Taglines include "Dream it, remix it, have it, share it." and "Dream, remix, own, share, endlessly."
 
 Most variants are AI-generated remixes of the original human-made character; several parody other works and need review before official promotion. Attribution: HAX (haxtheweb), https://github.com/haxtheweb/art. Avoid renaming or deleting files: external sites hotlink them.
 
