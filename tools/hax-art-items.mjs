@@ -227,6 +227,7 @@ add({
     `<h2>Play something</h2>`,
     cards([interactives[0], interactives[2], interactives[3]].map(cardOf)),
     p("<strong>Dream it, remix it, have it, share it.</strong> <strong>Dream, remix, own, share, endlessly.</strong>"),
+    p("Building with HAX instead? The CLI, site API and agent skills are on <a href=\"https://hax.cloud/developers\">HAX for developers</a>."),
   ].join("\n"),
 });
 

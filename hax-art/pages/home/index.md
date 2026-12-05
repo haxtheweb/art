@@ -12,3 +12,5 @@ Play something
 --------------
 
 **Dream it, remix it, have it, share it.** **Dream, remix, own, share, endlessly.**
+
+Building with HAX instead? The CLI, site API and agent skills are on [HAX for developers](https://hax.cloud/developers).
