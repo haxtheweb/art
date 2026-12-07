@@ -1,5 +1,9 @@
 # art
 
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/haxtheweb/art/badge)](https://securityscorecards.dev/viewer/?uri=github.com/haxtheweb/art)
+[![License](https://img.shields.io/github/license/haxtheweb/art)](https://github.com/haxtheweb/art/blob/main/LICENSE)
+
 Artwork for **[HAX](https://haxtheweb.org)**: open-source tools that let anyone create, remix and publish on the web without needing to understand the web.
 
 ![The Future Traveler in 36 variants](future-traveler/contact-sheet.jpg)
