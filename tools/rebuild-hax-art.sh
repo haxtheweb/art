@@ -10,6 +10,8 @@ TMP=$(mktemp -d)
 [ -f hax-art/README.md ] && cp hax-art/README.md "$TMP/README.md"
 # art.hax.cloud (Vercel, rooted at hax-art/) builds from hax-art/vercel.json
 [ -f hax-art/vercel.json ] && cp hax-art/vercel.json "$TMP/vercel.json"
+# ...and its build script (the HAX CLI from main until the next npm release)
+[ -f hax-art/scripts/hax-from-main.sh ] && cp hax-art/scripts/hax-from-main.sh "$TMP/hax-from-main.sh"
 # the site's own code (the goggles and the era pages' playable parts) lives in custom/src and its build
 [ -d hax-art/custom/src ] && cp -r hax-art/custom/src "$TMP/custom-src"
 [ -f hax-art/custom/build/custom.es6.js ] && cp hax-art/custom/build/custom.es6.js "$TMP/custom.es6.js"
@@ -102,6 +104,7 @@ fs.writeFileSync('site.json', JSON.stringify(s, null, 2));
 hax site site:rebuild --y --no-i --quiet > /dev/null
 [ -f "$TMP/README.md" ] && cp "$TMP/README.md" README.md
 [ -f "$TMP/vercel.json" ] && cp "$TMP/vercel.json" vercel.json
+[ -f "$TMP/hax-from-main.sh" ] && mkdir -p scripts && cp "$TMP/hax-from-main.sh" scripts/hax-from-main.sh
 [ -d "$TMP/custom-src" ] && rm -rf custom/src && cp -r "$TMP/custom-src" custom/src
 [ -f "$TMP/custom.es6.js" ] && cp "$TMP/custom.es6.js" custom/build/custom.es6.js
 # in the HAX network: the site's own plugin list turns on the network-bar plugin, which puts the HAX network bar
