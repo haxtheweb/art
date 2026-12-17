@@ -10,7 +10,7 @@ TMP=$(mktemp -d)
 [ -f hax-art/README.md ] && cp hax-art/README.md "$TMP/README.md"
 # art.hax.cloud (Vercel, rooted at hax-art/) builds from hax-art/vercel.json
 [ -f hax-art/vercel.json ] && cp hax-art/vercel.json "$TMP/vercel.json"
-# the site's own code (the HAX network bar) lives in custom/src and its build
+# the site's own code (the goggles and the era pages' playable parts) lives in custom/src and its build
 [ -d hax-art/custom/src ] && cp -r hax-art/custom/src "$TMP/custom-src"
 [ -f hax-art/custom/build/custom.es6.js ] && cp hax-art/custom/build/custom.es6.js "$TMP/custom.es6.js"
 # the previous build, so unchanged pages keep their dates (below)
@@ -89,8 +89,6 @@ s.metadata.site.logo = fs.existsSync('../web/future-traveler-eras/png/future-tra
   : ERAS_RAW + 'future-traveler-future.png';
 s.metadata.theme.variables.image = pick('funny-traveler-08-1600w.jpg', 'funny-traveler-08.png');
 s.metadata.theme.variables.hexCode = '#c8102e';
-// in the HAX network: the platform puts the network bar above the theme
-s.metadata.theme.variables.network = 'hax';
 if (fs.existsSync(process.env.PREVIOUS_SITE || '')) {
   const prev = JSON.parse(fs.readFileSync(process.env.PREVIOUS_SITE, 'utf8'));
   s.id = prev.id;
@@ -106,6 +104,10 @@ hax site site:rebuild --y --no-i --quiet > /dev/null
 [ -f "$TMP/vercel.json" ] && cp "$TMP/vercel.json" vercel.json
 [ -d "$TMP/custom-src" ] && rm -rf custom/src && cp -r "$TMP/custom-src" custom/src
 [ -f "$TMP/custom.es6.js" ] && cp "$TMP/custom.es6.js" custom/build/custom.es6.js
+# in the HAX network: the site's own plugin list turns on the network-bar plugin, which puts the HAX network bar
+# above the theme on every page (haxtheweb/issues#3535). Same shape core writes when a site turns a plugin on.
+mkdir -p _config/plugins
+printf '{\n  "enabled": [\n    "network-bar"\n  ],\n  "schemaVersion": 1\n}\n' > _config/plugins/enabled.json
 rm -rf "$TMP"
 # vercel.json builds into _static/; keep that output out of git
 grep -qx '_static/' .gitignore 2>/dev/null || printf '\n# site:build-static output (Vercel build)\n_static/\n' >> .gitignore
