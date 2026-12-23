@@ -1365,6 +1365,31 @@
           "superseded_by": "future-traveler-genx"
         }
       ]
+    },
+    {
+      "path": "haxtheweb/select-your-era-shirt/",
+      "description": "Select your era: a black t-shirt design with the Future Traveler in all 23 eras as an arcade character select screen, built from future-traveler-eras/svg/ by tools/build.py. Made in code by Claude, an AI, under HAX team direction.",
+      "reuse": "hax-original-or-unreviewed",
+      "files": [
+        {
+          "id": "select-your-era-shirt",
+          "title": "Select your era shirt (print file)",
+          "file": "haxtheweb/select-your-era-shirt/select-your-era-shirt.png",
+          "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/select-your-era-shirt/select-your-era-shirt.png",
+          "alt": "A pixel-lettered character select screen, titled Select your era. A large center tile marked 1P shows the Future Traveler today with his bulb lit; 22 smaller tiles around him show every other era, from cave walls to the future, marked 2P. Below: With the right future, you can build anything.",
+          "role": "merch",
+          "width": 4430,
+          "height": 3665
+        },
+        {
+          "id": "select-your-era-shirt-on-black",
+          "title": "Select your era shirt (preview on black)",
+          "file": "haxtheweb/select-your-era-shirt/select-your-era-shirt-on-black.jpg",
+          "url": "https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/select-your-era-shirt/select-your-era-shirt-on-black.jpg",
+          "alt": "A pixel-lettered character select screen on black, titled Select your era. A large center tile marked 1P shows the Future Traveler today with his bulb lit; 22 smaller tiles around him show every other era, from cave walls to the future, marked 2P. Below: With the right future, you can build anything.",
+          "role": "merch"
+        }
+      ]
     }
   ]
 }

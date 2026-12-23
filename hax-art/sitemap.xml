@@ -804,4 +804,10 @@
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://art.hax.cloud/select-your-era-shirt</loc>
+    <lastmod>2026-12-23T13:04:28.000Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
