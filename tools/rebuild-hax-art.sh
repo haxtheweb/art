@@ -47,6 +47,7 @@ const fs = require('fs');
 const [itemsFile, siteFile, pagesDir] = process.argv.slice(1);
 const items = JSON.parse(fs.readFileSync(itemsFile, 'utf8'));
 const prevItems = JSON.parse(fs.readFileSync(siteFile, 'utf8')).items;
+const quotes = (h) => (h || '').replace(/&quot;/g, String.fromCharCode(34));
 const byId = new Map(prevItems.map((i) => [i.id, i]));
 // by slug too, for a build made before pages kept their ids
 const bySlug = new Map(prevItems.map((i) => [i.slug, i]));
@@ -55,7 +56,8 @@ for (const item of items) {
   if (!prev || !prev.metadata || !prev.metadata.created) continue;
   let html = null;
   try { html = fs.readFileSync(pagesDir + '/' + prev.id + '/index.html', 'utf8'); } catch (e) {}
-  const same = html === item.content && prev.title === item.title && (prev.description || '') === item.description;
+  // HAX saves &quot; in text as a plain quote, which isn't a change
+  const same = quotes(html) === quotes(item.content) && prev.title === item.title && (prev.description || '') === item.description;
   item.metadata.created = prev.metadata.created;
   item.metadata.updated = same ? prev.metadata.updated : Math.floor(Date.now() / 1000);
 }

@@ -20,6 +20,7 @@ HAX's official mascot: a red-helmeted, steampunk-goggled time traveler who trave
 | [`future-traveler/`](future-traveler/) | 37 variants of the mascot, plus a contact sheet of the first 36 |
 | [`haxtheweb/`](haxtheweb/) | Logos, stickers, banners, thumbnails, GIFs, layered source files |
 | [`haxtheweb/wanted-poster/`](haxtheweb/wanted-poster/) | WANTED: HAX, the Open Web Outlaw: an old-west poster starring the `rpg-character` in a cowboy hat, with alt text and a social caption |
+| [`haxtheweb/select-your-era-shirt/`](haxtheweb/select-your-era-shirt/) | Select your era: a black t-shirt design with the Future Traveler in all 23 eras as an arcade character select screen. Transparent print file and a preview |
 | [`haxtheweb/hax-the-web-game/`](haxtheweb/hax-the-web-game/) | HAX the Web: a 16-bit attract-mode title screen and speed run where an `rpg-character` collects 12 pieces of HAX lore, then gets a run report. Playable page, stills and social posts |
 | [`haxtheweb/hax-of-the-web/`](haxtheweb/hax-of-the-web/) | HAX of the Web: a Halloween arcade title screen homage starring the `rpg-character` zombie pirate girl, with Merlin cheat codes, an idle demo of real HAXcms editing, and PRESS START into a playable HAXcms site. Live at [hax-of-the-web.surge.sh](https://hax-of-the-web.surge.sh/) |
 | [`haxtheweb/rpg-glitch/`](haxtheweb/rpg-glitch/) | RPG Glitch: the `rpg-character` glitching between versions of itself on an 80s CRT. Click for a new character; every character gets a shareable link that also opens in [RPG me](https://rpg.art.hax.cloud/) |

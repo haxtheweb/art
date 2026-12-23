@@ -1,0 +1,16 @@
+id: select-your-era-shirt
+indent: 1
+location: pages/select-your-era-shirt/index.yaml
+slug: select-your-era-shirt
+order: 73
+parent: future-traveler
+title: Select your era shirt
+description: ""
+metadata:
+  published: true
+  image: "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/select-your-era-shirt/select-your-era-shirt-on-black-800w.webp"
+  tags:
+    - merch
+  created: 1798031068
+  updated: 1798031068
+content: "<media-image source=\"https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/select-your-era-shirt/select-your-era-shirt-on-black-1600w.webp\" alt=\"A pixel-lettered character select screen on black, titled Select your era. A large center tile marked 1P shows the Future Traveler today with his bulb lit; 22 smaller tiles around him show every other era, from cave walls to the future, marked 2P. Below: With the right future, you can build anything.\"></media-image>\n<p>Every era of the Future Traveler on one black shirt, laid out like an arcade character select screen. Today is in the middle with his bulb lit, and the rest run in time order from cave walls to the future.</p>\n<simple-cta link=\"https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/select-your-era-shirt/select-your-era-shirt.png\" label=\"Get the print file (transparent PNG)\"></simple-cta>\n<p>The background is transparent, so it prints on black shirts only: the era names are white. Laid out in code by Claude, an AI, under HAX team direction.</p>\n<ul><li><a href=\"future-traveler-eras\">Meet every era</a></li><li><a href=\"https://github.com/haxtheweb/art/tree/main/haxtheweb/select-your-era-shirt\">Files, alt text and credits on GitHub</a></li></ul>"

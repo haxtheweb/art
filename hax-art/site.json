@@ -18,7 +18,7 @@
         "pathauto": true
       },
       "created": 1795458307,
-      "updated": 1796484392,
+      "updated": 1798031068,
       "git": {
         "vendor": "github",
         "branch": "gh-pages"
@@ -2444,6 +2444,25 @@
         "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-logo/png/logo-512-800w.webp",
         "created": 1796319144,
         "updated": 1796319144
+      }
+    },
+    {
+      "id": "select-your-era-shirt",
+      "indent": 1,
+      "location": "pages/select-your-era-shirt/index.html",
+      "slug": "select-your-era-shirt",
+      "order": 3,
+      "parent": "future-traveler",
+      "title": "Select your era shirt",
+      "description": "A black t-shirt design: the Future Traveler in all 23 eras, as an arcade character select screen.",
+      "metadata": {
+        "published": true,
+        "image": "https://raw.githubusercontent.com/haxtheweb/art/main/web/haxtheweb/select-your-era-shirt/select-your-era-shirt-on-black-800w.webp",
+        "tags": [
+          "merch"
+        ],
+        "created": 1798031068,
+        "updated": 1798031068
       }
     },
     {

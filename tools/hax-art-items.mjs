@@ -561,6 +561,28 @@ const assetPage = (parent) => ([id, title, file, alt, tag, note]) =>
   });
 logoForms.forEach(assetPage("future-traveler-logo"));
 
+// ---------- Select your era shirt ----------
+const SHIRT = "haxtheweb/select-your-era-shirt/";
+add({
+  id: "select-your-era-shirt",
+  parent: "future-traveler",
+  title: "Select your era shirt",
+  slug: "select-your-era-shirt",
+  description: "A black t-shirt design: the Future Traveler in all 23 eras, as an arcade character select screen.",
+  image: raw(SHIRT + "select-your-era-shirt-on-black.jpg"),
+  tags: ["merch"],
+  content: [
+    image(SHIRT + "select-your-era-shirt-on-black.jpg", "A pixel-lettered character select screen on black, titled Select your era. A large center tile marked 1P shows the Future Traveler today with his bulb lit; 22 smaller tiles around him show every other era, from cave walls to the future, marked 2P. Below: With the right future, you can build anything."),
+    p("Every era of the Future Traveler on one black shirt, laid out like an arcade character select screen. Today is in the middle with his bulb lit, and the rest run in time order from cave walls to the future."),
+    cta(raw(SHIRT + "select-your-era-shirt.png"), "Get the print file (transparent PNG)"),
+    p("The background is transparent, so it prints on black shirts only: the era names are white. Laid out in code by Claude, an AI, under HAX team direction."),
+    links([
+      ["future-traveler-eras", "Meet every era"],
+      [TREE + "haxtheweb/select-your-era-shirt", "Files, alt text and credits on GitHub"],
+    ]),
+  ].join("\n"),
+});
+
 // ---------- rpg-character ----------
 add({
   id: "rpg-character",

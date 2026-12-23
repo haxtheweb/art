@@ -19,6 +19,7 @@ Most variants are AI-generated remixes of the original human-made character; sev
 - [8-bit RPG dungeon](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-19.png)
 - [Egyptian wall (time travel)](https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler/funny-traveler-03.png)
 - [WANTED: HAX, the Open Web Outlaw (old-west poster, rpg-character in a cowboy hat)](https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/wanted-poster/hax-wanted-poster-wall.jpg)
+- [Select your era (black t-shirt design: the Future Traveler in all 23 eras as an arcade character select screen; transparent print PNG and preview)](https://github.com/haxtheweb/art/tree/main/haxtheweb/select-your-era-shirt)
 - [HAX of the Web title screen (zombie pirate girl rpg-character in front of a haunted house)](https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/hax-of-the-web/poster.png)
 - [RPG Glitch still (rpg-character on an 80s CRT)](https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/rpg-glitch/media/rpg-glitch-still.png)
 - [HAX Morph (HAX glitches into Headless Authoring Experience, then Human, Agent, Experience; looping GIF)](https://raw.githubusercontent.com/haxtheweb/art/main/haxtheweb/hax-morph/media/hax-morph.gif)

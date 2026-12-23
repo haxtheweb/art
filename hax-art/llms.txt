@@ -136,6 +136,7 @@ Managed files (feeds, search indexes, manifests, and this `llms.txt`) are genera
 - [h-a-x THE WEB wordmark](https://art.hax.cloud/pages/hax-wordmark/index.md): The h-a-x THE WEB wordmark in black pixel letters between pixel curly braces.
 - [Future Traveler](https://art.hax.cloud/pages/future-traveler/index.md): HAX's mascot and logo: his story, what makes him him, his eras, his variants and his logo.
 - [Logo and icons](https://art.hax.cloud/pages/future-traveler-logo/index.md): The Future Traveler as HAX's logo: the platform icon in every size, the badge and the helmet mark.
+- [Select your era shirt](https://art.hax.cloud/pages/select-your-era-shirt/index.md): A black t-shirt design: the Future Traveler in all 23 eras, as an arcade character select screen.
 - [Brand assets](https://art.hax.cloud/pages/brand/index.md): Wordmarks, stickers, banners, flyers and logo explorations.
 - [Logo explorations](https://art.hax.cloud/pages/logo-explorations/index.md): Sheet of HAX logo sketches: the letters H, A and X stacked as black pixel blocks in several arrangements, some with THE and WEB tucked in.
 - [Pattern banner](https://art.hax.cloud/pages/pattern-banner/index.md): Wide gray banner of hexagons scattered with small pixel icons: hats, lightning bolts, molecules and tiny characters.
