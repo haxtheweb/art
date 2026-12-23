@@ -2,7 +2,7 @@
 """Builds the "Select your era" shirt from the Future Traveler era SVGs.
 
     pip install playwright pillow
-    npm install --prefix haxtheweb/select-your-era-shirt/tools
+    npm install --prefix haxtheweb/hax-morph/tools   # has the pixel font
     CHROME=/path/to/chrome python3 haxtheweb/select-your-era-shirt/tools/build.py
 
 Writes the transparent print PNG and the on-black preview next to this
@@ -26,7 +26,8 @@ S = os.path.join(ROOT, "future-traveler-eras", "svg", "future-traveler-%s.svg")
 F = base64.b64encode(
     open(
         os.path.join(
-            HERE, "node_modules/@fontsource/press-start-2p/files/press-start-2p-latin-400-normal.woff2"
+            ROOT,
+            "haxtheweb/hax-morph/tools/node_modules/@fontsource/press-start-2p/files/press-start-2p-latin-400-normal.woff2",
         ),
         "rb",
     ).read()

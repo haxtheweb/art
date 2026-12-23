@@ -21,7 +21,7 @@ The images are generated: edit [`tools/build.py`](tools/build.py), not the files
 
 ```sh
 pip install playwright pillow
-npm install --prefix haxtheweb/select-your-era-shirt/tools
+npm install --prefix haxtheweb/hax-morph/tools   # has the pixel font
 CHROME=/path/to/chrome python3 haxtheweb/select-your-era-shirt/tools/build.py
 ```
 

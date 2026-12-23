@@ -1,8 +1,0 @@
-{
-  "name": "select-your-era-shirt-tools",
-  "private": true,
-  "description": "The pixel font for the Select your era shirt",
-  "dependencies": {
-    "@fontsource/press-start-2p": "^5.2.7"
-  }
-}
