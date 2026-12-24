@@ -12,6 +12,8 @@ TMP=$(mktemp -d)
 [ -f hax-art/vercel.json ] && cp hax-art/vercel.json "$TMP/vercel.json"
 # ...and its build script (the HAX CLI from main until the next npm release)
 [ -f hax-art/scripts/hax-from-main.sh ] && cp hax-art/scripts/hax-from-main.sh "$TMP/hax-from-main.sh"
+# ...and the 404 Vercel answers agents with (written by `hax site setup:vercel`, with its rewrites in vercel.json)
+[ -f hax-art/api/haxcms-not-found.js ] && cp hax-art/api/haxcms-not-found.js "$TMP/haxcms-not-found.js"
 # the site's own code (the goggles and the era pages' playable parts) lives in custom/src and its build
 [ -d hax-art/custom/src ] && cp -r hax-art/custom/src "$TMP/custom-src"
 [ -f hax-art/custom/build/custom.es6.js ] && cp hax-art/custom/build/custom.es6.js "$TMP/custom.es6.js"
@@ -85,6 +87,10 @@ s.author = 'HAX (haxtheweb)';
 s.metadata.author = { name: 'HAX (haxtheweb)' };
 s.metadata.site.domain = 'https://art.hax.cloud';
 s.metadata.site.sameAs = ['https://github.com/haxtheweb', 'https://github.com/haxtheweb/art'];
+// what the site is about, for search engines and agents (the site's SEO settings: its keywords)
+s.metadata.site.keywords = ['HAX art', 'Future Traveler', 'HAX mascot', 'HAX logos', 'rpg-character', 'HAX posters', 'open source artwork'];
+// in the HAX network: agents are pointed at the public HAX MCP server (the site's SEO settings: MCP servers)
+s.metadata.site.mcp = ['https://mcp.hax.cloud/mcp'];
 // the logo is the Future Traveler heading off into the future era
 const ERAS_RAW = 'https://raw.githubusercontent.com/haxtheweb/art/main/future-traveler-eras/png/';
 const ERAS_WEB = 'https://raw.githubusercontent.com/haxtheweb/art/main/web/future-traveler-eras/png/';
@@ -107,6 +113,7 @@ hax site site:rebuild --y --no-i --quiet > /dev/null
 [ -f "$TMP/README.md" ] && cp "$TMP/README.md" README.md
 [ -f "$TMP/vercel.json" ] && cp "$TMP/vercel.json" vercel.json
 [ -f "$TMP/hax-from-main.sh" ] && mkdir -p scripts && cp "$TMP/hax-from-main.sh" scripts/hax-from-main.sh
+[ -f "$TMP/haxcms-not-found.js" ] && mkdir -p api && cp "$TMP/haxcms-not-found.js" api/haxcms-not-found.js
 [ -d "$TMP/custom-src" ] && rm -rf custom/src && cp -r "$TMP/custom-src" custom/src
 [ -f "$TMP/custom.es6.js" ] && cp "$TMP/custom.es6.js" custom/build/custom.es6.js
 # in the HAX network: the site's own plugin list turns on the network-bar plugin, which puts the HAX network bar

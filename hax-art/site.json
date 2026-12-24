@@ -27,6 +27,18 @@
       "sameAs": [
         "https://github.com/haxtheweb",
         "https://github.com/haxtheweb/art"
+      ],
+      "keywords": [
+        "HAX art",
+        "Future Traveler",
+        "HAX mascot",
+        "HAX logos",
+        "rpg-character",
+        "HAX posters",
+        "open source artwork"
+      ],
+      "mcp": [
+        "https://mcp.hax.cloud/mcp"
       ]
     },
     "theme": {
