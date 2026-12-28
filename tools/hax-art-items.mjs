@@ -131,6 +131,8 @@ const interactives = [
     title: "RPG Glitch",
     star: "rpg-character",
     still: "haxtheweb/rpg-glitch/media/rpg-glitch.gif",
+    // cards show a still: the loop is 1.4 MB, and its own page plays it
+    card: "haxtheweb/rpg-glitch/media/rpg-glitch-still.png",
     alt: "A pixel rpg-character on an 80s CRT over a synthwave grid, tearing into cyan and magenta slices and reassembling in a new costume, captioned hax_the_web, the future is remixable.",
     text: "The rpg-character on an 80s CRT, glitching between versions of itself. Click for a new character with a costume, pet, mood and pose from the element's wardrobe. Every character gets a link and a HAX embed code.",
     line: "Click for a new character, glitching on an 80s CRT.",
@@ -205,7 +207,7 @@ const rpgMe = {
   alt: "A pixel rpg-character on an 80s CRT over a synthwave grid.",
   line: "Make the character that is you across HAX.",
 };
-const cardOf = (x) => ({ title: x.title, line: x.line, url: x.id, image: raw(x.still), alt: x.alt, tags: STAR[x.star] });
+const cardOf = (x) => ({ title: x.title, line: x.line, url: x.id, image: raw(x.card || x.still), alt: x.alt, tags: STAR[x.star] });
 
 // ---------- home ----------
 add({
