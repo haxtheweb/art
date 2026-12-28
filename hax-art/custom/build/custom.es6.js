@@ -77,11 +77,11 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
         height: 18px;
         flex: none;
       }
-      h3 {
+      h2 {
         margin: var(--ddd-spacing-4) 0 var(--ddd-spacing-2);
         font-size: var(--ddd-font-size-xs, 18px);
       }
-      h3:first-child {
+      h2:first-child {
         margin-top: 0;
       }
       ul {
@@ -191,7 +191,7 @@ import{css as v,html as a}from"@haxtheweb/haxcms-elements/lib/core/HAXCMSLitElem
         </p>
       </div>
       <div>
-        ${b.map(([d,l])=>a`<h3>${d}</h3>
+        ${b.map(([d,l])=>a`<h2>${d}</h2>
               <ul>
                 ${l.map(n=>a`<li>
                       <button
