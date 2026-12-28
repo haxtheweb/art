@@ -210,11 +210,11 @@ export class FutureTravelerEra extends DDD {
         height: 18px;
         flex: none;
       }
-      h3 {
+      h2 {
         margin: var(--ddd-spacing-4) 0 var(--ddd-spacing-2);
         font-size: var(--ddd-font-size-xs, 18px);
       }
-      h3:first-child {
+      h2:first-child {
         margin-top: 0;
       }
       ul {
@@ -352,7 +352,7 @@ export class FutureTravelerEra extends DDD {
       <div>
         ${GROUPS.map(
           ([label, kinds]) =>
-            html`<h3>${label}</h3>
+            html`<h2>${label}</h2>
               <ul>
                 ${kinds.map(
                   (k) =>
